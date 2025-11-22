@@ -1,0 +1,736 @@
+<resources>
+    <string name="app_name">CoolLED1248</string>
+    <string name="app_is_running">CoolLED1248 đang chạy</string>
+    <string name="light">Ánh sáng</string>
+    <string name="message">Chữ</string>
+    <string name="text">Chữ</string>
+    <string name="material">Vật liệu</string>
+    <string name="icon">Họa tiết</string>
+    <string name="draw">vẽ bậy</string>
+    <string name="animation">Hoạt ảnh</string>
+    <string name="music">Nhạc</string>
+    <string name="rhythm">Nhịp</string>
+    <string name="device_mic">Thiết bị</string>
+    <string name="local_mic">Micrô</string>
+    <string-array name="rhythm_mode_one_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+        <item>@string/device_mic</item>
+    </string-array>
+    <string-array name="rhythm_mode_two_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+    </string-array>
+    <string name="set">Cài đặt</string>
+    <string name="program">Chương trình</string>
+    <string name="drive">Chạy xe</string>
+    <string name="send">Gửi</string>
+    <string name="developing_and_wait">Hiện tại không có hiệu ứng xem trước ở chế độ này,
+hiệu ứng hiển thị thực tế của thiết bị sẽ chiếm ưu thế!</string>
+    <string name="ask_donot_save_and_ext">Bạn chưa lưu, bạn có muốn lưu và thoát không?</string>
+    <string name="no_content_tip">Chưa có nội dung nào. Vui lòng nhấp vào nút "+" ở góc trên bên phải để thêm chương trình.</string>
+    <string name="template">Bản mẫu</string>
+    <string name="click_to_edit">Bấm vào để chỉnh sửa</string>
+    <string name="text_area">文字编辑区域</string>
+    <string name="text_area_one">文字编辑区域1</string>
+    <string name="text_area_two">文字编辑区域2</string>
+    <string name="color">Màu sắc</string>
+    <string name="show_speed">Tốc độ hiển thị: </string>
+    <string name="stay_time">Thời gian ở lại: </string>
+    <string name="show_speed_title">Tốc độ hiển thị</string>
+    <string name="stay_time_title">Thời gian ở lại</string>
+    <string name="mode">chế độ</string>
+    <string name="program_max_count_tip">Chọn tối đa chín chương trình để gửi cùng một lúc!</string>
+
+    <string-array name="pattern_title">
+        <item>@string/material</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string_for536">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+    </string-array>
+    <string-array name="mode_title_string_for16192">
+        <item>@string/text</item>
+    </string-array>
+
+    <string name="please_input">Vui lòng nhập văn bản</string>
+    <string name="device_tip">Nhấn và giữ để đổi tên thiết bị</string>
+    <string name="rename_title">Đổi tên thiết bị của bạn</string>
+    <string name="input_device_name_hint">Vui lòng nhập tên thiết bị mới</string>
+    <string name="input_device_name_empty">Đầu vào trống!</string>
+
+    <string name="password">Mật khẩu</string>
+    <string name="password_input">Đặt mật mã</string>
+    <string name="password_input_hint">Vui lòng nhập mật khẩu gồm 6 chữ số</string>
+    <string name="password_empty">Mật khẩu nhập trống!</string>
+    <string name="password_setting">Đặt mật khẩu</string>
+    <string name="password_change">Đổi mật khẩu</string>
+    <string name="password_wrong">Sai mật khẩu</string>
+    <string name="password_check_failure">TXác minh mật khẩu kết nối không thành công và thiết bị đã bị ngắt kết nối</string>
+    <string name="password_check_success">Xác minh mật khẩu thành công</string>
+    <string name="password_set_failure">Đặt mật khẩu không thành công</string>
+    <string name="password_set_success">Đặt mật khẩu thành công</string>
+    <string name="before_the_last_verify_success_you_can_not_connect_the_next_device">Bạn không thể kết nối với thiết bị tiếp theo cho đến khi thiết bị trước đó được kết nối và mật khẩu được xác minh thành công</string>
+
+    <string name="device_list">Danh sách thiết bị</string>
+    <string name="device_connected_but_closed">Thiết bị kết nối nhưng tắt, không gửi được dữ liệu, vui lòng bật máy và gửi dữ liệu</string>
+    <string name="un_connect">Không được kết nối</string>
+    <string name="connect_count">Đã kết nối(%1$d)</string>
+    <string name="search_device">Thiết bị tìm kiếm</string>
+    <string name="connect">Thiết bị kết nối</string>
+    <string name="choose_device">chọn thiết bị của bạn</string>
+    <string name="active_disconnect">Đã ngắt kết nối thiết bị hiện tại thành công</string>
+    <string name="not_active_disconnect">Thiết bị bị ngắt kết nối</string>
+    <string name="device_not_connected">thiết bị chưa được kết nối, vui lòng kết nối thiết bị và gửi dữ liệu</string>
+    <string name="send_success">Đã gửi thành công</string>
+    <string name="sending">Đang gửi.....</string>
+    <string name="send_failure">Gửi thất bại</string>
+    <string name="progress_program">Chương trình%1$d</string>
+    <string name="start_send">Bắt đầu gửi</string>
+    <string name="search_device_failed">
+		 \n\n Không tìm thấy thiết bị nào, vui lòng tham khảo các giải pháp sau:
+         \n\n1. Vui lòng kiểm tra thông số kỹ thuật của nguồn điện USB, điện áp không được vượt quá 5V, dòng điện không được thấp hơn 2A và bạn không thể sử dụng USB của máy tính hoặc TV để cấp nguồn cho thiết bị.
+         \n\n2. Vui lòng kiểm tra xem thiết bị đã được bật nguồn và bật nguồn bình thường chưa.
+         \n\n3. Hãy thử tìm kiếm thiết bị ở khoảng cách gần hơn.
+         \n\n4. Vui lòng kiểm tra xem Bluetooth đã được bật chưa, đã bật quyền định vị hay chưa, kéo xuống để làm mới lại trang danh sách thiết bị hoặc nhấp vào nút "Tìm kiếm thiết bị" để tìm kiếm lại thiết bị.
+         \n\n5. Bật lại nguồn thiết bị, thoát APP, sau đó mở lại APP để vào trang danh sách thiết bị và tìm kiếm lại thiết bị.
+         \n\n6. Nếu vẫn gặp sự cố, bạn có thể nhấp vào nút "Trợ giúp và Phản hồi" trên trang cài đặt để vào trang "Trợ giúp và Phản hồi", nhấp vào nút "Liên hệ với chúng tôi" ở dưới cùng để gửi email đến nhóm nhà phát triển để được hỗ trợ Trợ giúp chuyên nghiệp.
+	</string>
+    <string name="connect_device_failed">
+        \n\n Không kết nối được với thiết bị, vui lòng tham khảo các giải pháp sau:
+        \n\n1. Vui lòng kiểm tra cường độ tín hiệu của thiết bị và thử kết nối lại thiết bị ở khoảng cách gần hơn.
+        \n\n2. Bật lại nguồn thiết bị, thoát APP, sau đó mở lại APP để vào trang danh sách thiết bị, tìm kiếm lại thiết bị và kết nối lại thiết bị.
+        \n\n3. Nếu vẫn gặp sự cố, bạn có thể nhấp vào nút "Trợ giúp và Phản hồi" trên trang cài đặt để vào trang "Trợ giúp và Phản hồi", nhấp vào nút "Liên hệ với chúng tôi" ở phía dưới để gửi email đến nhóm nhà phát triển chuyên nghiệp trợ giúp giúp đỡ.
+	</string>
+    <string name="send_data_three_times_and_failed">
+		 \n\n Gửi dữ liệu không thành công, vui lòng tham khảo các giải pháp sau:
+         \n\n1. Vui lòng kiểm tra thông số kỹ thuật của nguồn điện USB, điện áp không được vượt quá 5V, dòng điện không được thấp hơn 2A và bạn không thể sử dụng USB của máy tính hoặc TV để cấp nguồn cho thiết bị.
+         \n\n2. Vui lòng kiểm tra xem thiết bị đã được kết nối thành công chưa, nếu không, vui lòng kết nối lại thiết bị.
+         \n\n3. Vui lòng thử gửi dữ liệu ở khoảng cách gần hơn.
+         \n\n4. Bật nguồn lại thiết bị, thoát APP, sau đó mở lại APP để vào trang danh sách thiết bị, kết nối lại thiết bị và gửi lại dữ liệu.
+         \n\n5. Nếu vẫn còn vấn đề, bạn có thể liên hệ với người bán để trả lại hàng.
+         \n\n6. Bạn cũng có thể nhấp vào nút "Trợ giúp và Phản hồi" trên trang cài đặt để vào trang "Trợ giúp và Phản hồi" và nhấp vào nút "Liên hệ với chúng tôi" ở dưới cùng để gửi email đến nhóm nhà phát triển để được trợ giúp chuyên nghiệp.
+	</string>
+    <string name="color_set">Đặt màu</string>
+    <string name="custom_color">Đặt màu</string>
+    <string name="colorful_color">Đầy màu sắc</string>
+    <string name="colorful_speed">Tốc độ</string>
+    <string name="mode_choose">Chọn chế độ</string>
+    <string-array name="mode_32_string">
+        <item>Tĩnh</item>
+        <item>Xoay sang trái</item>
+        <item>Xoay sang phải</item>
+        <item>Hướng lên</item>
+        <item>Xuống</item>
+        <item>tích lũy</item>
+        <item>Cuộn ảnh</item>
+        <item>Nhấp nháy</item>
+        <item>Xoay sang trái</item>
+        <item>Xoay sang phải</item>
+        <item>Ghi đè trái</item>
+        <item>Ghi đè bên phải</item>、
+        <item>xen kẽ theo chiều ngang</item>
+    </string-array>
+    <string-array name="mode_string">
+        <item>Tĩnh</item>
+        <item>Bên trái</item>
+        <item>Bên phải</item>
+        <item>Hướng lên</item>
+        <item>Xuống</item>
+        <item>Bông tuyết</item>
+        <item>Hình ảnh</item>
+        <item>เลเซอร์</item>
+    </string-array>
+    <string-array name="colorful_32_string">
+        <item>水平滚动</item>
+        <item>水平静态</item>
+        <item>竖直滚动</item>
+        <item>竖直相对滚动</item>
+        <item>跳变</item>
+        <item>水平覆盖</item>
+        <item>水平斜线滚动</item>
+        <item>风车旋转</item>
+    </string-array>
+    <string name="frame">Khung</string>
+    <string name="no_frame">Không có khung</string>
+    <string name="frame_type">Hiệu ứng</string>
+    <string name="frame_speed">Tốc độ</string>
+    <string name="frame_choose">Chọn khung</string>
+    <string-array name="frame_32_string">
+        <item>Xoay chiều kim đồng hồ</item>
+        <item>Xoay ngược chiều kim đồng hồ</item>
+        <item>Nhấp nháy</item>
+        <item>Tĩnh</item>
+    </string-array>
+    <string-array name="frame_32_type_string">
+        <item>Đầy màu sắc1</item>
+        <item>Đầy màu sắc2</item>
+        <item>Đầy màu sắc3</item>
+        <item>Ba màu1</item>
+        <item>Ba màu2</item>
+        <item>Ba màu3</item>
+        <item>Màu đỏ1</item>
+        <item>Màu đỏ2</item>
+        <item>Màu đỏ3</item>
+        <item>Bốn màu1</item>
+        <item>Bốn màu2</item>
+        <item>Bốn màu3</item>
+        <item>Bốn màu4</item>
+        <item>Xanh1</item>
+        <item>Xanh2</item>
+        <item>Xanh3</item>
+        <item>Màu vàng1</item>
+        <item>Màu vàng2</item>
+        <item>Màu vàng3</item>
+    </string-array>
+    <string-array name="auto_color_type_string">
+        <item>七彩向左滚动</item>
+        <item>七彩向右滚动</item>
+        <item>七彩静态</item>
+        <item>七彩向上滚动</item>
+        <item>七彩向下滚动</item>
+        <item>七彩向中间滚动</item>
+        <item>七彩向两边滚动</item>
+        <item>七彩跳变</item>
+        <item>七彩水平向左覆盖</item>
+        <item>七彩水平向右覆盖</item>
+        <item>七彩斜线向左滚动</item>
+        <item>七彩斜线向右滚动</item>
+        <item>七彩向左旋转</item>
+        <item>七彩向右旋转</item>
+    </string-array>
+    <string-array name="coolledu_frame_string">
+        <item>Chiều kim đồng hồ</item>
+        <item>Ngược kim đồng hồ</item>
+        <item>Nháy</item>
+        <item>Tĩnh</item>
+    </string-array>
+    <string-array name="coolledu_frame_type_string">
+        <item>Đầy màu sắc1</item>
+        <item>Đầy màu sắc2</item>
+        <item>Đầy màu sắc3</item>
+        <item>Đầy màu sắc4</item>
+        <item>Ba màu1</item>
+        <item>Ba màu2</item>
+        <item>Ba màu3</item>
+        <item>Màu đỏ1</item>
+        <item>Màu đỏ2</item>
+        <item>Màu đỏ3</item>
+        <item>Bốn màu1</item>
+        <item>Bốn màu2</item>
+        <item>Bốn màu3</item>
+        <item>Bốn màu4</item>
+        <item>Xanh1</item>
+        <item>Xanh2</item>
+        <item>Xanh3</item>
+        <item>Màu vàng1</item>
+        <item>Màu vàng2</item>
+        <item>Màu vàng3</item>
+    </string-array>
+    <string name="to_left">向左</string>
+    <string name="to_right">向右</string>
+    <string name="to_up">向上</string>
+    <string name="to_down">向下</string>
+    <string name="to_center">向中间</string>
+    <string name="to_left_right">向两边</string>
+    <string-array name="colorful_32_left_right">
+        <item>@string/to_left</item>
+        <item>@string/to_right</item>
+    </string-array>
+    <string-array name="colorful_32_up_down">
+        <item>@string/to_up</item>
+        <item>@string/to_down</item>
+    </string-array>
+    <string-array name="colorful_32_center_left_right">
+        <item>@string/to_center</item>
+        <item>@string/to_left_right</item>
+    </string-array>
+    <string name="choose_mode">Chọn chế độ</string>
+    <string name="click_to_add_text">Không có văn bản nào, vui lòng thêm văn bản trước, nhấp vào nút ở góc trên bên phải để thêm và chỉnh sửa văn bản</string>
+    <string name="input_text_dialog_title">Thêm văn bản</string>
+    <string name="edit_text_dialog_title">Sửa văn bản</string>
+    <string name="please_select_text_first">Vui lòng chọn văn bản bạn muốn đặt màu trước, sau đó nhấp vào tùy chọn màu.</string>
+    <string name="add_emoji_color_text_tips">Vui lòng nhập văn bản hoặc biểu tượng cảm xúc, màu sắc, phông chữ và hướng của văn bản có thể được sửa đổi,
+          Sau khi chọn chữ xong các bạn nhấn vào tùy chọn màu sắc để đặt màu cho chữ, ngoài ra các bạn còn có thể chọn bôi đậm chữ, hướng xoay chữ và cũng có thể xem hiệu ứng xem trước</string>
+    <string name="add_emoji_text_tips">Vui lòng nhập văn bản hoặc biểu tượng cảm xúc vào đây trước</string>
+    <string name="add_text_tips">Vui lòng nhập văn bản ở đây trước</string>
+    <string name="bold">In đậm</string>
+    <string name="rotate">để xoay</string>
+    <string-array name="rotate_angle">
+        <item>0°</item>
+        <item>90°</item>
+        <item>180°</item>
+        <item>270°</item>
+    </string-array>
+
+    <string name="text_input_max_number_tips">Rất tiếc, văn bản bạn đã nhập vượt quá số lượng văn bản hiển thị tối đa cho phép và không thể hiển thị được</string>
+
+    <string name="color_edit">Edit color</string>
+    <string name="color_confirm">Save color</string>
+    <string name="choose_select_all">Select all</string>
+    <string name="choose_unselect_all">Unselect all</string>
+
+    <string name="add_draw">Thêm hình vẽ bậy</string>
+    <string name="add_animation">Thêm hoạt ảnh</string>
+    <string name="edit_draw">Chỉnh sửa hình vẽ bậy</string>
+    <string name="delete_draw">Bạn có chắc chắn muốn xóa hình vẽ bậy không?</string>
+    <string name="save_draw">Lưu lại</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="delete">Xóa bỏ</string>
+    <string name="copy">Sao chép</string>
+    <string name="choose_pattern">Chỉnh sửa mẫu</string>
+    <string name="choose_pattern_first">Vui lòng chọn mẫu trước nhé!</string>
+    <string name="long_click_pattern_item_to_do_more">Nhấn và giữ mục danh sách để có nhiều thao tác hơn</string>
+    <string name="program_buttons_description">Chỉnh sửa mô tả nút chức năng</string>
+    <string name="program_buttons_description_one">Số chương trình và thứ tự phát</string>
+    <string name="program_buttons_description_two">Nút điều chỉnh thời gian phát lại chương trình, sau khi điều chỉnh cần gửi lại đến thiết bị để có hiệu lực</string>
+    <string name="edit_buttons_description">Chỉnh sửa mô tả nút chức năng</string>
+    <string name="edit_buttons_description_edit">Nút chỉnh sửa, bấm vào để chỉnh sửa lại nội dung</string>
+    <string name="edit_buttons_description_copy">Nút Copy, click để sao chép nội dung</string>
+    <string name="edit_buttons_description_delete">Nút Xóa, click để xóa nội dung</string>
+    <string name="edit_buttons_description_top">Nút Top, click để đưa nội dung lên trên cùng</string>
+    <string name="edit_buttons_description_bottom">Nút dưới cùng, nhấp để đặt nội dung của mục này ở phía dưới</string>
+    <string name="edit_buttons_description_sort">Nút điều chỉnh thứ tự, nhấn và giữ để kéo nội dung lên xuống để điều chỉnh thứ tự nội dung</string>
+
+    <string name="static_draw">Tĩnh</string>
+    <string name="dynamic_draw">Động</string>
+    <string-array name="material_title">
+        <item>@string/dynamic_draw</item>
+        <item>@string/static_draw</item>
+    </string-array>
+
+    <string name="click_to_add_graffiti">Không có hình vẽ bậy, vui lòng thêm hình vẽ bậy trước, nhấp vào nút ở góc trên bên phải để thêm và chỉnh sửa hình vẽ bậy</string>
+    <string name="ask_to_save">Bạn có chắc chắn muốn thoát và không tiếp tục chỉnh sửa?</string>
+    <string name="choose_all">Chọn tất cả</string>
+
+    <string name="click_to_add_animation">Không có hoạt ảnh, vui lòng thêm hoạt ảnh trước, nhấp vào nút ở góc trên bên phải để thêm và chỉnh sửa hoạt ảnh tùy chỉnh</string>
+    <string name="edit_animation">Chỉnh sửa hoạt ảnh</string>
+    <string name="edit_animation_tips">Mỗi hình ảnh động bao gồm nhiều hình vẽ graffiti tĩnh. Bạn có thể nhấp vào nút ở góc trên bên phải để thêm nhiều hình vẽ graffiti tĩnh để tạo thành hình động hoặc nhấp vào nút ở góc trên bên phải để chỉnh sửa lại nhiều hình vẽ graffiti tĩnh đã được thêm vào. Trượt thanh tiến trình ở trên cùng để thiết lập tốc độ của ảnh động, nhấp vào nút ở góc trên bên trái để lưu ảnh động</string>
+    <string name="animation_speed">Tốc độ</string>
+    <string name="animation_number_exceed">Một hình ảnh động không thể thêm nhiều hơn %1$d hình vẽ bậy tĩnh!</string>
+    <string name="loading_animation">Đang tải dữ liệu....</string>
+    <string name="empty_animation_content_tips">Chưa có hoạt ảnh nào, hoạt ảnh bao gồm nhiều hình vẽ bậy tĩnh, vui lòng nhấp vào nút "+" để thêm hình vẽ bậy tĩnh!</string>
+    <string name="delete_animation_content_tips">Bạn có chắc chắn xóa hoạt ảnh bạn đã thêm không?</string>
+
+    <string name="music_flash_setting_title">Nhịp điệu âm nhạc</string>
+    <string name="music_list">Danh sách phát(%1$d)</string>
+    <string name="close">Đóng</string>
+    <string name="no_music">Tìm kiếm âm nhạc không thành công!</string>
+    <string name="refresh_music">Không tìm kiếm được nhạc, hãy thử tìm kiếm lại nhạc!</string>
+
+    <string name="micro_phone">Nhịp điệu micrô</string>
+    <string name="start_micro_phone">Khởi đầu</string>
+    <string name="stop_micro_phone">Dừng lại</string>
+
+    <string name="click_one_more_time_and_exit">Nhấn lần nữa để thoát!</string>
+    <string name="join_our_telegram">JTham gia nhóm telegram của chúng tôi</string>
+    <string name="join_our_qqchat_group">QQ群</string>
+    <string name="join_our_qqchat_group_fail">您还没有安装QQ，请先安装QQ或者安装的QQ版本不支持!</string>
+    <string name="mirror_set">Màn hình đảo ngược</string>
+    <string name="help_feed_back">Giúp đỡ và phản hồi</string>
+    <string name="can_not_use_email">Không có ứng dụng thư nào được cài đặt, không thể gửi thư, liên hệ thư của chúng tôi là coolled1248@163.com</string>
+    <string name="contact_us">Liên hệ chúng tôi</string>
+    <string name="contact_us_with_email">Liên hệ với chúng tôi: coolled1248@163.com</string>
+    <string name="about_us">Liên hệ chúng tôi</string>
+    <string name="about_us_detail">We are a technology company integrating R&amp;D, production, sales and service.
+         Mainly engaged in LED flexible screens, we focus on the field of LED flexible screens, mainly engaged in a series of products such as flexible screen sets, spliced flexible screens and battery-type flexible screens.
+         It has a strong R&amp;D team and efficient production and assembly lines, and has obtained a number of invention and utility model patents.
+\n\nWe have always been "customer-centric" and committed to providing customers with high-quality, cost-effective products and excellent services.
+         Through continuous innovation, create value for customers and enhance customer competitiveness!
+         We advocate win-win cooperation and look forward to walking with you to create a better future!
+\n\nThe following are the products we are currently selling, please search for the corresponding products in the corresponding channels to purchase:</string>
+
+    <string name="language">Ngôn ngữ</string>
+    <string name="change_language_restart">Bạn có chắc chắn chuyển đổi ngôn ngữ?</string>
+    <string name="chinese_simplify">简体中文</string>
+    <string name="chinese_tradition">繁體中文</string>
+    <string name="english">English</string>
+    <string name="spanish">Español</string>
+    <string name="portuguese">Português</string>
+    <string name="germany">Deutsch</string>
+    <string name="korea">한국어</string>
+    <string name="japan">日本語</string>
+    <string name="russia">Русский</string>
+    <string name="france">Français</string>
+    <string name="italy">Italiano</string>
+    <string name="vietnam">Tiếng Việt</string>
+    <string name="thailand">แบบไทย</string>
+    <string-array name="language_array">
+        <item>@string/english</item>
+        <item>@string/france</item>
+        <item>@string/spanish</item>
+        <item>@string/portuguese</item>
+        <item>@string/germany</item>
+        <item>@string/russia</item>
+        <item>@string/italy</item>
+        <item>@string/korea</item>
+        <item>@string/japan</item>
+        <item>@string/chinese_simplify</item>
+        <item>@string/chinese_tradition</item>
+        <item>@string/vietnam</item>
+        <item>@string/thailand</item>
+    </string-array>
+
+    <string name="user_guide">Để ý!</string>
+    <string name="user_guide_title">Cảm ơn bạn rất nhiều vì đã mua sản phẩm của chúng tôi! Trước khi sử dụng, vui lòng đọc kỹ các biện pháp phòng ngừa sau:</string>
+    <string name="matters_need_to_know">Những vấn đề cần quan tâm:</string>
+    <string name="user_guide_detail">
+         1. Vui lòng xác nhận xem nguồn điện có đáp ứng yêu cầu hay không! Yêu cầu năng lượng của nguồn điện USB là 5V/2A và vui lòng không sử dụng máy tính hoặc điện
+Cổng USB của TV và ô tô cung cấp điện cho thiết bị.
+\n\n2. Vui lòng xác nhận xem nguồn điện có được bật bình thường hay không, công tắc trên dây nguồn có được bật hay không và các đầu nối khác có tiếp xúc tốt hay không.
+\n\n3. Vui lòng xác nhận xem quyền mà APP yêu cầu có được bật hay không và Bluetooth của điện thoại di động có được bật hay không.
+\n\n4. Khi màn hình hiển thị của bạn hoạt động bình thường và hiển thị nội dung, bạn có thể nhấp vào nút [Tiếp theo] trên màn hình để
+Kéo xuống trang danh sách thiết bị của APP để làm mới tìm kiếm và kết nối thiết bị để bắt đầu hành trình khám phá của bạn.
+\n\n5. Nếu bạn cần trợ giúp, vui lòng nhấp vào nút [Liên hệ với chúng tôi] ở cuối màn hình để liên hệ với chúng tôi, chúng tôi rất vui
+Trợ giúp có sẵn và sẽ liên lạc lại với bạn sớm nhất có thể!
+\n\n\n\nMột lần nữa, cảm ơn bạn đã mua hàng và chúc bạn sử dụng vui vẻ!
+       </string>
+    <string name="next">Bước tiếp theo</string>
+    <string name="how_to_use">Làm thế nào để sử dụng?</string>
+
+    <string name="kill_app">Thoát khỏi ứng dụng</string>
+    <string name="remind_later">Nhắc nhở sau</string>
+    <string name="update_now">Cập nhật ngay lập tức</string>
+    <string name="update_failure">Cập nhật không thành công</string>
+
+    <string name="tip">Thủ thuật</string>
+    <string name="go_to_set">Đi tới Cài đặt</string>
+    <string name="cancel">Hủy bỏ</string>
+    <string name="confirm">Xác nhận</string>
+
+    <string name="ble_not_supported">Thiết bị của bạn không hỗ trợ Bluetooth Low Energy (Ble)!</string>
+    <string name="location_permission_tips">Theo giao thức Bluetooth mới nhất của các nhà phát triển Google, các hệ thống Android6.0 trở lên cần bật quyền truy cập vị trí để tìm kiếm thiết bị Bluetooth. Nếu không, không thể tìm kiếm thiết bị nào, chức năng của thiết bị điều khiển sẽ không được sử dụng, ứng dụng sẽ không thể sử dụng và thoát ra và cần phải mở vị trí. Sự cho phép?</string>
+    <string name="location_permission_denied_tips">Nếu quyền vị trí không được bật, thiết bị Bluetooth sẽ không được tìm kiếm, chức năng của thiết bị điều khiển sẽ không khả dụng và ứng dụng sẽ không thể sử dụng và thoát. Bạn có chắc chắn rằng quyền truy cập vị trí chưa được bật không?</string>
+    <string name="gpsNotifyMsg">Nếu quyền vị trí không được bật, thiết bị Bluetooth sẽ không được tìm kiếm, chức năng của thiết bị điều khiển sẽ không khả dụng và ứng dụng sẽ không thể sử dụng và thoát. Bạn có chắc chắn rằng quyền truy cập vị trí chưa được bật không?</string>
+    <string name="bluetooth_not_opened">Nếu không bật Bluetooth, ứng dụng sẽ không thể sử dụng và thoát ra, bạn có chắc chắn không muốn bật Bluetooth không?</string>
+    <string name="gps_not_opened">Nếu không mở chức năng định vị, Bluetooth không thể tìm kiếm thiết bị, ứng dụng sẽ không thể sử dụng và thoát ra, có chắc chắn rằng chức năng định vị không được bật không?</string>
+    <string name="music_permission_tips">Chức năng này yêu cầu quyền truy cập vào tệp nhạc hoặc micrô. Theo yêu cầu hệ thống của Android 6.0 trở lên, cần phải mở quyền lưu trữ để truy cập và phát nhạc. Để truy cập micrô, bạn cần bật quyền micrô, nếu không bạn không thể phát nhạc. Bạn có đồng ý bật quyền lưu trữ và micrô không?</string>
+    <string name="mic_permission_tips">Chức năng này yêu cầu quyền truy cập vào micrô. Theo yêu cầu hệ thống của Android 6.0 trở lên, quyền truy cập vào micrô cần có quyền truy cập vào micrô. Có đồng ý mở quyền micro không?</string>
+    <string name="music_permission_no_tips">Nếu không có quyền lưu trữ và micrô, nhạc sẽ không phát, bạn có chắc chắn mở quyền không?</string>
+    <string name="mic_permission_no_tips">Nếu quyền micrô không được bật thì không thể sử dụng chức năng này. Bạn có chắc chắn bật quyền micrô không?</string>
+    <string name="write_storage_permission_hint">Bạn không có quyền truy cập lưu trữ tệp được ủy quyền, vui lòng thử lại sau khi mở ủy quyền trong cài đặt</string>
+    <string name="open_location_permission_in_the_settings">Vui lòng mở quyền vị trí của APP theo cách thủ công trong phần quản lý quyền của cài đặt hệ thống</string>
+    <string name="open_storage_permission_in_the_settings">Vui lòng mở quyền lưu trữ của APP theo cách thủ công trong phần quản lý quyền của cài đặt hệ thống</string>
+    <string name="open_mic_permission_in_the_settings">Vui lòng mở quyền micrô của APP theo cách thủ công trong phần quản lý quyền của cài đặt hệ thống</string>
+    <string name="open_storage_or_mic_permission_in_the_settings">Vui lòng mở thủ công quyền lưu trữ và micrô của APP trong phần quản lý quyền của cài đặt hệ thống</string>
+    <string name="open_storage_permission_for_update">APP sẽ tự động phát hiện các bản cập nhật phiên bản, cập nhật hình động cố định và hình vẽ bậy, tất cả đều yêu cầu bạn mở quyền lưu trữ để tải xuống dữ liệu mới nhất từ máy chủ và lưu cục bộ. Bạn có đồng ý mở quyền lưu trữ không?</string>
+    <string name="open_storage_permission_for_update_denied">Nếu quyền lưu trữ không được bật, APP sẽ không thể tải xuống dữ liệu mới nhất từ máy chủ và lưu cục bộ, do đó, nó không thể phát hiện bản cập nhật phiên bản và cập nhật hình ảnh động và hình vẽ bậy cố định. Bạn có chắc chắn không mở quyền lưu trữ không?</string>
+    <string name="ask_to_open_ble_permissions">Tìm kiếm và kết nối với các thiết bị Bluetooth năng lượng thấp cần có quyền tìm kiếm và kết nối với thiết bị Bluetooth, nếu không, không thể tìm kiếm và kết nối thiết bị và ứng dụng sẽ không sử dụng được và thoát ra, hãy bật quyền tìm kiếm và kết nối?</string>
+    <string name="ask_to_open_ble_permissions_denied">Nếu bạn không mở quyền tìm kiếm và kết nối thiết bị, ứng dụng sẽ không thể sử dụng và thoát. Bạn có chắc chắn không mở quyền tìm kiếm và kết nối thiết bị không?</string>
+    <string name="please_open_ble_permissions_in_the_settings">Vui lòng mở thủ công tìm kiếm của APP và kết nối các quyền của thiết bị năng lượng thấp Bluetooth trong phần quản lý quyền của cài đặt hệ thống</string>
+
+    <string name="power_title">What kind of power supply does this device require?</string>
+    <string name="power_content">When using this device, please check the USB power supply specification, the voltage should not exceed 5V, and the current should not be lower than 2A. Do not use the USB of a computer or TV to power the device.</string>
+    <string name="maximum_connections">How many devices can the APP support at the same time?</string>
+    <string name="maximum_connections_content">The APP supports connecting multiple devices at the same time. The android system supports connecting up to 7 devices at the same time. The maximum number of connections supported by different types of mobile phones is different. Problems can arise when connecting multiple devices at the same time. It is not recommended to connect too many devices at the same time.</string>
+    <string name="search_device_title">What if the device is not found?</string>
+    <string name="connect_device_title">What if I can\'t connect to the device?</string>
+    <string name="send_data_title">What should I do if sending data fails?</string>
+    <string name="upside_down_title">What if the display is upside down?</string>
+    <string name="upside_down_content">If you encounter the problem that the text or pattern display on the LED screen is reversed (mirror display), you can quickly double-click the power switch (not the switch button of the app) or the control box of the device to adjust, or switch the mirror display on the settings page to adjust.</string>
+    <string name="permission_title">Why are sensitive permissions required?</string>
+    <string name="permission_content">\n\n1. The APP does not collect any personal location information. Since the APP and the device use the Bluetooth low energy protocol, according to the latest Bluetooth protocol of Google developers, the system above Android 6.0 needs to enable the location permission to search for Bluetooth low energy. device, otherwise the device cannot be searched. For details, please refer to: https://developer.android.com/guide/topics/connectivity/bluetooth-le
+          \n\n2. When you grant file storage access, the APP will automatically search for music files in your phone, and then display them in the music list. If the music list is not displayed, please first check whether the APP\'s file storage access permission is authorized. If file storage access is not enabled, music files cannot be loaded and displayed; then you will need to manually download music to your phone or import music files to your phone from a computer. The music page automatically loads and displays the music.
+          \n\n3 The APP automatic version update detection function requires you to authorize the file storage access permission to download the APP installation file</string>
+    <string name="sound_title">How to use the music and microphone functions?</string>
+    <string name="sound_content">The Music and Mic function is a music rhythm function. After entering the music and microphone page, you need to enable file storage and microphone permissions to use it. After these permissions are authorized, the APP will automatically search for local music files on the music page and load them into the music list. During the music playback process, the APP will process the data of the music rhythm and control the LED display to rhythm with the music rhythm. Therefore, , you need to download music files in your Android phone in advance or import music files into your phone to use the music function. On the microphone page, the APP will collect and process the sound of the outside world, and control the LED display to rhythm with the rhythm of the outside sound.</string>
+    <string name="password_title">How does the password protection function work?</string>
+    <string name="password_content">Our devices come in different models, some models are password protected and some are not. After a device that supports password protection is successfully connected, the APP needs to verify the password with the device. The default password is 00000. After each connection is successful, you need to verify the password. If the password is not verified after one minute, the device will automatically disconnect. If the verification fails within one minute, the device will be disconnected from the APP. When the APP connects to the device, the APP cannot send data but the password verification is unsuccessful\n\n
+You can also manually set a password to connect to the device. The password consists of six digits. After the password is set successfully and the device is successfully connected, the APP uses the password you set to verify the password with the device. If you forget the password, you can only restore the device to factory settings by pressing and holding the power button of the device. \n\n
+In the device list, you can click the Password button in the options to change the password.</string>
+    <string name="input_limited_content">Due to the limited storage space of the device, the text input content is limited. The maximum number of input characters supported by the device is related to the number of columns required to display the text. When you are entering text, if the text content you enter exceeds the maximum number of characters supported by the device, the APP will remind you The number of characters entered exceeds the maximum supported display count.</string>
+    <string name="input_limited_title">Why is the number of text input limited?</string>
+    <string name="ask_for_help_content">When the help and feedback we provide still can\'t help you, you can send me an email for help, our email is: coolled1248@163.com; you can also click on the telegram group entry on the APP\'s settings page to join Our telegram group communicates with users of the community for help.</string>
+    <string name="ask_for_help_title">What should I do if the above content still can\'t solve your problem?</string>
+    <string name="device_not_work_title">What if the equipment does not work?</string>
+    <string name="device_not_work_content">Please check whether the USB interface has power and is a 5V/2A interface, whether the switch of the power cord is turned off, or whether the contact is good. You can try to power on again. Under normal circumstances, as long as the power is turned on, the screen will light up and work normally.</string>
+
+    <string-array name="help_titles">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_title</item>
+        <item>@string/power_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/maximum_connections</item>
+        <item>@string/send_data_title</item>
+        <item>@string/input_limited_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/permission_title</item>
+        <item>@string/sound_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_content</item>
+        <item>@string/power_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/maximum_connections_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/input_limited_content</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/permission_content</item>
+        <item>@string/sound_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="text_update_describe">
+      This interface has been updated, mainly:
+\n1. Added effect preview function.
+\n2. Add bold and thin options, add text rotation
+\n3. Add mode selection to solve the problem of text being cut off.
+\n4. Add a Send Preview button.
+    </string>
+    <string name="text_update_describe_end">
+     To review this post again, click the tip button in the upper right corner.
+    </string>
+    <string name="brightness">độ sáng</string>
+    <string name="auto_play">自动播放</string>
+    <string name="help_center">Trung tâm trợ giúp</string>
+    <string name="app_version_update">Kiểm tra cập nhật</string>
+    <string name="checking_update">Đang kiểm tra các bản cập nhật phiên bản trong nền!</string>
+    <string name="newest_version_no_need_to_update">Đã là phiên bản mới nhất!</string>
+    <string name="ask_to_update">Bạn có chắc chắn muốn cập nhật không?</string>
+    <string name="ask_to_force_update">Bạn có chắc chắn buộc cập nhật?</string>
+    <string name="hardware_version_update">Nâng cấp phần cứng</string>
+    <string name="hardware_version_update_content">Phần cứng hiện tại có thể được nâng cấp. Bạn có muốn nâng cấp ngay lập tức?</string>
+    <string name="youtube">youtube</string>
+    <string name="twitter">twitter</string>
+    <string name="tiktok">tiktok</string>
+    <string name="douyin">抖音</string>
+    <string name="qq">qq</string>
+    <string name="email">Gửi email cho chúng tôi</string>
+    <string name="business">商务</string>
+    <string name="edit_program">Sửa chương trình</string>
+    <string name="add_program">Thêm chương trình</string>
+    <string name="save_program_name_title">Lưu chương trình</string>
+    <string name="save_program_name_hint">Vui lòng nhập tên chương trình bạn muốn lưu</string>
+    <string name="save_program_input_empty">Đầu vào trống, vui lòng nhập tên chương trình bạn muốn lưu!</string>
+    <string name="please_add_program_content">Chưa có nội dung, vui lòng chỉnh sửa nội dung chương trình trước!</string>
+    <string name="input_over_max_number">Có thể nhập tối đa 150 ký tự!</string>
+    <string name="add_text">Thêm văn bản</string>
+    <string name="edit_text">Sửa văn bản</string>
+    <string name="add_content">Thêm văn bản</string>
+    <string name="edit_content">Thêm văn bản</string>
+    <string name="choose_template">Chọn bản mẫu</string>
+    <string name="please_choose_program_first">Vui lòng chọn chương trình trước khi gửi!</string>
+    <string name="please_choose_material">Hãy chọn một chất liệu!</string>
+    <string-array name="help_titles_32">
+        <item>@string/device_not_work_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/send_data_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content_32">
+        <item>@string/device_not_work_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="long_click_to_share_desc">Nhấn và giữ nội dung trong danh sách để \"chia sẻ\" nội dung</string>
+    <string name="share_function_title">Mô tả chức năng chia sẻ</string>
+    <string name="click_to_share_desc">Chia sẻ: Thông qua \"Chức năng chia sẻ\", nội dung đã chỉnh sửa có thể được chia sẻ với những người dùng khác thông qua \"nền tảng xã hội\" của bên thứ ba
+\n\nNhập: Người dùng nhận nội dung được chia sẻ có thể nhập nội dung đó bằng cách chọn \"COOILED1248\" trong giao diện chức năng \"Mở bằng ứng dụng khác\".</string>
+    <string name="import_data_error">Định dạng dữ liệu đã nhập không chính xác.</string>
+    <string name="import_device_error">Loại dữ liệu đã nhập không khớp với thiết bị.</string>
+    <string name="check_in_animation_list_page">Vui lòng kiểm tra danh sách hoạt hình.</string>
+    <string name="check_in_graffiti_list_page">Vui lòng kiểm tra danh sách graffiti.</string>
+    <string name="check_in_program_list_page">Vui lòng kiểm tra trong danh sách chương trình.</string>
+    <string name="pixel">Pixel:%1$dx%2$d</string>
+    <string name="import_success">Đã nhập thành công</string>
+    <string name="import_failure">Nhập không thành công</string>
+    <string name="drive_content">Nội dung lái xe</string>
+    <string name="choose_drive_state">Chọn tiểu bang</string>
+    <string name="key_edit">Chỉnh sửa phím</string>
+    <string name="drive_forward">Đi thẳng</string>
+    <string name="drive_left">Rẽ trái</string>
+    <string name="drive_right">Rẽ phải</string>
+    <string name="drive_emergency">Cấp cứu</string>
+    <string name="drive_park">hãm</string>
+    <string name="drive_distance">Km</string>
+    <string name="drive_speed">Tốc độ</string>
+    <string name="drive_time">Thời gian</string>
+    <string-array name="drive_state">
+        <item>@string/drive_forward</item>
+        <item>@string/drive_left</item>
+        <item>@string/drive_right</item>
+        <item>@string/drive_park</item>
+        <item>@string/drive_emergency</item>
+    </string-array>
+    <string name="enable_password">Bạn có muốn kích hoạt chức năng mật khẩu?</string>
+    <string name="need_gps_open">Để có được dữ liệu hiệu suất, bạn cần bật quyền GPS. Vui lòng bật quyền định vị GPS theo cách thủ công?</string>
+    <string name="gps_not_open_cannot_get_motion_data">Nếu không bật quyền định vị GPS, bạn sẽ không thể lấy được dữ liệu hiệu suất.</string>
+    <string name="need_location_permission">Để có được dữ liệu chuyển động, cần phải lấy được thông tin vị trí của thiết bị. Bạn có đồng ý lấy thông tin vị trí của thiết bị không?</string>
+    <string name="need_location_permission_denied">Để có được dữ liệu chuyển động, bạn cần lấy thông tin vị trí của thiết bị. Nếu không thì không thể lấy được dữ liệu chuyển động. Bạn có chắc chắn không đồng ý lấy thông tin vị trí của thiết bị không?</string>
+    <string name="need_location_permission_denied_tips">Nếu bạn không đồng ý lấy thông tin vị trí của thiết bị, bạn không thể lấy dữ liệu chuyển động!</string>
+    <string name="need_image_permission">Để nhập ảnh, bạn cần bật quyền lưu trữ hoặc quyền đọc thư viện ảnh hệ thống. Bạn có đồng ý kích hoạt nó không?</string>
+    <string name="need_image_permission_denied">Không thể nhập ảnh nếu không bật quyền lưu trữ hoặc truy cập thư viện ảnh hệ thống. Bạn có chắc chắn không bật quyền lưu trữ hoặc truy cập thư viện ảnh hệ thống không?</string>
+    <string name="need_image_permission_denied_tips">Không thể nhập ảnh nếu không bật quyền lưu trữ hoặc quyền đọc thư viện ảnh hệ thống!</string>
+    <string name="share">Chia sẻ</string>
+    <string name="to_top">Lên trên cùng</string>
+
+    <string name="image">Hình ảnh</string>
+    <!--    <string name="confirm">确定</string>-->
+    <string name="preview">Xem trước</string>
+    <string name="select">Chọn</string>
+    <string name="all_picture">Tất cả ảnh</string>
+    <string name="confirm_maxcount">Xác nhận(%1$d/%2$d)</string>
+    <string name="confirm_count">Xác nhận(%1$d)</string>
+    <string name="preview_count">Xem trước(%1$d)</string>
+    <string name="scaleDownShowBehavior">com.winfo.photoselector.widget.ScaleDownShowBehavior</string>
+    <string name="need_camera_permission">Chụp ảnh cần phải bật quyền camera. Bạn có đồng ý bật nó lên không?</string>
+    <string name="need_camera_permission_denied">Bạn không thể chụp ảnh nếu không bật quyền camera. Bạn có chắc chắn không muốn bật quyền sử dụng máy ảnh không?</string>
+    <string name="need_camera_permission_denied_tips">Bạn không thể chụp ảnh mà không bật quyền camera!</string>
+    <string name="upgrade_success">Nâng cấp phần cứng thành công!</string>
+    <string name="upgrade_failed">Nâng cấp phần cứng không thành công!</string>
+    <string name="reload">Tải lại</string>
+    <string name="no_data_for_now">Chưa có nội dung</string>
+    <string name="get_data_failed">Không lấy được dữ liệu!</string>
+    <string name="item_not_load_finished">Vật liệu đã chọn chưa được tải thành công!</string>
+    <string name="no_network_please_check">Mạng không khả dụng, vui lòng kiểm tra cài đặt mạng</string>
+    <string name="font_size">Cỡ chữ</string>
+    <string name="font_spacing">khoảng cách</string>
+    <string name="frame_number">Khung</string>
+    <string name="add_new">Thêm vào</string>
+    <string name="move_to_last_frame">Di chuyển đến khung trước đó</string>
+    <string name="move_to_next_frame">Move to the previous frame</string>
+    <string name="text_size_auto_fit">thích nghi</string>
+    <string name="distance">Khoảng cách</string>
+    <string name="speed_unit">Đơn vị tốc độ</string>
+    <string name="kms">km/h</string>
+    <string name="km">km</string>
+    <string name="mph">MPH</string>
+    <string name="mi">mi</string>
+    <string-array name="speed_unit_arry">
+        <item>@string/kms</item>
+        <item>@string/mph</item>
+    </string-array>
+    <string name="import_image_tips">Chức năng này có thể nhập ảnh từ album điện thoại di động.
+Tuy nhiên, do độ phân giải của màn hình LED thấp nên các hình ảnh phức tạp không thể hiển thị rõ ràng.
+Vui lòng phóng to hình ảnh khi sử dụng để hiển thị chi tiết. Đối với LOGO, từ ngữ quảng cáo sẽ có tác dụng tốt hơn.</string>
+    <string name="coolledx_long_click_to_edit_imge_tips">Nhấn và giữ nội dung trong danh sách để "chỉnh sửa" nội dung.
+Sau khi chỉnh sửa xong hãy lưu lại.
+Có thể được xem trong danh sách graffiti hoặc hoạt hình</string>
+    <string name="not_remind_again">Đừng nhắc nữa</string>
+    <string name="color_palette">Bảng màu</string>
+    <string name="common_color">Màu sắc thông thường</string>
+    <string name="copy_area_success">Đã sao chép thành công</string>
+    <string name="please_select_area">Vui lòng chọn một khu vực</string>
+    <string name="please_copy_area">Xin hãy sao chép khu vực</string>
+    <string name="rgb">RGB</string>
+    <string name="hsl">HSL</string>
+    <string-array name="color_palette_bar">
+        <item>@string/hsl</item>
+        <item>@string/rgb</item>
+    </string-array>
+    <string name="discover">Khám phá</string>
+    <string name="timer_switch">hẹn giờ</string>
+    <string name="alarm_clock">Đồng hồ báo thức</string>
+    <string name="reminder">lời nhắc nhở</string>
+    <string name="countdown">Đếm ngược</string>
+    <string name="stopwatch">Đồng hồ bấm giờ</string>
+    <string name="scoreboard">Ghi điểm</string>
+    <string name="clock">Đồng hồ</string>
+    <string name="please_choose_clock_style">Vui lòng chọn kiểu đồng hồ!</string>
+    <string name="lighting">灯光</string>
+    <string name="score_board_tips">
+        1.Trượt lên và xuống để điều chỉnh điểm\n
+        2.Nhấp để tăng điểm\n
+        3.Nhấn và giữ bản nhạc để chỉnh sửa</string>
+    <string name="score_board_tips1">
+        Nhấn và giữ bản nhạc để chỉnh sửa</string>
+    <string name="sync_status">Đang đồng bộ hóa...</string>
+    <string name="restore_score_board">Khôi phục bảng điểm?</string>
+    <string name="clear">Rõ ràng</string>
+    <string name="edit_score">Chỉnh sửa Điểm</string>
+    <string name="edit_score_input_hint">Vui lòng nhập giá trị từ 0 đến 999</string>
+    <string name="edit_score_total_input_hint">Vui lòng nhập giá trị từ 0 đến 9</string>
+    <string name="timer_switch_open">Khởi nghiệp</string>
+    <string name="timer_switch_close">Tắt máy</string>
+    <string name="timer_switch_repeat">Lặp lại</string>
+    <string name="timer_switch_task">Nhiệm vụ</string>
+    <string name="timer_switch_edit">Chỉnh sửa thời gian</string>
+    <string name="timer_switch_delete">Xóa bỏ</string>
+    <string name="timer_switch_mon">Mon</string>
+    <string name="timer_switch_tue">Tue</string>
+    <string name="timer_switch_wed">Wed</string>
+    <string name="timer_switch_thu">Thur</string>
+    <string name="timer_switch_fri">Fri</string>
+    <string name="timer_switch_sat">Sat</string>
+    <string name="timer_switch_sun">Sun</string>
+    <string name="timer_switch_never">KHÔNG</string>
+    <string name="timer_switch_four_items_at_most">Hỗ trợ tối đa bốn công tắc hẹn giờ!</string>
+    <string name="rotate_display">Màn hình lật</string>
+    <string name="rotate_display_no">Không lật</string>
+    <string name="rotate_display_xy">Lật XY</string>
+    <string name="rotate_display_x">X-Lật</string>
+    <string name="rotate_display_y">Y-lật</string>
+    <string name="hide_or_show_device_id">Hiển thị ID bật nguồn</string>
+    <string name="remote">Điều khiển từ xa</string>
+    <string name="remote_is_support_info">Nếu model không bao gồm điều khiển từ xa, vui lòng tắt chức năng này</string>
+    <string name="hour">h</string>
+    <string name="minute">m</string>
+    <string name="seconds">s</string>
+    <string name="reset">Cài lại</string>
+    <string-array name="ux_lights_title">
+        <item>@string/color</item>
+        <item>@string/mode</item>
+    </string-array>
+    <string name="ask_to_delete_color">Bạn có muốn xóa màu không?</string>
+    <string name="moving_internal">Khoảng di chuyển</string>
+    <string name="max_device_connect_at_the_same_time">Hỗ trợ kết nối tối đa 3 thiết bị cùng một lúc!</string>
+    <string name="device_choose">Lựa chọn thiết bị</string>
+    <string name="auto_sync">Tự động đồng bộ</string>
+    <string name="choose_device_before_send">Vui lòng chọn thiết bị trước khi gửi!</string>
+    <string name="choose_device_send_tip">Nếu bạn cần thiết lập thủ công nhiều thiết bị để hiển thị đồng bộ, bạn có thể nhấp vào nút chuyển đổi hoặc tắt nguồn và khởi động lại nhiều thiết bị cùng lúc.</string>
+    <string name="mirror_text">Gương</string>
+    <string name="phone_album">Album ảnh</string>
+    <string name="devil_eyes">Mắt quỷ</string>
+    <string name="add_devil_eyes">Thêm Mắt Quỷ</string>
+    <string name="edit_devil_eyes">Chỉnh sửa Mắt Quỷ</string>
+    <string name="swap_screen_order">Hoán đổi thứ tự màn hình</string>
+    <string name="swap_screen_order_tips">Nếu nội dung hiển thị trên màn hình không đúng, vui lòng kiểm tra [Hoán đổi thứ tự màn hình]</string>
+    <string name="devil_eyes_content">Nội dung mắt quỷ</string>
+    <string name="connect_two_device_at_most">Kết nối hai thiết bị nhiều nhất!</string>
+    <string name="please_edit_devil_eyes">Vui lòng chỉnh sửa Mắt quỷ!</string>
+    <string name="added_the_program_list">Đã lưu vào danh sách chương trình!</string>
+    <string name="only_enlish_supported">Chỉ có thể nhập các ký tự và ký hiệu tiếng Anh</string>
+    <string name="dynamic_text">Văn bản động</string>
+    <string name="dynamic_text_mode">Hiệu ứng động</string>
+    <string-array name="dynamic_text_mode_list">
+        <item>Thu phóng</item>
+        <item>@string/rotate</item>
+        <item>Bay vào</item>
+        <item>Lật</item>
+        <item>Lễ bế mạc</item>
+        <item>Sáng lên</item>
+        <item>Đường dây</item>
+        <item>Nảy lên</item>
+<!--        <item>Máy đánh chữ</item>-->
+        <item>Hình quạt</item>
+    </string-array>
+    <string name="bg_image">Hình nền</string>
+    <string name="no_bg_image">Không có nền</string>
+    <string name="have_bg_image">Lý lịch</string>
+    <string name="please_input_new_show_speed">Vui lòng nhập một số từ 1-100</string>
+    <string name="please_input_new_stay_time">Vui lòng nhập một số từ 0-60</string>
+    <string name="max_dynamic_text_input_exceeded">Đã vượt quá giới hạn nhập văn bản tối đa!</string>
+</resources>

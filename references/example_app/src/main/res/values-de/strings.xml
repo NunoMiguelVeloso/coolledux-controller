@@ -1,0 +1,750 @@
+<resources>
+    <string name="app_name">CoolLED1248</string>
+    <string name="app_is_running">CoolLED1248 läuft</string>
+    <string name="light">Licht</string>
+    <string name="message">Text</string>
+    <string name="text">Text</string>
+    <string name="material">Material</string>
+    <string name="icon">Pattern</string>
+    <string name="draw">Graffiti</string>
+    <string name="animation">Animation</string>
+    <string name="music">Musik</string>
+    <string name="rhythm">Rhythmus</string>
+    <string name="device_mic">Gerät</string>
+    <string name="local_mic">Mikrofon</string>
+    <string-array name="rhythm_mode_one_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+        <item>@string/device_mic</item>
+    </string-array>
+    <string-array name="rhythm_mode_two_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+    </string-array>
+    <string name="set">Einstellungen</string>
+    <string name="program">Programm</string>
+    <string name="drive">Fahren</string>
+    <string name="send">Senden</string>
+    <string name="developing_and_wait">In diesem Modus gibt es derzeit keinen Vorschaueffekt,
+der tatsächliche Anzeigeeffekt des Geräts hat Vorrang!</string>
+    <string name="ask_donot_save_and_ext">Du hast noch nicht gespeichert, willst du speichern und beenden?</string>
+    <string name="no_content_tip">Es sind noch keine Inhalte vorhanden. Klicken Sie bitte oben rechts auf den "+"-Button, um ein Programm hinzuzufügen.</string>
+    <string name="template">Schablone</string>
+    <string name="click_to_edit">Zum Bearbeiten klicken</string>
+    <string name="text_area">文字编辑区域</string>
+    <string name="text_area_one">文字编辑区域1</string>
+    <string name="text_area_two">文字编辑区域2</string>
+    <string name="color">Farbe</string>
+    <string name="show_speed">Anzeige der Geschwindigkeit: </string>
+    <string name="stay_time">Dauer des Aufenthalts: </string>
+    <string name="show_speed_title">Anzeige der Geschwindigkeit</string>
+    <string name="stay_time_title">Dauer des Aufenthalts</string>
+    <string name="mode">Modus</string>
+    <string name="program_max_count_tip">Wählen Sie bis zu neun Programme aus, die gleichzeitig gesendet werden sollen!</string>
+
+    <string-array name="pattern_title">
+        <item>@string/material</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string_for536">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+    </string-array>
+    <string-array name="mode_title_string_for16192">
+        <item>@string/text</item>
+    </string-array>
+
+    <string name="please_input">Bitte Text eingeben</string>
+    <string name="device_tip">Tippen und halten Sie, um das Gerät umzubenennen</string>
+    <string name="rename_title">Benennen Sie Ihr Gerät um</string>
+    <string name="input_device_name_hint">Bitte geben Sie einen neuen Gerätenamen ein</string>
+    <string name="input_device_name_empty">Eingabe ist leer!</string>
+
+    <string name="password">PASSWORT</string>
+    <string name="password_input">Setzen Sie ein Passwort</string>
+    <string name="password_input_hint">Bitte geben Sie ein sechsstelliges Passwort ein</string>
+    <string name="password_empty">Passworteingabe ist leer!</string>
+    <string name="password_setting">Passwort einstellen</string>
+    <string name="password_change">Passwort ändern</string>
+    <string name="password_wrong">Falsches Passwort</string>
+    <string name="password_check_failure">The connection password verification failed and the device was disconnected</string>
+    <string name="password_check_success">Die Passwortüberprüfung war erfolgreich</string>
+    <string name="password_set_failure">Fehler beim Festlegen des Passworts</string>
+    <string name="password_set_success">Passwort erfolgreich festgelegt</string>
+    <string name="before_the_last_verify_success_you_can_not_connect_the_next_device">Sie können keine Verbindung zum nächsten Gerät herstellen, bis das vorherige Gerät verbunden ist und das Kennwort erfolgreich verifiziert wurde</string>
+
+    <string name="device_list">Geräteliste</string>
+    <string name="device_connected_but_closed">Das Gerät ist angeschlossen, aber ausgeschaltet und kann keine Daten senden. Bitte schalten Sie das Gerät ein und senden Sie Daten</string>
+    <string name="un_connect">Nicht verbunden</string>
+    <string name="connect_count">Angeschlossen(%1$d)</string>
+    <string name="search_device">Gerät suchen</string>
+    <string name="connect">Gerät verbinden</string>
+    <string name="choose_device">Wählen Sie Ihr Gerät</string>
+    <string name="active_disconnect">Die aktuelle Geräteverbindung wurde erfolgreich getrennt</string>
+    <string name="not_active_disconnect">Gerät ist getrennt</string>
+    <string name="device_not_connected">Das Gerät ist nicht verbunden, bitte verbinden Sie das Gerät und senden Sie Daten</string>
+    <string name="send_success">Erfolgreich verschickt</string>
+    <string name="sending">Senden.....</string>
+    <string name="send_failure">Fehler beim Senden</string>
+    <string name="progress_program">Programm%1$d</string>
+    <string name="start_send">Senden beginnen</string>
+    <string name="search_device_failed">
+		\n\n Kein Gerät gefunden, siehe folgende Lösungen:
+        \n\n1. Bitte überprüfen Sie die Spezifikationen des USB-Netzteils, die Spannung sollte 5 V nicht überschreiten, der Strom sollte nicht niedriger als 2 A sein, und Sie können den USB eines Computers oder Fernsehers nicht verwenden, um das Gerät mit Strom zu versorgen.
+        \n\n2. Bitte überprüfen Sie, ob das Gerät eingeschaltet und normal eingeschaltet ist.
+        \n\n3. Bitte versuchen Sie, das Gerät aus größerer Entfernung zu durchsuchen.
+        \n\n4. Bitte überprüfen Sie, ob Bluetooth eingeschaltet ist, ob die Standortberechtigung eingeschaltet ist, ziehen Sie nach unten, um die Gerätelistenseite erneut zu aktualisieren, oder klicken Sie auf die Schaltfläche "Gerät suchen", um erneut nach dem Gerät zu suchen.
+        \n\n5. Schalten Sie das Gerät wieder ein, beenden Sie die APP und öffnen Sie die APP erneut, um die Gerätelistenseite aufzurufen und erneut nach dem Gerät zu suchen.
+        \n\n6. Wenn Sie weiterhin Probleme haben, können Sie auf der Einstellungsseite auf die Schaltfläche "Hilfe und Feedback" klicken, um die Seite "Hilfe und Feedback" aufzurufen. Klicken Sie unten auf die Schaltfläche "Kontaktieren Sie uns", um eine E-Mail zu senden an das Entwicklerteam für Unterstützung Professionelle Hilfe.
+	</string>
+    <string name="connect_device_failed">
+		\n\n Verbindung zum Gerät fehlgeschlagen, bitte lesen Sie die folgenden Lösungen:
+          \n\n1. Bitte überprüfen Sie die Signalstärke des Geräts und versuchen Sie, das Gerät in geringerer Entfernung erneut zu verbinden.
+\n\n2. Schalten Sie das Gerät wieder ein, beenden Sie die APP, öffnen Sie die APP erneut, um die Gerätelistenseite aufzurufen, suchen Sie erneut nach dem Gerät und verbinden Sie das Gerät erneut.
+          \n\n3. Wenn Sie weiterhin Probleme haben, können Sie auf der Einstellungsseite auf die Schaltfläche "Hilfe und Feedback" klicken, um die Seite "Hilfe und Feedback" aufzurufen. Klicken Sie unten auf die Schaltfläche "Kontaktieren Sie uns", um eine E-Mail zu senden an das Entwicklerteam für professionelle Hilfe.
+	</string>
+    <string name="send_data_three_times_and_failed">
+		\n\n Daten konnten nicht gesendet werden, bitte sehen Sie sich die folgenden Lösungen an:
+         \n\n1. Bitte überprüfen Sie die Spezifikationen des USB-Netzteils, die Spannung sollte 5 V nicht überschreiten, der Strom sollte nicht niedriger als 2 A sein, und Sie können den USB eines Computers oder Fernsehers nicht verwenden, um das Gerät mit Strom zu versorgen.
+         \n\n2. Bitte überprüfen Sie, ob das Gerät erfolgreich verbunden wurde, falls nicht, verbinden Sie das Gerät bitte erneut.
+         \n\n3. Bitte versuchen Sie, Daten aus geringerer Entfernung zu senden.
+         \n\n4. Schalten Sie das Gerät wieder ein, beenden Sie die APP, öffnen Sie die APP erneut, um die Gerätelistenseite aufzurufen, verbinden Sie das Gerät erneut und senden Sie erneut Daten.
+         \n\n5. Wenn das Problem weiterhin besteht, können Sie sich an den Verkäufer wenden, um den Artikel zurückzusenden.
+         \n\n6. Sie können auch auf der Einstellungsseite auf die Schaltfläche "Hilfe und Feedback" klicken, um die Seite "Hilfe und Feedback" aufzurufen, und unten auf die Schaltfläche "Kontaktieren Sie uns", um eine E-Mail an das Entwicklerteam zu senden für professionelle Hilfe.
+	</string>
+    <string name="color_set">Farbe einstellen</string>
+    <string name="custom_color">DIY-Farbe</string>
+    <string name="colorful_color">Bunt</string>
+    <string name="colorful_speed">Speed</string>
+    <string name="mode_choose">Modus wählen</string>
+    <string-array name="mode_32_string">
+        <item>Statisch</item>
+        <item>Kontinuierlich nach links verschieben</item>
+        <item>Kontinuierlich nach rechts verschieben</item>
+        <item>Nach oben</item>
+        <item>Runter</item>
+        <item>Akkumulation</item>
+        <item>Bild scrollen</item>
+        <item>Blitzen</item>
+        <item>Nach links schwenken</item>
+        <item>Nach rechts schwenken</item>
+        <item>Überschreiben Sie links</item>
+        <item>Überschreiben Sie rechts</item>、
+        <item>Horizontal eingestreut</item>
+    </string-array>
+    <string-array name="coolledu_mode_string">
+        <item>Statisch</item>
+        <item>Kontinuierlich nach links verschieben</item>
+        <item>Kontinuierlich nach rechts verschieben</item>
+        <item>Nach oben</item>
+        <item>Runter</item>
+        <item>Akkumulation</item>
+        <item>Bild scrollen</item>
+        <item>Blitzen</item>
+        <item>Nach links schwenken</item>
+        <item>Nach rechts schwenken</item>
+        <item>Überschreiben Sie links</item>
+        <item>Überschreiben Sie rechts</item>、
+        <item>Horizontal eingestreut</item>
+    </string-array>
+    <string-array name="mode_string">
+        <item>Statisch</item>
+        <item>Nach links</item>
+        <item>Rechts</item>
+        <item>Nach oben</item>
+        <item>Daunen</item>
+        <item>Schneeflocke</item>
+        <item>Bilder</item>
+        <item>Laser</item>
+    </string-array>
+    <string-array name="colorful_32_string">
+        <item>水平滚动</item>
+        <item>水平静态</item>
+        <item>竖直滚动</item>
+        <item>竖直相对滚动</item>
+        <item>跳变</item>
+        <item>水平覆盖</item>
+        <item>水平斜线滚动</item>
+        <item>风车旋转</item>
+    </string-array>
+    <string name="frame">Grenze</string>
+    <string name="no_frame">Keine Grenze</string>
+    <string name="frame_type">Effekt</string>
+    <string name="frame_speed">Speed</string>
+    <string name="frame_choose">Wählen Sie Rand</string>
+    <string-array name="frame_32_string">
+        <item>Rechtslauf</item>
+        <item>Linkslauf</item>
+        <item>Blitzen</item>
+        <item>Statisch</item>
+    </string-array>
+    <string-array name="frame_32_type_string">
+        <item>Bunt1</item>
+        <item>Bunt2</item>
+        <item>Bunt3</item>
+        <item>Trikolore1</item>
+        <item>Trikolore2</item>
+        <item>Trikolore3</item>
+        <item>Rot1</item>
+        <item>Rot2</item>
+        <item>Rot3</item>
+        <item>Vierfarbig1</item>
+        <item>Vierfarbig2</item>
+        <item>Vierfarbig3</item>
+        <item>Vierfarbig4</item>
+        <item>Grün1</item>
+        <item>Grün2</item>
+        <item>Grün3</item>
+        <item>Gelb1</item>
+        <item>Gelb2</item>
+        <item>Gelb3</item>
+    </string-array>
+    <string-array name="coolledu_frame_string">
+        <item>Rechtslauf</item>
+        <item>Linkslauf</item>
+        <item>Blitzen</item>
+        <item>Statisch</item>
+    </string-array>
+    <string-array name="coolledu_frame_type_string">
+        <item>Bunt1</item>
+        <item>Bunt2</item>
+        <item>Bunt3</item>
+        <item>Bunt4</item>
+        <item>Trikolore1</item>
+        <item>Trikolore2</item>
+        <item>Trikolore3</item>
+        <item>Rot1</item>
+        <item>Rot2</item>
+        <item>Rot3</item>
+        <item>Vierfarbig1</item>
+        <item>Vierfarbig2</item>
+        <item>Vierfarbig3</item>
+        <item>Vierfarbig4</item>
+        <item>Grün1</item>
+        <item>Grün2</item>
+        <item>Grün3</item>
+        <item>Gelb1</item>
+        <item>Gelb2</item>
+        <item>Gelb3</item>
+    </string-array>
+    <string-array name="auto_color_type_string">
+        <item>七彩向左滚动</item>
+        <item>七彩向右滚动</item>
+        <item>七彩静态</item>
+        <item>七彩向上滚动</item>
+        <item>七彩向下滚动</item>
+        <item>七彩向中间滚动</item>
+        <item>七彩向两边滚动</item>
+        <item>七彩跳变</item>
+        <item>七彩水平向左覆盖</item>
+        <item>七彩水平向右覆盖</item>
+        <item>七彩斜线向左滚动</item>
+        <item>七彩斜线向右滚动</item>
+        <item>七彩向左旋转</item>
+        <item>七彩向右旋转</item>
+    </string-array>
+    <string name="to_left">向左</string>
+    <string name="to_right">向右</string>
+    <string name="to_up">向上</string>
+    <string name="to_down">向下</string>
+    <string name="to_center">向中间</string>
+    <string name="to_left_right">向两边</string>
+    <string-array name="colorful_32_left_right">
+        <item>@string/to_left</item>
+        <item>@string/to_right</item>
+    </string-array>
+    <string-array name="colorful_32_up_down">
+        <item>@string/to_up</item>
+        <item>@string/to_down</item>
+    </string-array>
+    <string-array name="colorful_32_center_left_right">
+        <item>@string/to_center</item>
+        <item>@string/to_left_right</item>
+    </string-array>
+    <string name="choose_mode">Modus auswählen</string>
+    <string name="click_to_add_text">Es gibt keinen Text, bitte fügen Sie zuerst Text hinzu, klicken Sie auf die Schaltfläche in der oberen rechten Ecke, um Text hinzuzufügen und zu bearbeiten</string>
+    <string name="input_text_dialog_title">Text hinzufügen</string>
+    <string name="edit_text_dialog_title">Text bearbeiten</string>
+    <string name="please_select_text_first">Bitte wählen Sie zuerst den Text aus, für den Sie die Farbe festlegen möchten, und klicken Sie dann auf die Farboption.</string>
+    <string name="add_emoji_color_text_tips">Bitte geben Sie Text oder Emojis ein, Farbe, Schriftart und Richtung des Textes können geändert werden,
+          Nachdem Sie den Text ausgewählt haben, klicken Sie auf die Farboption, um die Farbe für sie festzulegen. Sie können auch auswählen, ob die Schriftart fett ist, die Richtung der Textdrehung und Sie können auch den Vorschaueffekt anzeigen</string>
+    <string name="add_emoji_text_tips">Bitte geben Sie hier zuerst Text oder Emoji ein</string>
+    <string name="add_text_tips">Bitte geben Sie hier zuerst Text ein</string>
+    <string name="bold">Fette Schrift</string>
+    <string name="rotate">Rotieren</string>
+    <string-array name="rotate_angle">
+        <item>0°</item>
+        <item>90°</item>
+        <item>180°</item>
+        <item>270°</item>
+    </string-array>
+    <string name="text_input_max_number_tips">Entschuldigung, der eingegebene Text überschreitet die maximal zulässige Anzahl an angezeigtem Text und kann nicht angezeigt werden</string>
+
+    <string name="color_edit">Edit color</string>
+    <string name="color_confirm">Save color</string>
+    <string name="choose_select_all">Select all</string>
+    <string name="choose_unselect_all">Unselect all</string>
+
+    <string name="add_draw">Graffiti hinzufügen</string>
+    <string name="add_animation">Animation hinzufügen</string>
+    <string name="edit_draw">Bearbeite die Graffiti</string>
+    <string name="delete_draw">Sind Sie sicher, dass Sie die Graffiti entfernen möchten?</string>
+    <string name="save_draw">Speichern</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="delete">Entfernen</string>
+    <string name="copy">Kopieren</string>
+    <string name="choose_pattern">Musterbearbeitung</string>
+    <string name="choose_pattern_first">Bitte wählen Sie zuerst ein Muster aus!</string>
+    <string name="long_click_pattern_item_to_do_more">Drücken Sie lange auf das Listenelement, um weitere Vorgänge auszuführen</string>
+    <string name="program_buttons_description">Beschreibung der Programmfunktionstasten</string>
+    <string name="program_buttons_description_one">Programmnummer und Wiedergabereihenfolge</string>
+    <string name="program_buttons_description_two">Schaltfläche zum Anpassen der Wiedergabezeiten programmieren. Nach der Anpassung muss sie erneut an das Gerät gesendet werden, damit sie wirksam wird</string>
+    <string name="edit_buttons_description">Beschreibung der Funktionsschaltfläche bearbeiten</string>
+    <string name="edit_buttons_description_edit">Klicken Sie auf die Schaltfläche „Bearbeiten“, um den Inhalt erneut zu bearbeiten</string>
+    <string name="edit_buttons_description_copy">Klicken Sie auf die Schaltfläche „Kopieren“, um den Inhalt zu kopieren</string>
+    <string name="edit_buttons_description_delete">Klicken Sie auf die Schaltfläche „Löschen“, um den Inhalt zu löschen</string>
+    <string name="edit_buttons_description_top">Klicken Sie auf die Schaltfläche „Oben“, um den Inhalt oben zu platzieren</string>
+    <string name="edit_buttons_description_bottom">Klicken Sie auf die Schaltfläche „Unten“, um den Inhalt dieses Elements unten anzuzeigen</string>
+    <string name="edit_buttons_description_sort">Schaltfläche zum Anpassen der Reihenfolge: Halten Sie gedrückt, um den Inhalt nach oben und unten zu ziehen und die Reihenfolge des Inhalts anzupassen</string>
+
+    <string name="static_draw">Statisch</string>
+    <string name="dynamic_draw">Dynamisch</string>
+    <string-array name="material_title">
+        <item>@string/dynamic_draw</item>
+        <item>@string/static_draw</item>
+    </string-array>
+
+    <string name="click_to_add_graffiti">Es gibt kein Graffiti, bitte fügen Sie zuerst Graffiti hinzu, klicken Sie auf die Schaltfläche in der oberen rechten Ecke, um Graffiti hinzuzufügen und zu bearbeiten</string>
+    <string name="ask_to_save">Möchten Sie den Vorgang wirklich beenden und die Bearbeitung nicht fortsetzen?</string>
+    <string name="choose_all">Alles auswählen</string>
+
+    <string name="click_to_add_animation">Es gibt keine Animation, bitte fügen Sie zuerst eine Animation hinzu, klicken Sie auf die Schaltfläche in der oberen rechten Ecke, um eine benutzerdefinierte Animation hinzuzufügen und zu bearbeiten</string>
+    <string name="edit_animation">Animationen bearbeiten</string>
+    <string name="edit_animation_tips">Jede Animation besteht aus mehreren statischen Graffitis. Sie können auf die Schaltfläche in der oberen rechten Ecke klicken, um mehrere statische Graffiti hinzuzufügen, um eine Animation zu bilden, oder auf die Schaltfläche in der oberen rechten Ecke klicken, um mehrere hinzugefügte statische Graffiti erneut zu bearbeiten. Schieben Sie den Fortschrittsbalken oben, um die Geschwindigkeit der Animation einzustellen, klicken Sie auf die Schaltfläche in der oberen linken Ecke, um die Animation zu speichern</string>
+    <string name="animation_speed">Speed</string>
+    <string name="animation_number_exceed">Eine Animation kann nicht mehr als %1$d statisches Graffiti hinzufügen!</string>
+    <string name="loading_animation">Lade Daten....</string>
+    <string name="empty_animation_content_tips">Noch keine Animation, eine Animation besteht aus mehreren statischen Graffiti. Klicken Sie bitte auf die Schaltfläche „+“, um statische Graffiti hinzuzufügen!</string>
+    <string name="delete_animation_content_tips">Möchten Sie die hinzugefügte Animation wirklich löschen?</string>
+
+    <string name="music_flash_setting_title">Musikalischer Rhythmus</string>
+    <string name="music_list">Playlist(%1$d)</string>
+    <string name="close">Nah dran</string>
+    <string name="no_music">Suche nach Musik fehlgeschlagen!</string>
+    <string name="refresh_music">Suche nach Musik fehlgeschlagen, versuchen Sie erneut, nach Musik zu suchen!</string>
+
+    <string name="micro_phone">Mikrofon-Rhythmus</string>
+    <string name="start_micro_phone">Starten</string>
+    <string name="stop_micro_phone">Stopp</string>
+
+    <string name="click_one_more_time_and_exit">Zum Beenden erneut drücken!</string>
+    <string name="join_our_telegram">Treten Sie unserer Telegram-Gruppe bei</string>
+    <string name="join_our_qqchat_group">QQ群</string>
+    <string name="join_our_qqchat_group_fail">您还没有安装QQ，请先安装QQ或者安装的QQ版本不支持!</string>
+    <string name="mirror_set">Umgekehrte Anzeige</string>
+    <string name="help_feed_back">Hilfe und Feedback</string>
+    <string name="can_not_use_email">No mail client installed, unable to send mail, our mail contact is coolled1248@163.com</string>
+    <string name="contact_us">Kontaktiere uns</string>
+    <string name="contact_us_with_email">>Kontaktiere uns:coolled1248@163.com</string>
+    <string name="about_us">Über uns</string>
+    <string name="about_us_detail">Wir sind ein Technologieunternehmen, das Forschung und Entwicklung, Produktion, Vertrieb und Service integriert.
+         Wir beschäftigen uns hauptsächlich mit flexiblen LED-Bildschirmen und konzentrieren uns auf den Bereich der flexiblen LED-Bildschirme. Wir beschäftigen uns hauptsächlich mit einer Reihe von Produkten wie flexiblen Bildschirmsätzen, gespleißten flexiblen Bildschirmen und flexiblen Bildschirmen vom Batterietyp.
+         Das Unternehmen verfügt über ein starkes F&amp;E-Team sowie effiziente Produktions- und Montagelinien und hat eine Reihe von Erfindungs- und Gebrauchsmusterpatenten erhalten.
+\n\nWir waren schon immer „kundenorientiert“ und verpflichtet, unseren Kunden qualitativ hochwertige, kostengünstige Produkte und exzellenten Service zu bieten.
+         Schaffen Sie durch kontinuierliche Innovation Mehrwert für Ihre Kunden und steigern Sie die Wettbewerbsfähigkeit Ihrer Kunden!
+         Wir befürworten eine Win-Win-Kooperation und freuen uns darauf, gemeinsam mit Ihnen eine bessere Zukunft zu schaffen!
+\n\nDie folgenden Produkte verkaufen wir derzeit. Bitte suchen Sie in den entsprechenden Kanälen nach den entsprechenden Produkten, um sie zu kaufen:</string>
+
+    <string name="language">Sprache</string>
+    <string name="change_language_restart">Sind Sie sicher, dass Sie die Sprache wechseln möchten?</string>
+    <string name="chinese_simplify">简体中文</string>
+    <string name="chinese_tradition">繁體中文</string>
+    <string name="english">English</string>
+    <string name="spanish">Español</string>
+    <string name="portuguese">Português</string>
+    <string name="germany">Deutsch</string>
+    <string name="korea">한국어</string>
+    <string name="japan">日本語</string>
+    <string name="russia">Русский</string>
+    <string name="france">Français</string>
+    <string name="italy">Italiano</string>
+    <string name="vietnam">Tiếng Việt</string>
+    <string name="thailand">แบบไทย</string>
+    <string-array name="language_array">
+        <item>@string/english</item>
+        <item>@string/france</item>
+        <item>@string/spanish</item>
+        <item>@string/portuguese</item>
+        <item>@string/germany</item>
+        <item>@string/russia</item>
+        <item>@string/italy</item>
+        <item>@string/korea</item>
+        <item>@string/japan</item>
+        <item>@string/chinese_simplify</item>
+        <item>@string/chinese_tradition</item>
+        <item>@string/vietnam</item>
+        <item>@string/thailand</item>
+    </string-array>
+
+    <string name="user_guide">Bemerken!</string>
+    <string name="user_guide_title">Vielen Dank für den Kauf unseres Produkts! Bitte lesen Sie vor der Verwendung die folgenden Vorsichtsmaßnahmen sorgfältig durch:</string>
+    <string name="matters_need_to_know">Angelegenheiten, die Aufmerksamkeit erfordern:</string>
+    <string name="user_guide_detail">
+        1. Bitte bestätigen Sie, ob das Netzteil den Anforderungen entspricht! Der Strombedarf des USB-Netzteils beträgt 5 V/2 A. Bitte verwenden Sie keinen Computer oder Strom
+Der Fernseher und die USB-Anschlüsse des Autos versorgen das Gerät mit Strom.
+\n\n2. Bitte überprüfen Sie, ob die Stromversorgung normal eingeschaltet ist, ob der Schalter am Netzkabel eingeschaltet ist und ob andere Anschlüsse in gutem Kontakt sind.
+\n\n3. Bitte bestätigen Sie, ob die von der APP angeforderte Berechtigung aktiviert ist und ob Bluetooth auf dem Mobiltelefon aktiviert ist.
+\n\n4. Wenn Ihr Bildschirm normal funktioniert und den Inhalt anzeigt, können Sie auf dem Bildschirm auf die Schaltfläche [Weiter] klicken
+Klicken Sie auf der Gerätelistenseite der APP nach unten, um die Suche zu aktualisieren, und schließen Sie das Gerät an, um Ihre Erkundungsreise zu beginnen.
+\n\n5. Wenn Sie Hilfe benötigen, klicken Sie bitte unten auf dem Bildschirm auf die Schaltfläche [Kontakt], um Kontakt mit uns aufzunehmen. Wir freuen uns sehr
+Hilfe ist verfügbar und wird sich so schnell wie möglich bei Ihnen melden!
+\n\n\n\nVielen Dank noch einmal für Ihren Kauf und wünschen Ihnen viel Spaß bei der Nutzung!
+       </string>
+    <string name="next">Nächster Schritt</string>
+    <string name="how_to_use">Wie benutzt man?</string>
+
+    <string name="kill_app">Beenden Sie die App</string>
+    <string name="remind_later">Erinnere mich später</string>
+    <string name="update_now">Sofort aktualisieren</string>
+    <string name="update_failure">Update fehlgeschlagen</string>
+
+    <string name="tip">Tipps</string>
+    <string name="go_to_set">Gehe zu den Einstellungen</string>
+    <string name="cancel">Absagen</string>
+    <string name="confirm">Bestätigen</string>
+
+    <string name="ble_not_supported">Ihr Gerät unterstützt kein Bluetooth Low Energy (Ble)!</string>
+    <string name="location_permission_tips">Gemäß dem neuesten Bluetooth-Protokoll der Google-Entwickler müssen Systeme mit Android 6.0 und höher die Standortberechtigung für die Suche nach Bluetooth-Geräten aktivieren. Andernfalls kann kein Gerät gesucht werden, die Funktion des Steuergeräts wird nicht verwendet, die Anwendung kann nicht verwendet und beendet werden, und der Standort muss geöffnet werden. Genehmigung?</string>
+    <string name="location_permission_denied_tips">Wenn die Standortberechtigung nicht aktiviert ist, wird das Bluetooth-Gerät nicht gesucht, die Funktion des Steuergeräts ist nicht verfügbar und die Anwendung kann nicht verwendet und beendet werden. Sind Sie sicher, dass die Standortberechtigung nicht aktiviert ist?</string>
+    <string name="gpsNotifyMsg">Gemäß dem neuesten Bluetooth-Protokoll der Google-Entwickler muss das Systemscangerät über Android 6.0 die Positionierungsfunktion öffnen. Andernfalls kann kein Gerät gesucht werden, die Funktion des Steuergeräts wird nicht verwendet, die Anwendung kann nicht verwendet und beendet werden, stimmen Sie dem Öffnen der Positionierungsfunktion zu?</string>
+    <string name="bluetooth_not_opened">Ohne Bluetooth zu aktivieren, kann die App nicht verwendet und beendet werden, sind Sie sicher, dass Sie Bluetooth nicht aktivieren möchten?</string>
+    <string name="gps_not_opened">Ohne die Positionierungsfunktion zu öffnen, kann Bluetooth nicht nach dem Gerät suchen, die Anwendung kann nicht verwendet und beendet werden, ist es sicher, dass die Positionierungsfunktion nicht aktiviert ist?</string>
+    <string name="music_permission_tips">Diese Funktion erfordert Zugriff auf Musikdateien oder Mikrofone. Gemäß den Systemanforderungen von Android 6.0 und höher ist es erforderlich, die Speicherberechtigung zu öffnen, um auf Musik zuzugreifen und sie abzuspielen. Um auf das Mikrofon zuzugreifen, müssen Sie die Mikrofonberechtigung aktivieren, sonst können Sie keine Musik abspielen. Sind Sie damit einverstanden, Speicher- und Mikrofonberechtigungen zu aktivieren?</string>
+    <string name="mic_permission_tips">Diese Funktion erfordert Zugriff auf das Mikrofon. Gemäß den Systemanforderungen von Android 6.0 und höher erfordert der Zugriff auf das Mikrofon den Zugriff auf das Mikrofon. Ist es vereinbart, die Mikrofonerlaubnis zu öffnen?</string>
+    <string name="music_permission_no_tips">Ohne die Speicher- und Mikrofonberechtigungen wird die Musik nicht abgespielt. Sind Sie sicher, dass Sie die Berechtigungen öffnen?</string>
+    <string name="mic_permission_no_tips">Wenn die Mikrofonberechtigung nicht aktiviert ist, kann diese Funktion nicht verwendet werden. Sind Sie sicher, dass Sie die Mikrofonberechtigung aktivieren?</string>
+    <string name="write_storage_permission_hint">Sie haben keinen autorisierten Dateispeicherzugriff. Bitte versuchen Sie es erneut, nachdem Sie die Autorisierung in den Einstellungen geöffnet haben</string>
+    <string name="open_location_permission_in_the_settings">Bitte öffnen Sie die Standortberechtigung der APP manuell in der Berechtigungsverwaltung der Systemeinstellungen</string>
+    <string name="open_storage_permission_in_the_settings">Bitte öffnen Sie die Speicherberechtigung der APP manuell in der Berechtigungsverwaltung der Systemeinstellungen</string>
+    <string name="open_mic_permission_in_the_settings">Bitte öffnen Sie die Mikrofonberechtigung der APP manuell in der Berechtigungsverwaltung der Systemeinstellungen</string>
+    <string name="open_storage_or_mic_permission_in_the_settings">Bitte öffnen Sie die Speicher- und Mikrofonberechtigungen der APP manuell in der Berechtigungsverwaltung der Systemeinstellungen</string>
+    <string name="open_storage_permission_for_update">Die APP erkennt automatisch Versionsaktualisierungen, aktualisiert feste Animationen und Graffiti, für die Sie alle die Speicherberechtigung öffnen müssen, um die neuesten Daten vom Server herunterzuladen und lokal zu speichern. Sind Sie damit einverstanden, die Speichererlaubnis zu öffnen?</string>
+    <string name="open_storage_permission_for_update_denied">Wenn die Speicherberechtigung nicht aktiviert ist, kann die APP die neuesten Daten nicht vom Server herunterladen und lokal speichern, sodass sie das Versionsupdate nicht erkennen und die festen Animationen und Graffiti nicht aktualisieren kann. Möchten Sie die Speicherberechtigung wirklich nicht öffnen?</string>
+    <string name="ask_to_open_ble_permissions">Das Suchen und Verbinden mit Bluetooth Low Energy-Geräten erfordert die Berechtigung zum Suchen und Verbinden mit Bluetooth-Geräten, andernfalls kann das Gerät nicht gesucht und verbunden werden, und die App ist unbrauchbar und wird beendet. Aktivieren Sie die Berechtigung zum Suchen und Verbinden?</string>
+    <string name="ask_to_open_ble_permissions_denied">Wenn Sie die Berechtigungen zum Suchen und Verbinden von Geräten nicht öffnen, kann die App nicht verwendet und beendet werden. Sind Sie sicher, dass Sie die Berechtigungen zum Suchen und Verbinden von Geräten nicht öffnen?</string>
+    <string name="please_open_ble_permissions_in_the_settings">Bitte öffnen Sie manuell die Suche der APP und verbinden Sie die Berechtigungen für Bluetooth-Low-Energy-Geräte in der Berechtigungsverwaltung der Systemeinstellungen</string>
+
+    <string name="power_title">Welche Stromversorgung benötigt dieses Gerät?</string>
+    <string name="power_content">Wenn Sie dieses Gerät verwenden, überprüfen Sie bitte die Spezifikation des USB-Netzteils, die Spannung sollte 5 V nicht überschreiten und der Strom sollte nicht niedriger als 2 A sein. Verwenden Sie nicht den USB-Anschluss eines Computers oder Fernsehgeräts, um das Gerät mit Strom zu versorgen.</string>
+    <string name="maximum_connections">Wie viele Geräte kann die APP gleichzeitig unterstützen?</string>
+    <string name="maximum_connections_content">Die APP unterstützt die gleichzeitige Verbindung mehrerer Geräte. Das Android-System unterstützt die gleichzeitige Verbindung von bis zu 7 Geräten. Die maximale Anzahl von Verbindungen, die von verschiedenen Mobiltelefontypen unterstützt werden, ist unterschiedlich. Beim gleichzeitigen Verbinden mehrerer Geräte können Probleme auftreten. Es wird nicht empfohlen, zu viele Geräte gleichzeitig anzuschließen.</string>
+    <string name="search_device_title">Was ist, wenn das Gerät nicht gefunden wird?</string>
+    <string name="connect_device_title">Was ist, wenn ich keine Verbindung zum Gerät herstellen kann?</string>
+    <string name="send_data_title">Was soll ich tun, wenn das Senden von Daten fehlschlägt?</string>
+    <string name="upside_down_title">What if the display is upside down?</string>
+    <string name="upside_down_content">If you encounter the problem that the text or pattern display on the LED screen is reversed (mirror display), you can quickly double-click the power switch (not the switch button of the app) or the control box of the device to adjust, or switch the mirror display on the settings page to adjust.</string>
+    <string name="permission_title">Why are sensitive permissions required?</string>
+    <string name="permission_content">\n\n1. The APP does not collect any personal location information. Since the APP and the device use the Bluetooth low energy protocol, according to the latest Bluetooth protocol of Google developers, the system above Android 6.0 needs to enable the location permission to search for Bluetooth low energy. device, otherwise the device cannot be searched. For details, please refer to: https://developer.android.com/guide/topics/connectivity/bluetooth-le
+          \n\n2. When you grant file storage access, the APP will automatically search for music files in your phone, and then display them in the music list. If the music list is not displayed, please first check whether the APP\'s file storage access permission is authorized. If file storage access is not enabled, music files cannot be loaded and displayed; then you will need to manually download music to your phone or import music files to your phone from a computer. The music page automatically loads and displays the music.
+          \n\n3 The APP automatic version update detection function requires you to authorize the file storage access permission to download the APP installation file</string>
+    <string name="sound_title">Was ist, wenn das Display auf dem Kopf steht?</string>
+    <string name="sound_content">Die Musik- und Mikrofonfunktion ist eine Musikrhythmusfunktion. Nachdem Sie die Musik- und Mikrofonseite aufgerufen haben, müssen Sie die Dateispeicher- und Mikrofonberechtigungen aktivieren, um sie verwenden zu können. Nachdem diese Berechtigungen autorisiert wurden, sucht die APP automatisch nach lokalen Musikdateien in der Musik Seite und laden Sie sie in die Musikliste. Während der Musikwiedergabe verarbeitet die APP die Daten des Musikrhythmus und steuert die LED-Anzeige im Rhythmus mit dem Musikrhythmus. Daher müssen Sie Musikdateien in Ihr Android-Telefon herunterladen im Voraus oder importieren Sie Musikdateien in Ihr Telefon, um die Musikfunktion zu nutzen. Auf der Mikrofonseite sammelt und verarbeitet die APP die Geräusche der Außenwelt und steuert die LED-Anzeige im Rhythmus mit dem Rhythmus der Außengeräusche.</string>
+    <string name="password_title">Wie funktioniert die Passwortschutzfunktion?</string>
+    <string name="password_content">Unsere Geräte sind in verschiedenen Modellen erhältlich, einige Modelle sind passwortgeschützt und andere nicht. Nachdem ein Gerät, das Passwortschutz unterstützt, erfolgreich verbunden wurde, muss die APP das Passwort mit dem Gerät verifizieren. Das Standardpasswort ist 00000. Nach jeder erfolgreichen Verbindung müssen Sie das Passwort bestätigen. Wenn das Passwort nach einer Minute nicht bestätigt wird, wird das Gerät automatisch getrennt. Schlägt die Verifizierung innerhalb einer Minute fehl, wird das Gerät von der APP getrennt. Wenn sich die APP mit dem Gerät verbindet, kann die APP keine Daten senden, aber die Passwortüberprüfung ist nicht erfolgreich\n\n
+Sie können auch manuell ein Passwort festlegen, um sich mit dem Gerät zu verbinden. Das Passwort besteht aus sechs Ziffern. Nachdem das Passwort erfolgreich festgelegt und das Gerät erfolgreich verbunden wurde, verwendet die APP das von Ihnen festgelegte Passwort, um das Passwort mit dem Gerät zu überprüfen. Wenn Sie das Passwort vergessen haben, können Sie das Gerät nur auf die Werkseinstellungen zurücksetzen, indem Sie den Netzschalter des Geräts gedrückt halten. \n\n
+In der Geräteliste können Sie in den Optionen auf die Schaltfläche Passwort klicken, um das Passwort zu ändern.</string>
+    <string name="input_limited_content">Aufgrund des begrenzten Speicherplatzes des Geräts ist der Texteingabeinhalt begrenzt. Die maximale Anzahl der vom Gerät unterstützten Eingabezeichen hängt von der Anzahl der Spalten ab, die für die Anzeige des Textes erforderlich sind. Wenn Sie Text eingeben und der von Ihnen eingegebene Textinhalt die maximale Anzahl der vom Gerät unterstützten Zeichen überschreitet, erinnert Sie die APP daran, dass die Anzahl der eingegebenen Zeichen die maximal unterstützte Anzeigeanzahl überschreitet.</string>
+    <string name="input_limited_title">Warum ist die Anzahl der Texteingaben begrenzt?</string>
+    <string name="ask_for_help_content">Wenn die von uns bereitgestellte Hilfe und das Feedback Ihnen immer noch nicht helfen können, können Sie mir eine E-Mail mit der Bitte um Hilfe senden. Unsere E-Mail-Adresse lautet: coolled1248@163.com; Sie können auch auf den Telegrammgruppeneintrag auf der Einstellungsseite der APP klicken, um beizutreten. Unsere Telegrammgruppe kommuniziert mit Benutzern der Community um Hilfe.</string>
+    <string name="ask_for_help_title">Was soll ich tun, wenn die obigen Inhalte Ihr Problem immer noch nicht lösen können?</string>
+    <string name="device_not_work_title">Was soll ich tun, wenn das Gerät nicht funktioniert?</string>
+    <string name="device_not_work_content">Bitte überprüfen Sie, ob die USB-Schnittstelle Strom hat und eine 5V/2A-Schnittstelle ist, ob der Schalter des Netzkabels ausgeschaltet ist oder ob der Kontakt in Ordnung ist. Sie können versuchen, das Gerät erneut einzuschalten. Unter normalen Umständen leuchtet der Bildschirm auf und funktioniert normal, solange das Gerät eingeschaltet ist.</string>
+
+    <string-array name="help_titles">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_title</item>
+        <item>@string/power_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/maximum_connections</item>
+        <item>@string/send_data_title</item>
+        <item>@string/input_limited_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/permission_title</item>
+        <item>@string/sound_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_content</item>
+        <item>@string/power_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/maximum_connections_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/input_limited_content</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/permission_content</item>
+        <item>@string/sound_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="text_update_describe">
+       Diese Schnittstelle wurde hauptsächlich aktualisiert:
+\n1. Effektvorschaufunktion hinzugefügt.
+\n2. Optionen für Fett und Dünn hinzufügen, Textdrehung hinzufügen
+\n3. Modusauswahl hinzufügen, um das Problem des abgeschnittenen Textes zu lösen.
+\n4. Fügen Sie eine Schaltfläche "Vorschau senden" hinzu.
+    </string>
+    <string name="text_update_describe_end">
+    Um diesen Beitrag noch einmal zu überprüfen, klicken Sie auf die Tipp-Schaltfläche in der oberen rechten Ecke.
+    </string>
+    <string name="brightness">Helligkeit</string>
+    <string name="auto_play">自动播放</string>
+    <string name="help_center">Hilfe-Center</string>
+    <string name="app_version_update">Auf Updates prüfen</string>
+    <string name="checking_update">Suche im Hintergrund nach Versionsaktualisierungen!</string>
+    <string name="newest_version_no_need_to_update">Schon die neueste Version!</string>
+    <string name="ask_to_update">Sind Sie sicher, dass Sie aktualisieren möchten?</string>
+    <string name="ask_to_force_update">Möchten Sie die Aktualisierung wirklich erzwingen?</string>
+    <string name="hardware_version_update">Hardware-Upgrade</string>
+    <string name="hardware_version_update_content">Die aktuelle Hardware kann aufgerüstet werden. Möchten Sie sofort upgraden?</string>
+    <string name="youtube">youtube</string>
+    <string name="twitter">twitter</string>
+    <string name="tiktok">tiktok</string>
+    <string name="douyin">抖音</string>
+    <string name="qq">qq</string>
+    <string name="email">Mailen Sie uns</string>
+    <string name="business">商务</string>
+    <string name="edit_program">Programm bearbeiten</string>
+    <string name="add_program">Programm hinzufügen</string>
+    <string name="save_program_name_title">Programm speichern</string>
+    <string name="save_program_name_hint">Bitte geben Sie den Programmnamen ein, den Sie speichern möchten</string>
+    <string name="save_program_input_empty">Die Eingabe ist leer, bitte geben Sie den Namen des Programms ein, das Sie speichern möchten!</string>
+    <string name="please_add_program_content">Noch keine Inhalte, bitte bearbeiten Sie zuerst die Programminhalte!</string>
+    <string name="input_over_max_number">Es können bis zu 150 Zeichen eingegeben werden!</string>
+    <string name="add_text">Text hinzufügen</string>
+    <string name="edit_text">Text bearbeiten</string>
+    <string name="add_content">添加文字</string>
+    <string name="edit_content">添加文字</string>
+    <string name="choose_template">Vorlage wählen</string>
+    <string name="please_choose_program_first">Bitte Programme vor dem Absenden auswählen!</string>
+    <string name="please_choose_material">Bitte wählen Sie ein Material aus!</string>
+    <string-array name="help_titles_32">
+        <item>@string/device_not_work_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/send_data_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content_32">
+        <item>@string/device_not_work_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="long_click_to_share_desc">Drücken Sie lange auf den Inhalt in der Liste, um den Inhalt zu „teilen“.</string>
+    <string name="share_function_title">Funktionsbeschreibung teilen</string>
+    <string name="click_to_share_desc">STeilen: Über die „Teilen-Funktion“ können die bearbeiteten Inhalte über eine „soziale Plattform“ eines Drittanbieters mit anderen Nutzern geteilt werden.
+\n\nImportieren: Der Benutzer, der den freigegebenen Inhalt erhält, kann ihn importieren, indem er „COOILED1248“ in der Funktionsoberfläche „Mit anderen Anwendungen öffnen“ auswählt.</string>
+    <string name="import_data_error">Das importierte Datenformat ist falsch.</string>
+    <string name="import_device_error">Der importierte Datentyp passt nicht zum Gerät.</string>
+    <string name="check_in_animation_list_page">Bitte überprüfen Sie die Animationsliste.</string>
+    <string name="check_in_graffiti_list_page">Bitte schauen Sie in der Graffiti-Liste nach.</string>
+    <string name="check_in_program_list_page">Bitte schauen Sie in der Programmliste nach.</string>
+    <string name="pixel">Pixel:%1$dx%2$d</string>
+    <string name="import_success">Erfolgreich importiert</string>
+    <string name="import_failure">Der Import ist fehlgeschlagen</string>
+    <string name="drive_content">DFahrinhalte</string>
+    <string name="choose_drive_state">Wählen Sie den Staat</string>
+    <string name="key_edit">Tastenbearbeitung</string>
+    <string name="drive_forward">Geh geradeaus</string>
+    <string name="drive_left">Biegen Sie links ab</string>
+    <string name="drive_right">Biegen Sie rechts ab</string>
+    <string name="drive_emergency">Notfall</string>
+    <string name="drive_park">Bremse</string>
+    <string name="drive_distance">Kilometer</string>
+    <string name="drive_speed">Speed</string>
+    <string name="drive_time">Zeit</string>
+    <string-array name="drive_state">
+        <item>@string/drive_forward</item>
+        <item>@string/drive_left</item>
+        <item>@string/drive_right</item>
+        <item>@string/drive_park</item>
+        <item>@string/drive_emergency</item>
+    </string-array>
+    <string name="enable_password">Möchten Sie die Passwortfunktion aktivieren?</string>
+    <string name="need_gps_open">Um Leistungsdaten zu erhalten, müssen Sie die GPS-Berechtigung aktivieren. Bitte aktivieren Sie die GPS-Ortungsberechtigung manuell?</string>
+    <string name="gps_not_open_cannot_get_motion_data">Ohne Aktivierung der GPS-Ortungserlaubnis können die Leistungsdaten nicht abgerufen werden.</string>
+    <string name="need_location_permission">Um Bewegungsdaten zu erhalten, müssen die Standortinformationen des Geräts abgerufen werden. Sind Sie damit einverstanden, die Standortinformationen des Geräts zu erhalten?</string>
+    <string name="need_location_permission_denied">Um Bewegungsdaten zu erhalten, müssen Sie die Standortinformationen des Geräts abrufen. Andernfalls können die Bewegungsdaten nicht abgerufen werden. Sind Sie sicher, dass Sie nicht damit einverstanden sind, die Standortinformationen des Geräts zu erhalten?</string>
+    <string name="need_location_permission_denied_tips">Wenn Sie dem Erhalt der Standortinformationen des Geräts nicht zustimmen, können Sie keine Bewegungsdaten erhalten!</string>
+    <string name="need_image_permission">Um Bilder zu importieren, müssen Sie die Speicherberechtigung oder die Berechtigung zum Lesen der Systembildbibliothek aktivieren. Sind Sie damit einverstanden, es zu aktivieren?</string>
+    <string name="need_image_permission_denied">Bilder können nicht importiert werden, ohne die Speicherberechtigung zu aktivieren oder auf die Systembildbibliothek zuzugreifen. Sind Sie sicher, dass Sie die Speicherberechtigung oder den Zugriff auf die System-Image-Bibliothek nicht aktiviert haben?</string>
+    <string name="need_image_permission_denied_tips">Bilder können nicht importiert werden, ohne die Speichererlaubnis oder die Berechtigung zum Lesen der Systembildbibliothek zu aktivieren!</string>
+    <string name="share">Aktie</string>
+    <string name="to_top">Zum Seitenanfang</string>
+
+    <string name="image">Bild</string>
+    <!--    <string name="confirm">确定</string>-->
+    <string name="preview">Preview</string>
+    <string name="select">Wählen</string>
+    <string name="all_picture">Alle Bilder</string>
+    <string name="confirm_maxcount">Bestätigen(%1$d/%2$d)</string>
+    <string name="confirm_count">Bestätigen(%1$d)</string>
+    <string name="preview_count">Preview(%1$d)</string>
+    <string name="scaleDownShowBehavior">com.winfo.photoselector.widget.ScaleDownShowBehavior</string>
+    <string name="need_camera_permission">Zum Fotografieren ist das Einschalten der Kameraerlaubnis erforderlich. Sind Sie damit einverstanden, es einzuschalten?</string>
+    <string name="need_camera_permission_denied">Sie können keine Fotos aufnehmen, ohne die Kameraberechtigung einzuschalten. Sind Sie sicher, dass Sie die Kameraberechtigung nicht aktivieren möchten?</string>
+    <string name="need_camera_permission_denied_tips">Sie können keine Bilder aufnehmen, ohne die Kameraerlaubnis einzuschalten!</string>
+    <string name="upgrade_success">Hardware-Upgrade erfolgreich!</string>
+    <string name="upgrade_failed">Hardware-Upgrade fehlgeschlagen!</string>
+    <string name="reload">Neu laden</string>
+    <string name="no_data_for_now">Noch kein Inhalt</string>
+    <string name="get_data_failed">Daten konnten nicht abgerufen werden!</string>
+    <string name="item_not_load_finished">Das ausgewählte Material wurde nicht erfolgreich geladen!</string>
+    <string name="no_network_please_check">Das Netzwerk ist nicht verfügbar. Bitte überprüfen Sie die Netzwerkeinstellungen</string>
+    <string name="font_size">Schriftgröße</string>
+    <string name="font_spacing">Abstand</string>
+    <string name="frame_number">Rahmen</string>
+    <string name="add_new">Hinzufügen</string>
+    <string name="move_to_last_frame">Zum vorherigen Frame wechseln</string>
+    <string name="move_to_next_frame">Zum nächsten Frame wechseln</string>
+    <string name="text_size_auto_fit">Adaptiv</string>
+    <string name="distance">Distanz</string>
+    <string name="speed_unit">Unidad de velocidad</string>
+    <string name="kms">km/h</string>
+    <string name="km">km</string>
+    <string name="mph">MPH</string>
+    <string name="mi">mi</string>
+    <string-array name="speed_unit_arry">
+        <item>@string/kms</item>
+        <item>@string/mph</item>
+    </string-array>
+    <string name="import_image_tips">Mit dieser Funktion können Bilder aus dem Handyalbum importiert werden.
+Aufgrund der geringen Auflösung des LED-Displays können komplexe Bilder jedoch nicht klar angezeigt werden.
+Bitte vergrößern Sie das Bild, wenn Sie es verwenden, um Details anzuzeigen. Bei Logos und Werbewörtern hat es eine bessere Wirkung.</string>
+    <string name="coolledx_long_click_to_edit_imge_tips">Drücken Sie lange auf den Inhalt in der Liste, um den Inhalt zu „bearbeiten“.
+Nach Abschluss der Bearbeitung speichern Sie ihn.
+Kann in der Graffiti- oder Animationsliste angezeigt werden</string>
+    <string name="not_remind_again">Nicht mehr erinnern</string>
+    <string name="color_palette">Farbpalette</string>
+    <string name="common_color">Gemeinsame Farben</string>
+    <string name="copy_area_success">Erfolgreich kopiert</string>
+    <string name="please_select_area">Bitte wählen Sie einen Bereich</string>
+    <string name="please_copy_area">Bitte kopieren Sie den Bereich</string>
+    <string name="rgb">RGB</string>
+    <string name="hsl">HSL</string>
+    <string-array name="color_palette_bar">
+        <item>@string/hsl</item>
+        <item>@string/rgb</item>
+    </string-array>
+    <string name="discover">Entdecken</string>
+    <string name="timer_switch">Zeitschaltuhr</string>
+    <string name="alarm_clock">Wecker</string>
+    <string name="reminder">Mahnung</string>
+    <string name="countdown">Countdown</string>
+    <string name="stopwatch">Stoppuhr</string>
+    <string name="scoreboard">Anzeigetafeln</string>
+    <string name="clock">Clock</string>
+    <string name="please_choose_clock_style">Bitte wählen Sie einen Uhrenstil!</string>
+    <string name="lighting">灯光</string>
+    <string name="score_board_tips">
+        1.Schieben Sie nach oben und unten, um die Punktzahl anzupassen\n
+        2.Klicken Sie, um die Punktzahl zu erhöhen\n
+        3.Drücken Sie lange auf die Partitur, um sie zu bearbeiten</string>
+    <string name="score_board_tips1">
+        Drücken Sie lange auf die Partitur, um sie zu bearbeiten</string>
+    <string name="sync_status">Synchronisieren...</string>
+    <string name="restore_score_board">Anzeigetafel wiederherstellen?</string>
+    <string name="clear">Klar</string>
+    <string name="edit_score">Partitur bearbeiten</string>
+    <string name="edit_score_input_hint">Bitte geben Sie einen Wert zwischen 0 und 999 ein</string>
+    <string name="edit_score_total_input_hint">Bitte geben Sie einen Wert zwischen 0 und 9 ein</string>
+    <string name="timer_switch_open">Anlaufen</string>
+    <string name="timer_switch_close">Stilllegen</string>
+    <string name="timer_switch_repeat">Wiederholen</string>
+    <string name="timer_switch_task">Aufgabe</string>
+    <string name="timer_switch_edit">Timing bearbeiten</string>
+    <string name="timer_switch_delete">Timing löschen</string>
+    <string name="timer_switch_mon">Montag</string>
+    <string name="timer_switch_tue">Dienstag</string>
+    <string name="timer_switch_wed">Mittwoch</string>
+    <string name="timer_switch_thu">Donnerstag</string>
+    <string name="timer_switch_fri">Freitag</string>
+    <string name="timer_switch_sat">Samstag</string>
+    <string name="timer_switch_sun">Sonntag</string>
+    <string name="timer_switch_never">Nie</string>
+    <string name="timer_switch_four_items_at_most">Unterstützt bis zu vier Zeitschaltuhren!</string>
+    <string name="rotate_display">Bildschirm umdrehen</string>
+    <string name="rotate_display_no">Kein Flip</string>
+    <string name="rotate_display_xy">XY-Flip</string>
+    <string name="rotate_display_x">X-Flip</string>
+    <string name="rotate_display_y">Y-Flip</string>
+    <string name="hide_or_show_device_id">Einschalt-ID anzeigen</string>
+    <string name="remote">Fernbedienung</string>
+    <string name="remote_is_support_info">Wenn das Modell keine Fernbedienung enthält, schalten Sie diese Funktion bitte aus</string>
+    <string name="hour">h</string>
+    <string name="minute">m</string>
+    <string name="seconds">s</string>
+    <string name="reset">Reset</string>
+    <string-array name="ux_lights_title">
+        <item>@string/color</item>
+        <item>@string/mode</item>
+    </string-array>
+    <string name="ask_to_delete_color">Möchten Sie die Farbe entfernen?</string>
+    <string name="moving_internal">Bewegungsintervall</string>
+    <string name="max_device_connect_at_the_same_time">Unterstützt den gleichzeitigen Anschluss von bis zu 3 Geräten!</string>
+    <string name="device_choose">Geräteauswahl</string>
+    <string name="auto_sync">Automatische Synchronisierung</string>
+    <string name="choose_device_before_send">Bitte vor dem Senden das Gerät auswählen!</string>
+    <string name="choose_device_send_tip">Wenn Sie mehrere Geräte manuell für die synchrone Anzeige einrichten müssen, können Sie auf die Umschalttaste klicken oder mehrere Geräte gleichzeitig ausschalten und neu starten.</string>
+    <string name="mirror_text">Spiegel</string>
+    <string name="phone_album">Fotoalbum</string>
+    <string name="devil_eyes">Devil Eyes</string>
+    <string name="add_devil_eyes">Fügen Sie Devil Eyes hinzu</string>
+    <string name="edit_devil_eyes">Bearbeiten Sie Devil Eyes</string>
+    <string name="swap_screen_order">Bildschirmreihenfolge tauschen</string>
+    <string name="swap_screen_order_tips">Wenn der auf dem Bildschirm angezeigte Inhalt nicht korrekt ist, überprüfen Sie bitte [Bildschirmreihenfolge tauschen].</string>
+    <string name="devil_eyes_content">Devil Eyes-Inhalt</string>
+    <string name="connect_two_device_at_most">Schließen Sie maximal zwei Geräte an!</string>
+    <string name="please_edit_devil_eyes">Bitte Devil Eyes bearbeiten!</string>
+    <string name="added_the_program_list">Zur Programmliste gespeichert!</string>
+    <string name="only_enlish_supported">Es können nur englische Zeichen und Symbole eingegeben werden</string>
+    <string name="dynamic_text">Dynamischer Text</string>
+    <string name="dynamic_text_mode">Dynamische Effekte</string>
+    <string-array name="dynamic_text_mode_list">
+        <item>Zoomen</item>
+        <item>@string/rotate</item>
+        <item>Einfliegen</item>
+        <item>Umdrehen</item>
+        <item>Schließen</item>
+        <item>Aufleuchten</item>
+        <item>Linien</item>
+        <item>Hüpfen</item>
+<!--        <item>Schreibmaschine</item>-->
+        <item>Fächerförmig</item>
+    </string-array>
+    <string name="bg_image">Hintergrundbild</string>
+    <string name="no_bg_image">Kein Hintergrund</string>
+    <string name="have_bg_image">Hintergrund</string>
+    <string name="please_input_new_show_speed">Bitte geben Sie eine Zahl zwischen 1 und 100 ein</string>
+    <string name="please_input_new_stay_time">Bitte geben Sie eine Zahl zwischen 0 und 60 ein</string>
+    <string name="max_dynamic_text_input_exceeded">Maximales Texteingabelimit überschritten!</string>
+</resources>

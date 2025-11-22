@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dp_x30"
+    android:layout_marginRight="@dimen/dp_x30"
+    android:background="@drawable/password_bg"
+    android:paddingLeft="@dimen/dp_x20"
+    android:paddingTop="@dimen/dp_x30"
+    android:paddingRight="@dimen/dp_x20"
+    android:paddingBottom="@dimen/dp_x30">
+
+
+    <com.jtkj.library.widget.international.AppTextView
+        android:id="@+id/tips_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autoLink="web|email|phone"
+        android:gravity="top|left"
+        android:textColor="@color/color_000000"
+        android:textSize="20sp" />
+
+</RelativeLayout>

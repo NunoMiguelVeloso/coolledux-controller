@@ -1,0 +1,745 @@
+<resources>
+    <string name="app_name">CoolLED1248</string>
+    <string name="app_is_running">CoolLED1248 運行中</string>
+    <string name="light">燈光</string>
+    <string name="message">文字</string>
+    <string name="text">文字</string>
+    <string name="material">素材</string>
+    <string name="icon">圖案</string>
+    <string name="draw">塗鴉</string>
+    <string name="animation">動畫</string>
+    <string name="music">音樂</string>
+    <string name="rhythm">律動</string>
+    <string name="device_mic">設備</string>
+    <string name="local_mic">麥克風</string>
+    <string-array name="rhythm_mode_one_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+        <item>@string/device_mic</item>
+    </string-array>
+    <string-array name="rhythm_mode_two_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+    </string-array>
+    <string name="set">設置</string>
+    <string name="program">節目</string>
+    <string name="drive">行駛</string>
+    <string name="send">發送</string>
+    <string name="developing_and_wait">此模式暫無預覽效果，以設備實際顯示效果為準!</string>
+    <string name="ask_donot_save_and_ext">你尚未保存，是否需要保存並退出？</string>
+    <string name="no_content_tip">暫無內容，請點選右上角”+”按鈕新增節目</string>
+    <string name="template">模板</string>
+    <string name="click_to_edit">點擊編輯</string>
+    <string name="text_area">文字编辑区域</string>
+    <string name="text_area_one">文字编辑区域1</string>
+    <string name="text_area_two">文字编辑区域2</string>
+    <string name="color">顏色</string>
+    <string name="show_speed">顯示速度: </string>
+    <string name="stay_time">停留時間: </string>
+    <string name="show_speed_title">顯示速度</string>
+    <string name="stay_time_title">停留時間</string>
+    <string name="mode">模式</string>
+    <string name="program_max_count_tip">一次最多可選擇九個節目發送!</string>
+
+    <string-array name="pattern_title">
+        <item>@string/material</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string_for536">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+    </string-array>
+    <string-array name="mode_title_string_for16192">
+        <item>@string/text</item>
+    </string-array>
+
+    <string name="please_input">請輸入文字</string>
+    <string name="device_tip">長按設備項可以重命名</string>
+    <string name="rename_title">重命名你的設備</string>
+    <string name="input_device_name_hint">請輸入新的設備名稱</string>
+    <string name="input_device_name_empty">輸入為空!</string>
+
+    <string name="password">密碼</string>
+    <string name="password_input">設置密碼</string>
+    <string name="password_input_hint">請輸入六位數密碼</string>
+    <string name="password_empty">密碼輸入為空！ </string>
+    <string name="password_setting">設置密碼</string>
+    <string name="password_change">修改密碼</string>
+    <string name="password_wrong">密碼錯誤</string>
+    <string name="password_check_failure">密碼校驗失敗，斷開連接</string>
+    <string name="password_check_success">密碼校驗成功</string>
+    <string name="password_set_failure">密碼設置失敗</string>
+    <string name="password_set_success">密碼設置成功</string>
+    <string name="before_the_last_verify_success_you_can_not_connect_the_next_device">在上一個設備連接上並且校驗密碼成功之前，你不能連接下一個設備</string>
+
+    <string name="device_list">設備列表</string>
+    <string name="device_connected_but_closed">設備已連接但是被關閉了,不能發送數據,請打開設備再發送數據</string>
+    <string name="un_connect">未連接</string>
+    <string name="connect_count">已連接(%1$d)</string>
+    <string name="search_device">搜索設備</string>
+    <string name="connect">連接設備</string>
+    <string name="choose_device">選擇你的設備</string>
+    <string name="active_disconnect">成功斷開了當前的設備連接</string>
+    <string name="not_active_disconnect">設備已斷開</string>
+    <string name="device_not_connected">設備未連接,請連接設備再發送數據</string>
+    <string name="send_success">發送成功</string>
+    <string name="sending">發送中.....</string>
+    <string name="send_failure">發送失敗</string>
+    <string name="progress_program">节目%1$d</string>
+    <string name="start_send">开始发送节目</string>
+    <string name="search_device_failed">
+		 \n\n 未發現設備，請參考以下解決辦法：
+		 \n\n1. 請檢查USB電源規格，電壓不能超過5V，電流不能低於2A，不能使用電腦或者電視機的USB給設備供電。
+		 \n\n2. 請檢查設備是否已經通電並且正常開機。
+		 \n\n3. 請嘗試更近的距離搜索設備。
+		 \n\n4. 請檢查藍牙是否打開,位置權限是否打開,在設備列表頁面中再次下拉刷新或者點擊"搜索設備"按鈕重新搜索設備。
+		 \n\n5. 重新給設備通電，退出APP，然後再次打開APP進入設備列表頁面，重新搜索設備。
+		 \n\n6. 如果仍有問題，可以在設置頁麵點擊"幫助與反饋"按鈕進入"幫助與反饋"頁面，點擊底部的"聯繫我們"按鈕發送郵件給開發者團隊尋求專業幫助。
+	</string>
+    <string name="connect_device_failed">
+		  \n\n 連接設備失敗，請參考以下解決辦法：
+		  \n\n1. 請檢查設備信號強度，嘗試更近的距離再次連接設備。
+          \n\n2. 重新給設備通電，退出APP，然後再次打開APP進入設備列表頁面，重新搜索到設備之後再次連接設備。
+		  \n\n3. 如果仍有問題，可以在設置頁麵點擊"幫助與反饋"按鈕進入"幫助與反饋"頁面，點擊底部的"聯繫我們"按鈕發送郵件給開發者團隊尋求專業幫助。
+	</string>
+    <string name="send_data_three_times_and_failed">
+		 \n\n 發送數據失敗，請參考以下解決辦法：
+		 \n\n1. 請檢查USB電源規格，電壓不能超過5V，電流不能低於2A，不能使用電腦或者電視機的USB給設備供電。
+		 \n\n2. 請檢查設備是否已經成功連接，如果未成功連接請重新連接設備。
+		 \n\n3. 請嘗試更近的距離發送數據。
+		 \n\n4. 重新給設備通電，退出APP，然後再次打開APP進入設備列表頁面，重新連接設備然後再次發送數據。
+		 \n\n5. 如果仍有問題，可聯繫賣家退換貨。
+		 \n\n6. 也可以在設置頁麵點擊"幫助與反饋"按鈕進入"幫助與反饋"頁面，點擊底部的"聯繫我們"按鈕發送郵件給開發者團隊尋求專業幫助。
+	</string>
+    <string name="color_set">設置顏色</string>
+    <string name="custom_color">自定義顏色</string>
+    <string name="colorful_color">炫彩色</string>
+    <string name="colorful_speed">速度</string>
+    <string name="mode_choose">選擇模式</string>
+    <string-array name="mode_32_string">
+        <item>靜態</item>
+        <item>連續左移</item>
+        <item>連續右移</item>
+        <item>向上</item>
+        <item>向下</item>
+        <item>堆積</item>
+        <item>畫卷</item>
+        <item>閃爍</item>
+        <item>向左平移</item>
+        <item>向右平移</item>
+        <item>向左覆蓋</item>
+        <item>向右覆蓋</item>、
+        <item>水平穿插</item>
+    </string-array>
+    <string-array name="coolledu_mode_string">
+        <item>靜態</item>
+        <item>連續左移</item>
+        <item>連續右移</item>
+        <item>向上</item>
+        <item>向下</item>
+        <item>堆積</item>
+        <item>畫卷</item>
+        <item>閃爍</item>
+        <item>向左平移</item>
+        <item>向右平移</item>
+        <item>向左覆蓋</item>
+        <item>向右覆蓋</item>、
+        <item>水平穿插</item>
+    </string-array>
+    <string-array name="mode_string">
+        <item>靜態</item>
+        <item>向左</item>
+        <item>向右</item>
+        <item>向上</item>
+        <item>向下</item>
+        <item>雪花</item>
+        <item>畫卷</item>
+        <item>鐳射</item>
+    </string-array>
+    <string-array name="colorful_32_string">
+        <item>水平滚动</item>
+        <item>水平静态</item>
+        <item>竖直滚动</item>
+        <item>竖直相对滚动</item>
+        <item>跳变</item>
+        <item>水平覆盖</item>
+        <item>水平斜线滚动</item>
+        <item>风车旋转</item>
+    </string-array>
+    <string name="frame">邊框</string>
+    <string name="no_frame">無邊框</string>
+    <string name="frame_type">效果</string>
+    <string name="frame_speed">速度</string>
+    <string name="frame_choose">選擇邊框</string>
+    <string-array name="frame_32_string">
+        <item>順時針</item>
+        <item>逆時針</item>
+        <item>閃爍</item>
+        <item>靜止</item>
+    </string-array>
+    <string-array name="frame_32_type_string">
+        <item>七彩1</item>
+        <item>七彩2</item>
+        <item>七彩3</item>
+        <item>三色1</item>
+        <item>三色2</item>
+        <item>三色3</item>
+        <item>紅色1</item>
+        <item>紅色2</item>
+        <item>紅色3</item>
+        <item>四色1</item>
+        <item>四色2</item>
+        <item>四色3</item>
+        <item>四色4</item>
+        <item>綠色1</item>
+        <item>綠色2</item>
+        <item>綠色3</item>
+        <item>黃色1</item>
+        <item>黃色2</item>
+        <item>黃色3</item>
+    </string-array>
+    <string-array name="coolledu_frame_string">
+        <item>順時針</item>
+        <item>逆時針</item>
+        <item>閃爍</item>
+        <item>靜止</item>
+    </string-array>
+    <string-array name="coolledu_frame_type_string">
+        <item>七彩1</item>
+        <item>七彩2</item>
+        <item>七彩3</item>
+        <item>七彩4</item>
+        <item>三色1</item>
+        <item>三色2</item>
+        <item>三色3</item>
+        <item>紅色1</item>
+        <item>紅色2</item>
+        <item>红色3</item>
+        <item>四色1</item>
+        <item>四色2</item>
+        <item>四色3</item>
+        <item>四色4</item>
+        <item>綠色1</item>
+        <item>綠色2</item>
+        <item>綠色3</item>
+        <item>黃色1</item>
+        <item>黃色2</item>
+        <item>黃色3</item>
+    </string-array>
+    <string-array name="auto_color_type_string">
+        <item>七彩向左滚动</item>
+        <item>七彩向右滚动</item>
+        <item>七彩静态</item>
+        <item>七彩向上滚动</item>
+        <item>七彩向下滚动</item>
+        <item>七彩向中间滚动</item>
+        <item>七彩向两边滚动</item>
+        <item>七彩跳变</item>
+        <item>七彩水平向左覆盖</item>
+        <item>七彩水平向右覆盖</item>
+        <item>七彩斜线向左滚动</item>
+        <item>七彩斜线向右滚动</item>
+        <item>七彩向左旋转</item>
+        <item>七彩向右旋转</item>
+    </string-array>
+    <string name="to_left">向左</string>
+    <string name="to_right">向右</string>
+    <string name="to_up">向上</string>
+    <string name="to_down">向下</string>
+    <string name="to_center">向中间</string>
+    <string name="to_left_right">向两边</string>
+    <string-array name="colorful_32_left_right">
+        <item>@string/to_left</item>
+        <item>@string/to_right</item>
+    </string-array>
+    <string-array name="colorful_32_up_down">
+        <item>@string/to_up</item>
+        <item>@string/to_down</item>
+    </string-array>
+    <string-array name="colorful_32_center_left_right">
+        <item>@string/to_center</item>
+        <item>@string/to_left_right</item>
+    </string-array>
+    <string name="choose_mode">選擇模式</string>
+    <string name="click_to_add_text">暫無文字，請先添加文字，點擊右上角的按鈕可以添加和編輯文字</string>
+    <string name="input_text_dialog_title">添加文字</string>
+    <string name="edit_text_dialog_title">編輯文字</string>
+    <string name="please_select_text_first">請先選取需要設定顏色的文字，然後再點選顏色選項。</string>
+    <string name="add_emoji_color_text_tips">請輸入文字或者表情，文字的顏色，字體，方向可以修改，
+        選中文字之後點擊顏色選項可以給他們設置顏色，還可以選擇字體是否加粗，文字旋轉方向，也可以查看預覽效果</string>
+    <string name="add_emoji_text_tips">請先在這裡輸入文字或者表情</string>
+    <string name="add_text_tips">請先在這裡輸入文字</string>
+    <string name="bold">粗體</string>
+    <string name="rotate">旋轉</string>
+    <string-array name="rotate_angle">
+        <item>0°</item>
+        <item>90°</item>
+        <item>180°</item>
+        <item>270°</item>
+    </string-array>
+    <string name="text_input_max_number_tips">抱歉，你輸入的文字超出允許的最大的顯示文字數目，無法顯示</string>
+
+    <string name="color_edit">編輯顏色</string>
+    <string name="color_confirm">保存顏色</string>
+    <string name="choose_select_all">全選</string>
+    <string name="choose_unselect_all">取消全選</string>
+
+    <string name="add_draw">添加塗鴉</string>
+    <string name="edit_draw">編輯塗鴉</string>
+    <string name="delete_draw">確定清除塗鴉嗎？ </string>
+    <string name="save_draw">保存</string>
+    <string name="edit">編輯</string>
+    <string name="delete">删除</string>
+    <string name="copy">複製</string>
+    <string name="choose_pattern">圖案編輯</string>
+    <string name="choose_pattern_first">請先選擇圖案！</string>
+    <string name="long_click_pattern_item_to_do_more">長按列表項可進行更多操作</string>
+    <string name="program_buttons_description">節目功能按鈕說明</string>
+    <string name="program_buttons_description_one">節目編號和播放順序</string>
+    <string name="program_buttons_description_two">節目播放次數調節按鈕，調整後需要再次發送到設備才可生效</string>
+    <string name="edit_buttons_description">編輯功能按鈕說明</string>
+    <string name="edit_buttons_description_edit">編輯按鈕，點擊可再次編輯該條內容</string>
+    <string name="edit_buttons_description_copy">複製按鈕，點擊可複制該條內容</string>
+    <string name="edit_buttons_description_delete">刪除按鈕，點擊可刪除該條內容</string>
+    <string name="edit_buttons_description_top">置頂按鈕，點擊可把該條內容置頂</string>
+    <string name="edit_buttons_description_bottom">置底按鈕，點擊可把該條內容置底</string>
+    <string name="edit_buttons_description_sort">順序調整按鈕，按住不放可上下拖動該條內容調整內容順序</string>
+
+    <string name="static_draw">靜態</string>
+    <string name="dynamic_draw">動態</string>
+    <string-array name="material_title">
+        <item>@string/dynamic_draw</item>
+        <item>@string/static_draw</item>
+    </string-array>
+
+    <string name="click_to_add_graffiti">暫無塗鴉，請先添加塗鴉，點擊右上角的按鈕可以添加和編輯塗鴉</string>
+    <string name="ask_to_save">確定直接退出不繼續編輯了嗎?</string>
+    <string name="choose_all">全選</string>
+
+    <string name="click_to_add_animation">暫無動畫，請先添加動畫，點擊右上角的按鈕可以添加和編輯自定義動畫</string>
+    <string name="edit_animation">動畫編輯</string>
+    <string name="add_animation">添加動畫</string>
+    <string name="edit_animation_tips">每一個動畫是由多個靜態塗鴉組成的，可以點擊右上角的按鈕添加多個靜態塗鴉來組成一個動畫，也可以點擊右上角的按鈕來重新編輯已經添加的多個靜態塗鴉，滑動頂部的滑動條可以設置動畫的速度，點擊左上角的按鈕可以保存動畫</string>
+    <string name="animation_speed">速度</string>
+    <string name="animation_number_exceed">一個動畫不能添加超過%1$d個靜態塗鴉！ </string>
+    <string name="loading_animation">加載數據中....</string>
+    <string name="empty_animation_content_tips">暫無動畫，一個動畫由多個靜態塗鴉組成，請點擊“+”按鈕添加靜態塗鴉!</string>
+    <string name="delete_animation_content_tips">確定要刪除添加的動畫嗎？</string>
+
+    <string name="music_flash_setting_title">音樂律動</string>
+    <string name="music_list">播放列表(%1$d)</string>
+    <string name="close">關閉</string>
+    <string name="no_music">搜索音樂失敗!</string>
+    <string name="refresh_music">搜索音樂失敗，重新搜索音樂中！ </string>
+
+    <string name="micro_phone">麥克風律動</string>
+    <string name="start_micro_phone">開始</string>
+    <string name="stop_micro_phone">停止</string>
+
+    <string name="click_one_more_time_and_exit">再按一次退出!</string>
+    <string name="join_our_telegram">加入我們的電報群</string>
+    <string name="join_our_qqchat_group">QQ群</string>
+    <string name="join_our_qqchat_group_fail">您還沒有安裝QQ，請先安裝QQ或者安裝的QQ版本不支持!</string>
+    <string name="mirror_set">顛倒顯示</string>
+    <string name="help_feed_back">幫助與反饋</string>
+    <string name="can_not_use_email">沒有安裝郵件客戶端，無法發送郵件，我們的郵件聯繫方式是coolled1248@163.com</string>
+    <string name="contact_us">聯繫我們</string>
+    <string name="contact_us_with_email">聯繫我們:coolled1248@163.com</string>
+    <string name="about_us">關於我們</string>
+    <string name="about_us_detail">我們是一家集研發、生產、銷售、服務為一體的科技公司。
+        主營LED柔性屏，我們專注於LED柔性屏領域，主營柔性屏套裝、拼接柔性屏和電池款柔性屏等系列產品。
+        擁有強大的研發團隊和高效的生產組裝產線，並獲得多項發明和實用新型專利。
+\n\n我們始終以“客戶為中心”，致力於為客戶提供高品質、高性價比的產品和優質的服務。
+        通過不斷的創新，為客戶創造價值，提升客戶的競爭力！
+        主張合作共贏，期待能與君同行，共創未來！
+\n\n以下是我們目前正在銷售的產品，請在相應的渠道搜索相應產品進行購買：</string>
+
+    <string name="language">語言</string>
+    <string name="change_language_restart">確定切換語言？ </string>
+    <string name="chinese_simplify">简体中文</string>
+    <string name="chinese_tradition">繁體中文</string>
+    <string name="english">English</string>
+    <string name="spanish">Español</string>
+    <string name="portuguese">Português</string>
+    <string name="germany">Deutsch</string>
+    <string name="korea">한국어</string>
+    <string name="japan">日本語</string>
+    <string name="russia">Русский</string>
+    <string name="france">Français</string>
+    <string name="italy">Italiano</string>
+    <string name="vietnam">Tiếng Việt</string>
+    <string name="thailand">แบบไทย</string>
+    <string-array name="language_array">
+        <item>@string/english</item>
+        <item>@string/france</item>
+        <item>@string/spanish</item>
+        <item>@string/portuguese</item>
+        <item>@string/germany</item>
+        <item>@string/russia</item>
+        <item>@string/italy</item>
+        <item>@string/korea</item>
+        <item>@string/japan</item>
+        <item>@string/chinese_simplify</item>
+        <item>@string/chinese_tradition</item>
+        <item>@string/vietnam</item>
+        <item>@string/thailand</item>
+    </string-array>
+
+    <string name="user_guide">注意！ </string>
+    <string name="user_guide_title">歡迎選擇並且使用我們的產品，為了方便您的使用，請先仔細閱讀以下的內容然後再操作。 </string>
+    <string name="matters_need_to_know">注意事項：</string>
+    <string name="user_guide_detail">
+          1. 請確認電源功率是否滿足要求！ USB 款電源功率要求為 5V/2A，並且請勿用電腦、電
+視機和汽車的 USB 接口給設備供電。
+\n\n2. 請確認電源是否正常通電、電源線上的開關是否打開、其它連接口接觸是否良好。
+\n\n3. 請確認 APP 請求的權限是否打開、手機藍牙是否開啟。
+\n\n4. 當您的顯示屏正常工作並顯示內容後，您可以點擊屏幕下發的【下一步】按鈕，在
+APP 的設備列表頁面下拉刷新搜索，並連接設備，開啟您的探索之旅。
+\n\n5. 如您需要尋求幫助，請點擊屏幕下方的【聯繫我們】按鈕與我們聯繫，我們非常樂於
+提供幫助，並將盡快回复您！
+\n\n\n\n再次感謝您的購買，祝您使用愉快！
+       </string>
+    <string name="next">下一步</string>
+    <string name="how_to_use">如何使用?</string>
+
+    <string name="kill_app">退出應用</string>
+    <string name="remind_later">稍後提醒</string>
+    <string name="update_now">立即更新</string>
+    <string name="update_failure">更新失敗</string>
+
+    <string name="tip">提示</string>
+    <string name="go_to_set">前往設置</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">確定</string>
+
+    <string name="ble_not_supported">您的設備不支持藍牙低功耗(Ble)!</string>
+    <string name="location_permission_tips">根據谷歌開發者最新的藍牙協議，Android6.0以上的系統需要開啟位置權限才能搜索藍牙設備，否則搜索不到任何設備，控制設備的功能將無法使用，應用將不能使用而退出，確定需要開啟位置權限嗎？ </string>
+    <string name="location_permission_denied_tips">不開啟位置權限，將無法搜索到藍牙設備，控制設備的功能將無法使用，應用將不能使用而退出，確定不開啟位置權限嗎？ </string>
+    <string name="gpsNotifyMsg">根據谷歌開發者最新的藍牙協議，Android6.0以上的系統掃描設備需要打開定位功能，否則搜索不到任何設備，控制設備的功能將無法使用，應用將不能使用而退出,同意打開定位功能嗎？ </string>
+    <string name="bluetooth_not_opened">不打開藍牙，應用將不能使用而退出，確定不打開藍牙嗎？ </string>
+    <string name="gps_not_opened">不打開定位功能，藍牙無法搜索設備，應用將不能使用而退出，確定不打開定位功能嗎？ </string>
+    <string name="music_permission_tips">該功能需要訪問音樂文件或者麥克風，根據Android6.0以上的系統要求，訪問和播放音樂需要開啟存儲權限，訪問麥克風需要開啟麥克風權限，否則不能播放音樂。是否同意開啟存儲和麥克風權限？ </string>
+    <string name="mic_permission_tips">該功能需要訪問麥克風，根據Android6.0以上的系統要求，訪問麥克風需要開啟麥克分權限。是否是同意開啟麥克風權限？ </string>
+    <string name="music_permission_no_tips">不開啟存儲和麥克風權限，音樂將無法播放，確定開啟權限嗎？ </string>
+    <string name="mic_permission_no_tips">不開啟麥克風權限，該功能無法使用確定開啟麥克風權限嗎？ </string>
+    <string name="write_storage_permission_hint">您沒有授權的文件存儲訪問權限，請在設置中打開授權後重試</string>
+    <string name="open_location_permission_in_the_settings">請手動在系統設置的權限管理中打開APP的位置權限</string>
+    <string name="open_storage_permission_in_the_settings">請手動在系統設置的權限管理中打開APP的存儲權限</string>
+    <string name="open_mic_permission_in_the_settings">請手動在系統設置的權限管理中打開APP的麥克風權限</string>
+    <string name="open_storage_or_mic_permission_in_the_settings">請手動在系統設置的權限管理中打開APP的存儲和麥克風權限</string>
+    <string name="open_storage_permission_for_update">APP會自動檢測版本更新，更新固定動畫和塗鴉，這些都需要您打開存儲權限才能從服務器上下載最新數據並且保存到本地，是否同意打開存儲權限?</string>
+    <string name="open_storage_permission_for_update_denied">不打開存儲權限APP將無法從服務器上下載最新數據並且保存到本地，從而不能檢測版本更新和更新固定動畫和塗鴉，確定不打開存儲權限?</string>
+    <string name="ask_to_open_ble_permissions">搜索和連接藍牙低功耗設備需要打開搜索和連接藍牙設備的權限，否則不能搜索和連接設備，應用將不能使用而退出，打開搜索和連接的權限嗎?</string>
+    <string name="ask_to_open_ble_permissions_denied">不打開搜索和連接設備的權限，應用將不能使用而退出,確定不打開搜索和連接設備的權限嗎？ </string>
+    <string name="please_open_ble_permissions_in_the_settings">請在系統設置的權限管理中手動打開APP的搜索和連接藍牙低功耗設備權限</string>
+
+    <string name="power_title">本設備需要什麼規格的電源？ </string>
+    <string name="power_content">使用本設備時，請查看USB供電規格，電壓不超過5V，電流不低於2A，不能使用電腦或電視的USB給設備供電。 </string>
+    <string name="maximum_connections">APP一次最多支持同時連接多少個設備？ </string>
+    <string name="maximum_connections_content">APP支持同時連接多台設備。 android系統最多支持同時連接7台設備。不同類型手機支持的最大連接數不同。同時連接多個設備時可能會出現問題。不建議同時連接太多設備。 </string>
+    <string name="search_device_title">未找到設備怎麼辦？ </string>
+    <string name="connect_device_title">無法連接設備怎麼辦？ </string>
+    <string name="send_data_title">發送數據失敗怎麼辦？ </string>
+    <string name="upside_down_title">顯示上下顛倒怎麼辦？ </string>
+    <string name="upside_down_content">如果遇到LED屏文字或圖案顯示倒轉（鏡像顯示）的問題，可以快速雙擊電源開關（不是app的開關按鈕）或者設備的控制盒進行調整，或者 在設置頁面切換鏡像顯示進行調整。 </string>
+    <string name="permission_title">為什麼需要敏感權限？ </string>
+    <string name="permission_content">\n\n1. APP不會收集任何個人位置信息。由於APP和設備使用的是藍牙低功耗協議，根據谷歌開發者最新的藍牙協議，Android 6.0以上的系統需要開啟位置權限才能搜索藍牙低功耗。設備，否則搜索不到設備。詳情請參考：https://developer.android.com/guide/topics/connectivity/bluetooth-le
+         \n\n2.當您授予文件存儲訪問權限時，APP會自動搜索您手機中的音樂文件，然後將其顯示在音樂列表中。如果沒有顯示音樂列表，請先檢查APP的文件存儲訪問權限是否被授權。如果未啟用文件存儲訪問權限，則無法加載和顯示音樂文件；那麼您需要手動將音樂下載到手機或通過電腦將音樂文件導入手機。音樂頁面會自動加載並顯示音樂。
+         \n\n3 APP自動版本更新檢測功能需要您授權文件存儲訪問權限才能下載APP安裝文件。 </string>
+    <string name="sound_title">音樂和麥克風功能怎麼使用？ </string>
+    <string name="sound_content">音樂和麥克風功能是一種音樂律動功能。進入音樂和麥克風頁面後，需要開啟文件存儲和麥克風權限才能使用。這些權限被授權後，在音樂頁面中APP會自動搜索本地音樂文件並加載到音樂列表中， 在音樂播放過程中，APP會處理音樂節奏的數據，控制LED顯示屏隨著音樂節奏而律動，因此，您需要提前在安卓手機中下載音樂文件或將音樂文件導入手機才能使用音樂功能。在麥克風頁面，APP會採集處理外界的聲音，控制LED顯示屏隨著外界的聲音的節奏而律動。 </string>
+    <string name="password_title">密碼保護功能怎麼使用的？ </string>
+    <string name="password_content">我們的設備有不同的型號，有些型號的設備有密碼保護，有些沒有。支持密碼保護的設備連接成功後，APP需要與設備驗證密碼。默認密碼為00000，每次連接成功後，需要驗證密碼。如果一分鐘後不驗證密碼，設備將自動斷開連接。如果一分鐘內驗證失敗，設備將與APP斷開連接。 APP連接設備時APP無法發送數據但密碼驗證不成功\n\n
+您也可以手動設置密碼以連接到設備。密碼由六位數字組成。密碼設置成功且設備連接成功後，APP使用您設置的密碼與設備進行密碼驗證。如果忘記密碼，只能長按設備電源鍵將設備恢復出廠設置。 \n\n
+在設備列表中，您可以單擊選項中的密碼按鈕來更改密碼。 </string>
+    <string name="input_limited_content">由於設備存儲空間有限，文本輸入內容有限。設備支持的最大輸入字符數與顯示文本所需的列數有關。當您在輸入文字時，如果您輸入的文字內容超過了設備支持的最大字符數，APP會提醒您輸入的字符數超過了支持的最大顯示數。 </string>
+    <string name="input_limited_title">為什麼文本輸入的數量有限制？ </string>
+    <string name="ask_for_help_content">當我們提供的幫助和反饋仍然無法幫助您時，您可以給我發郵件尋求幫助，我們的郵箱是 coolled1248@163.com； 也可以在APP的設置頁麵點擊電報群入口加入我們的電報群與社區用戶交流求助。 </string>
+    <string name="ask_for_help_title">如果以上內容仍然不能解決您的問題，我該怎麼辦？ </string>
+    <string name="device_not_work_title">設備不工作怎麼辦?</string>
+    <string name="device_not_work_content">請查看USB接口是否有電並且是5V/2A接口，電源線的開關是否被關閉，或者接觸是否良好。可重新上電嘗試，正常情況下，只要通電，屏幕就能亮起，正常工作。</string>
+
+    <string-array name="help_titles">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_title</item>
+        <item>@string/power_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/maximum_connections</item>
+        <item>@string/send_data_title</item>
+        <item>@string/input_limited_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/permission_title</item>
+        <item>@string/sound_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_content</item>
+        <item>@string/power_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/maximum_connections_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/input_limited_content</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/permission_content</item>
+        <item>@string/sound_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="text_update_describe">
+        本界面已经更新，主要是：
+\n1、新增效果预览功能。
+\n2、新增粗体，细体选择，新增文字旋转
+\n3、新增模式选择以解决文字被切断问题。
+\n4、新增发送预览按钮。
+    </string>
+    <string name="text_update_describe_end">
+       如需再次查看此信息，請點擊右上角的提示按鈕。
+    </string>
+    <string name="brightness">亮度</string>
+    <string name="auto_play">自動播放</string>
+    <string name="help_center">幫助中心</string>
+    <string name="app_version_update">檢查更新</string>
+    <string name="ask_to_update">確定要更新嗎?</string>
+    <string name="ask_to_force_update">確定強制更新嗎?</string>
+    <string name="checking_update">後台檢查版本更新中!</string>
+    <string name="newest_version_no_need_to_update">已經是最新版本!</string>
+    <string name="hardware_version_update">硬件升級</string>
+    <string name="hardware_version_update_content">目前硬體可以升級，是否立即升級?</string>
+    <string name="youtube">youtube</string>
+    <string name="twitter">twitter</string>
+    <string name="tiktok">tiktok</string>
+    <string name="douyin">抖音</string>
+    <string name="qq">qq</string>
+    <string name="email">給我們發送郵件</string>
+    <string name="business">商务</string>
+    <string name="edit_program">编辑节目</string>
+    <string name="add_program">添加节目</string>
+    <string name="save_program_name_title">保存节目</string>
+    <string name="save_program_name_hint">请输入你要保存的节目名称</string>
+    <string name="save_program_input_empty">输入为空，请输入你要保存的节目名称!</string>
+    <string name="please_add_program_content">暂无内容,请先编辑节目内容!</string>
+    <string name="input_over_max_number">最多输入150个字符!</string>
+    <string name="add_text">添加文字</string>
+    <string name="edit_text">編輯文字</string>
+    <string name="add_content">添加文字</string>
+    <string name="edit_content">添加文字</string>
+    <string name="choose_template">選擇模板</string>
+    <string name="please_choose_program_first">請先選擇節目再發送!</string>
+    <string name="please_choose_material">請選擇素材！</string>
+    <string-array name="help_titles_32">
+        <item>@string/device_not_work_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/send_data_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content_32">
+        <item>@string/device_not_work_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="long_click_to_share_desc">長按列表中的內容可對內容進行“分享”操作</string>
+    <string name="share_function_title">分享功能說明</string>
+    <string name="click_to_share_desc">分享:通過“分享功能”可以把已經編輯完成的內容通過第三方“社交平台”分享給其他用戶
+\n\n導入: 接收到該分享內容的用戶在“用其他應用打開”功能界面中選擇“COOILED1248”即可進行導入。</string>
+    <string name="import_data_error">導入數據格式有誤。</string>
+    <string name="import_device_error">導入數據類型和設備不匹配。 </string>
+    <string name="check_in_animation_list_page">請在動畫列表中查看</string>
+    <string name="check_in_graffiti_list_page">請在塗鴉列表中查看</string>
+    <string name="check_in_program_list_page">請在節目列表中查看</string>
+    <string name="pixel">像素:%1$dx%2$d</string>
+    <string name="import_success">導入成功</string>
+    <string name="import_failure">導入失敗</string>
+    <string name="drive_content">行駛內容</string>
+    <string name="choose_drive_state">選擇狀態</string>
+    <string name="key_edit">按鍵編輯</string>
+    <string name="drive_forward">直行</string>
+    <string name="drive_left">左轉</string>
+    <string name="drive_right">右轉</string>
+    <string name="drive_emergency">應急</string>
+    <string name="drive_park">剎車</string>
+    <string name="drive_distance">公里</string>
+    <string name="drive_speed">速度</string>
+    <string name="drive_time">時長</string>
+    <string-array name="drive_state">
+        <item>@string/drive_forward</item>
+        <item>@string/drive_left</item>
+        <item>@string/drive_right</item>
+        <item>@string/drive_park</item>
+        <item>@string/drive_emergency</item>
+    </string-array>
+    <string name="enable_password">是否開啟密碼功能?</string>
+    <string name="need_gps_open">為了取得運功資料需要開啟GPS權限，請手動開啟GPS定位權限?</string>
+    <string name="gps_not_open_cannot_get_motion_data">不開啟GPS定位權限,無法取得運功數據</string>
+    <string name="need_location_permission">為了獲取運動數據，需要獲取設備的位置信息，同意獲取設備的位置信息嗎？ </string>
+    <string name="need_location_permission_denied">為了獲取運動數據，需要獲取設備的位置信息，否則無法獲取運動數據,確定不同意獲取設備的位置信息嗎?</string>
+    <string name="need_location_permission_denied_tips">不同意获取设备的位置信息，无法获取运动数据!</string>
+    <string name="need_image_permission">匯入圖片，需要開啟儲存權限或讀取系統圖片庫權限，同意開啟嗎？ </string>
+    <string name="need_image_permission_denied">不開啟儲存權限或讀取系統圖片庫權限，無法匯入圖片，決定不開啟儲存權限或讀取系統圖片庫權限?</string>
+    <string name="need_image_permission_denied_tips">不開啟儲存權限或讀取系統圖片庫權限，無法匯入圖片!</string>
+    <string name="share">分享</string>
+    <string name="to_top">置頂</string>
+
+    <string name="image">圖片</string>
+    <!--    <string name="confirm">确定</string>-->
+    <string name="preview">預覽</string>
+    <string name="select">選擇</string>
+    <string name="all_picture">全部圖片</string>
+    <string name="confirm_maxcount">確定(%1$d/%2$d)</string>
+    <string name="confirm_count">確定(%1$d)</string>
+    <string name="preview_count">預覽(%1$d)</string>
+    <string name="scaleDownShowBehavior">com.winfo.photoselector.widget.ScaleDownShowBehavior</string>
+    <string name="need_camera_permission">拍照需要開啟相機權限，同意開啟嗎？</string>
+    <string name="need_camera_permission_denied">不開啟相機權限，無法拍照，確定不開啟相機權限?</string>
+    <string name="need_camera_permission_denied_tips">不開啟相機權限，無法拍照!</string>
+    <string name="upgrade_success">硬體升級成功!</string>
+    <string name="upgrade_failed">硬體升級失敗!</string>
+    <string name="reload">重新加載</string>
+    <string name="no_data_for_now">暫無內容</string>
+    <string name="get_data_failed">獲取數據失敗!</string>
+    <string name="item_not_load_finished">選中素材未加載成功!</string>
+    <string name="no_network_please_check">網路不可用，請檢查網路設定</string>
+    <string name="font_size">字號</string>
+    <string name="font_spacing">間距</string>
+    <string name="frame_number">影格</string>
+    <string name="add_new">新增</string>
+    <string name="move_to_last_frame">移動到上一格</string>
+    <string name="move_to_next_frame">移動到下一幀</string>
+    <string name="text_size_auto_fit">自適應</string>
+    <string name="distance">距離</string>
+    <string name="speed_unit">速度單位</string>
+    <string name="kms">km/h</string>
+    <string name="km">km</string>
+    <string name="mph">MPH</string>
+    <string name="mi">mi</string>
+    <string-array name="speed_unit_arry">
+        <item>@string/kms</item>
+        <item>@string/mph</item>
+    </string-array>
+    <string name="import_image_tips">此功能可匯入手機相簿中的圖片，但由於LED顯示屏分辨低，對於複雜的圖片無法清晰顯示，使用時請放大圖片，顯示細節。對於LOGO，廣告字有較好的效果。 </string>
+    <string name="coolledx_long_click_to_edit_imge_tips">長按清單中的內容可對內容進行「編輯」操作，編輯完成後，進行儲存，可以在塗鴉或動畫清單查看</string>
+    <string name="not_remind_again">不再提示</string>
+    <string name="color_palette">調色盤</string>
+    <string name="common_color">常用色</string>
+    <string name="copy_area_success">複製成功</string>
+    <string name="please_select_area">請選擇區域</string>
+    <string name="please_copy_area">請複製區域</string>
+    <string name="rgb">RGB</string>
+    <string name="hsl">HSL</string>
+    <string-array name="color_palette_bar">
+        <item>@string/hsl</item>
+        <item>@string/rgb</item>
+    </string-array>
+    <string name="discover">發現</string>
+    <string name="timer_switch">定時開關</string>
+    <string name="alarm_clock">鬧鐘</string>
+    <string name="reminder">提醒</string>
+    <string name="countdown">倒數計時</string>
+    <string name="stopwatch">秒錶</string>
+    <string name="scoreboard">計分板</string>
+    <string name="clock">時鐘</string>
+    <string name="please_choose_clock_style">請選擇時鐘樣式!</string>
+    <string name="score_board_tips">
+ 1.上下滑動可調式分數\n
+ 2.點選可增加分數\n
+ 3.長按分數可編輯</string>
+    <string name="score_board_tips1">
+ 長按分數可編輯</string>
+    <string name="sync_status">同步狀態中...</string>
+    <string name="restore_score_board">是否恢復計分板?</string>
+    <string name="clear">清除</string>
+    <string name="edit_score">編輯分數</string>
+    <string name="edit_score_input_hint">請輸入0-999數值</string>
+    <string name="edit_score_total_input_hint">請輸入0-9數值</string>
+    <string name="timer_switch_open">定時開機</string>
+    <string name="timer_switch_close">定時關機</string>
+    <string name="timer_switch_repeat">重複</string>
+    <string name="timer_switch_task">任務</string>
+    <string name="timer_switch_edit">編輯定時</string>
+    <string name="timer_switch_delete">刪除定時</string>
+    <string name="timer_switch_mon">週一</string>
+    <string name="timer_switch_tue">週二</string>
+    <string name="timer_switch_wed">週三</string>
+    <string name="timer_switch_thu">週四</string>
+    <string name="timer_switch_fri">週五</string>
+    <string name="timer_switch_sat">週六</string>
+    <string name="timer_switch_sun">週日</string>
+    <string name="timer_switch_never">從不</string>
+    <string name="timer_switch_four_items_at_most">最多支持四個定時開關!</string>
+    <string name="rotate_display">畫面翻轉</string>
+    <string name="rotate_display_no">不翻轉</string>
+    <string name="rotate_display_xy">XY翻轉</string>
+    <string name="rotate_display_x">X翻轉</string>
+    <string name="rotate_display_y">Y翻轉</string>
+    <string name="hide_or_show_device_id">顯示開機ID</string>
+    <string name="remote">遙控器</string>
+    <string name="remote_is_support_info">如該型號不含遙控器，請關閉此功能</string>
+    <string name="hour">小時</string>
+    <string name="minute">分鐘</string>
+    <string name="seconds">秒</string>
+    <string name="reset">復位</string>
+    <string-array name="ux_lights_title">
+        <item>@string/color</item>
+        <item>@string/mode</item>
+    </string-array>
+    <string name="ask_to_delete_color">是否要刪除顏色?</string>
+    <string name="moving_internal">移動間隔</string>
+    <string name="max_device_connect_at_the_same_time">最多支援同時連接3個設備!</string>
+    <string name="device_choose">設備選擇</string>
+    <string name="auto_sync">自動同步</string>
+    <string name="choose_device_before_send">請先選擇設備再發送</string>
+    <string name="choose_device_send_tip">如需手動設定多設備同步顯示，
+可以點選開關按鈕,或同時給多個設備斷電重啟一次。</string>
+    <string name="mirror_text">鏡像</string>
+    <string name="phone_album">相簿</string>
+    <string name="devil_eyes">惡魔眼</string>
+    <string name="add_devil_eyes">添加惡魔眼</string>
+    <string name="edit_devil_eyes">编辑恶魔眼</string>
+    <string name="swap_screen_order">交換螢幕順序</string>
+    <string name="swap_screen_order_tips">若螢幕顯示內容不對,請勾選【交換畫面順序】</string>
+    <string name="devil_eyes_content">惡魔眼內容</string>
+    <string name="connect_two_device_at_most">最多連接兩個裝置!</string>
+    <string name="please_edit_devil_eyes">請編輯惡魔眼！</string>
+    <string name="added_the_program_list">已儲存到節目列表!</string>
+    <string name="only_enlish_supported">只能輸入英文字元和符號</string>
+    <string name="dynamic_text">動態字</string>
+    <string name="dynamic_text_mode">動態效果</string>
+    <string-array name="dynamic_text_mode_list">
+        <item>縮放</item>
+        <item>@string/rotate</item>
+        <item>飛入</item>
+        <item>翻轉</item>
+        <item>閉幕</item>
+        <item>點亮</item>
+        <item>線條</item>
+        <item>彈跳</item>
+<!--        <item>打字機</item>-->
+        <item>扇形</item>
+    </string-array>
+    <string name="bg_image">背景圖片</string>
+    <string name="no_bg_image">無背景</string>
+    <string name="have_bg_image">背景</string>
+    <string name="please_input_new_show_speed">請輸入1-100範圍內的數字</string>
+    <string name="please_input_new_stay_time">請輸入0-60範圍內的數字</string>
+    <string name="max_dynamic_text_input_exceeded">超出最大文字輸入個數限制！</string>
+</resources>

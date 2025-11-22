@@ -1,0 +1,752 @@
+<resources>
+	<string name="app_name">CoolLED1248</string>
+	<string name="app_is_running">CoolLED1248 находится в работе</string>
+	<string name="light">Легкий</string>
+	<string name="message">Текст</string>
+	<string name="text">Текст</string>
+    <string name="material">Материал</string>
+	<string name="icon">узор</string>
+	<string name="draw">Граффити</string>
+	<string name="animation">Анимация</string>
+	<string name="music">Музыка</string>
+    <string name="rhythm">Ритм</string>
+    <string name="device_mic">Устройство</string>
+    <string name="local_mic">микрофон</string>
+    <string-array name="rhythm_mode_one_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+        <item>@string/device_mic</item>
+    </string-array>
+    <string-array name="rhythm_mode_two_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+    </string-array>
+	<string name="set">Настройки</string>
+    <string name="program">Программа</string>
+    <string name="drive">Вождение</string>
+    <string name="send">Отправить</string>
+    <string name="developing_and_wait">В настоящее время в этом режиме нет эффекта предварительного просмотра,
+преобладает фактический эффект отображения устройства!</string>
+    <string name="ask_donot_save_and_ext">Вы еще не сохранили, хотите сохранить и выйти?</string>
+    <string name="no_content_tip">Пока нет контента. Нажмите кнопку "+" в правом верхнем углу, чтобы добавить программу.</string>
+    <string name="template">Шаблон</string>
+    <string name="click_to_edit">Нажмите, чтобы отредактировать</string>
+    <string name="text_area">文字编辑区域</string>
+    <string name="text_area_one">文字编辑区域1</string>
+    <string name="text_area_two">文字编辑区域2</string>
+    <string name="color">Цвет</string>
+    <string name="show_speed">Скорость отображения: </string>
+    <string name="stay_time">Время пребывания: </string>
+    <string name="show_speed_title">Скорость отображения</string>
+    <string name="stay_time_title">Время пребывания</string>
+    <string name="mode">Режим</string>
+    <string name="program_max_count_tip">Выберите до девяти программ для отправки одновременно!</string>
+
+    <string name="device_not_work_title">Что делать, если оборудование не работает?</string>
+    <string name="device_not_work_content">Пожалуйста, проверьте, есть ли питание на USB-интерфейсе и является ли он интерфейсом 5 В/2 А, выключен ли переключатель шнура питания и хороший ли контакт. Вы можете попробовать включить снова.В нормальных условиях, пока питание включено, экран загорается и работает нормально.</string>
+
+
+    <string-array name="pattern_title">
+        <item>@string/material</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+	<string-array name="mode_title_string">
+		<item>@string/text</item>
+		<item>@string/icon</item>
+		<item>@string/draw</item>
+		<item>@string/animation</item>
+	</string-array>
+	<string-array name="mode_title_string_for536">
+		<item>@string/text</item>
+		<item>@string/icon</item>
+		<item>@string/draw</item>
+	</string-array>
+	<string-array name="mode_title_string_for16192">
+		<item>@string/text</item>
+	</string-array>
+
+	<string name="please_input">Пожалуйста, введите текст</string>
+	<string name="device_tip">Нажмите и удерживайте, чтобы переименовать устройство</string>
+	<string name="rename_title">Переименуйте свое устройство</string>
+	<string name="input_device_name_hint">Пожалуйста, введите новое имя устройства</string>
+	<string name="input_device_name_empty">Ввод пуст!</string>
+
+	<string name="password">ПАРОЛЬ</string>
+	<string name="password_input">Задайте пароль</string>
+	<string name="password_input_hint">Пожалуйста, введите шестизначный пароль</string>
+	<string name="password_empty">Содержимое для ввода пароля пустое!</string>
+	<string name="password_setting">Задать пароль</string>
+	<string name="password_change">Изменить пароль</string>
+	<string name="password_wrong">Неправильный пароль</string>
+	<string name="password_check_failure">Ошибка проверки пароля подключения, и устройство было отключено</string>
+	<string name="password_check_success">Проверка пароля прошла успешно</string>
+	<string name="password_set_failure">Не удалось установить пароль</string>
+	<string name="password_set_success">Пароль установлен успешно</string>
+	<string name="before_the_last_verify_success_you_can_not_connect_the_next_device">Вы не можете подключиться к следующему устройству, пока не будет подключено предыдущее устройство и пароль не будет успешно проверен.</string>
+
+	<string name="device_list">Список устройств</string>
+    <string name="device_connected_but_closed">Устройство подключено, но выключено, не удается отправить данные, включите устройство и отправьте данные</string>
+	<string name="un_connect">Не подключен</string>
+	<string name="connect_count">Связанный(%1$d)</string>
+	<string name="search_device">Устройство поиска</string>
+	<string name="connect">Подключить устройство</string>
+	<string name="choose_device">Выберите свое устройство</string>
+	<string name="active_disconnect">Текущее подключение к устройству было успешно разорвано</string>
+    <string name="not_active_disconnect">Соединение с устройством разорвано</string>
+	<string name="device_not_connected">Устройство не подключено, пожалуйста, подключите устройство и отправьте данные</string>
+	<string name="send_success">Отправлено успешно</string>
+	<string name="sending">Отправка.....</string>
+	<string name="send_failure">Не удалось отправить</string>
+    <string name="progress_program">Программа%1$d</string>
+    <string name="start_send">Начать отправку</string>
+	<string name="search_device_failed">
+		\n\n Устройство не найдено. См. следующие решения:
+        \n\n1. Пожалуйста, проверьте характеристики источника питания USB, напряжение не должно превышать 5 В, ток не должен быть ниже 2 А, и вы не можете использовать USB компьютера или телевизора для питания устройства.
+        \n\n2. Пожалуйста, проверьте, включено ли устройство и включено ли оно нормально.
+        \n\n3. Попробуйте поискать устройство на более близком расстоянии.
+        \n\n4. Пожалуйста, проверьте, включен ли Bluetooth, включено ли разрешение на определение местоположения, потяните вниз, чтобы снова обновить страницу со списком устройств, или нажмите кнопку «Поиск устройства», чтобы снова найти устройство.
+        \n\n5. Снова включите устройство, выйдите из приложения, затем снова откройте приложение, чтобы перейти на страницу списка устройств, и снова выполните поиск устройства.
+        \n\n6. Если у вас все еще есть проблемы, вы можете нажать кнопку «Справка и обратная связь» на странице настроек, чтобы перейти на страницу «Справка и обратная связь», нажать кнопку «Связаться с нами» внизу, чтобы отправить электронное письмо команде разработчиков для получения помощи. Профессиональная помощь.
+	</string>
+	<string name="connect_device_failed">
+		 \n\n Не удалось подключиться к устройству. См. следующие решения:
+		 \n\n1. Пожалуйста, проверьте уровень сигнала устройства и попробуйте снова подключить устройство на более близком расстоянии.
+         \n\n2. Снова включите устройство, выйдите из приложения, затем снова откройте приложение, чтобы перейти на страницу списка устройств, выполните повторный поиск устройства и снова подключите устройство.
+		\n\n3. Если у вас все еще есть проблемы, вы можете нажать кнопку «Справка и обратная связь» на странице настроек, чтобы перейти на страницу «Справка и обратная связь», нажать кнопку «Связаться с нами» внизу, чтобы отправить электронное письмо команде разработчиков для профессионального помощь помощи.
+	</string>
+	<string name="send_data_three_times_and_failed">
+		 \n\n Не удалось отправить данные. См. следующие решения:
+         \n\n1. Пожалуйста, проверьте характеристики источника питания USB, напряжение не должно превышать 5 В, ток не должен быть ниже 2 А, и вы не можете использовать USB компьютера или телевизора для питания устройства.
+         \n\n2. Пожалуйста, проверьте, успешно ли подключено устройство, если нет, переподключите устройство.
+         \n\n3. Пожалуйста, попробуйте отправить данные на более близком расстоянии.
+         \n\n4. Снова включите устройство, выйдите из приложения, затем снова откройте приложение, чтобы перейти на страницу списка устройств, снова подключите устройство и снова отправьте данные.
+         \n\n5. Если все еще есть проблема, вы можете связаться с продавцом, чтобы вернуть товар.
+         \n\n6. Вы также можете нажать кнопку «Справка и обратная связь» на странице настроек, чтобы перейти на страницу «Справка и обратная связь», и нажать кнопку «Связаться с нами» внизу, чтобы отправить электронное письмо команде разработчиков для получения профессиональной помощи.
+	</string>
+    <string name="color_set">Установить цвет</string>
+    <string name="custom_color">DIY цвет</string>
+    <string name="colorful_color">Красочный</string>
+    <string name="colorful_speed">Скорость</string>
+    <string name="mode_choose">Выберите режим</string>
+    <string-array name="mode_32_string">
+        <item>Статический</item>
+        <item>Сдвиг влево непрерывно</item>
+        <item>Сдвиг вправо непрерывно</item>
+        <item>Вверх</item>
+        <item>Вниз</item>
+        <item>Накопление</item>
+        <item>Прокрутка изображения</item>
+        <item>мигает</item>
+        <item>Панорамировать влево</item>
+        <item>Панорамировать вправо</item>
+        <item>Переопределить слева</item>
+        <item>Переопределить право</item>、
+        <item>Горизонтальные вкрапления</item>
+    </string-array>
+    <string-array name="coolledu_mode_string">
+        <item>Статический</item>
+        <item>Сдвиг влево непрерывно</item>
+        <item>Сдвиг вправо непрерывно</item>
+        <item>Вверх</item>
+        <item>Вниз</item>
+        <item>Накопление</item>
+        <item>Прокрутка изображения</item>
+        <item>мигает</item>
+        <item>Панорамировать влево</item>
+        <item>Панорамировать вправо</item>
+        <item>Переопределить слева</item>
+        <item>Переопределить право</item>、
+        <item>Горизонтальные вкрапления</item>
+    </string-array>
+	<string-array name="mode_string">
+		<item>Static</item>
+		<item>Left</item>
+		<item>Right</item>
+		<item>Up</item>
+		<item>Down</item>
+		<item>Snowflake</item>
+		<item>Picture</item>
+		<item>Laser</item>
+	</string-array>
+    <string-array name="colorful_32_string">
+        <item>水平滚动</item>
+        <item>水平静态</item>
+        <item>竖直滚动</item>
+        <item>竖直相对滚动</item>
+        <item>跳变</item>
+        <item>水平覆盖</item>
+        <item>水平斜线滚动</item>
+        <item>风车旋转</item>
+    </string-array>
+    <string name="frame">Граница</string>
+    <string name="no_frame">Без границы</string>
+    <string name="frame_type">Эффект</string>
+    <string name="frame_speed">Скорость</string>
+    <string name="frame_choose">Выберите границу</string>
+    <string-array name="frame_32_string">
+        <item>Вращение по часовой стрелке</item>
+        <item>Вращение против часовой стрелки</item>
+        <item>мигает</item>
+        <item>Статический</item>
+    </string-array>
+    <string-array name="frame_32_type_string">
+        <item>Красочный1</item>
+        <item>Красочный2</item>
+        <item>Красочный3</item>
+        <item>Триколор1</item>
+        <item>Триколор2</item>
+        <item>Триколор3</item>
+        <item>Красный1</item>
+        <item>Красный2</item>
+        <item>Красный3</item>
+        <item>ЧетыреЦвет1</item>
+        <item>ЧетыреЦвет2</item>
+        <item>ЧетыреЦвет3</item>
+        <item>ЧетыреЦвет4</item>
+        <item>Зеленый1</item>
+        <item>Зеленый2</item>
+        <item>Зеленый3</item>
+        <item>Желтый1</item>
+        <item>Желтый2</item>
+        <item>Желтый3</item>
+    </string-array>
+    <string-array name="coolledu_frame_string">
+        <item>Вращение по часовой стрелке</item>
+        <item>Вращение против часовой стрелки</item>
+        <item>мигает</item>
+        <item>Статический</item>
+    </string-array>
+    <string-array name="coolledu_frame_type_string">
+        <item>Красочный1</item>
+        <item>Красочный2</item>
+        <item>Красочный3</item>
+        <item>Красочный4</item>
+        <item>Триколор1</item>
+        <item>Триколор2</item>
+        <item>Триколор3</item>
+        <item>Красный1</item>
+        <item>Красный2</item>
+        <item>Красный3</item>
+        <item>ЧетыреЦвет1</item>
+        <item>ЧетыреЦвет2</item>
+        <item>ЧетыреЦвет3</item>
+        <item>ЧетыреЦвет4</item>
+        <item>Зеленый1</item>
+        <item>Зеленый2</item>
+        <item>Зеленый3</item>
+        <item>Желтый1</item>
+        <item>Желтый2</item>
+        <item>Желтый3</item>
+    </string-array>
+    <string-array name="auto_color_type_string">
+        <item>七彩向左滚动</item>
+        <item>七彩向右滚动</item>
+        <item>七彩静态</item>
+        <item>七彩向上滚动</item>
+        <item>七彩向下滚动</item>
+        <item>七彩向中间滚动</item>
+        <item>七彩向两边滚动</item>
+        <item>七彩跳变</item>
+        <item>七彩水平向左覆盖</item>
+        <item>七彩水平向右覆盖</item>
+        <item>七彩斜线向左滚动</item>
+        <item>七彩斜线向右滚动</item>
+        <item>七彩向左旋转</item>
+        <item>七彩向右旋转</item>
+    </string-array>
+    <string name="to_left">向左</string>
+    <string name="to_right">向右</string>
+    <string name="to_up">向上</string>
+    <string name="to_down">向下</string>
+    <string name="to_center">向中间</string>
+    <string name="to_left_right">向两边</string>
+    <string-array name="colorful_32_left_right">
+        <item>@string/to_left</item>
+        <item>@string/to_right</item>
+    </string-array>
+    <string-array name="colorful_32_up_down">
+        <item>@string/to_up</item>
+        <item>@string/to_down</item>
+    </string-array>
+    <string-array name="colorful_32_center_left_right">
+        <item>@string/to_center</item>
+        <item>@string/to_left_right</item>
+    </string-array>
+	<string name="choose_mode">Выберите режим</string>
+	<string name="click_to_add_text">Текста нет, сначала добавьте текст, нажмите кнопку в правом верхнем углу, чтобы добавить и отредактировать текст</string>
+	<string name="input_text_dialog_title">Добавить текст</string>
+	<string name="edit_text_dialog_title">Редактировать текст</string>
+    <string name="please_select_text_first">Сначала выберите текст, цвет которого вы хотите установить, а затем выберите параметр цвета.</string>
+	<string name="add_emoji_color_text_tips">Пожалуйста, введите текст или смайлики, цвет, шрифт и направление текста можно изменить,
+          После выбора текста щелкните параметр цвета, чтобы установить для них цвет, вы также можете выбрать, будет ли шрифт жирным, направление вращения текста, а также вы можете просмотреть эффект предварительного просмотра.</string>
+	<string name="add_emoji_text_tips">Сначала введите здесь текст или смайлик</string>
+    <string name="add_text_tips">Сначала введите текст здесь</string>
+	<string name="bold">Смелый</string>
+	<string name="rotate">Вращать</string>
+    <string-array name="rotate_angle">
+        <item>0°</item>
+        <item>90°</item>
+        <item>180°</item>
+        <item>270°</item>
+    </string-array>
+	<string name="text_input_max_number_tips">Извините, введенный вами текст превышает максимально допустимое количество отображаемого текста и не может быть отображен</string>
+
+	<string name="color_edit">Изменить цвет</string>
+	<string name="color_confirm">Сохранить цвет</string>
+	<string name="choose_select_all">Выделить все</string>
+	<string name="choose_unselect_all">Отменить все</string>
+
+	<string name="add_draw">Добавить граффити</string>
+	<string name="delete_draw">Вы уверены, что хотите очистить граффити?</string>
+	<string name="save_draw">Сохранять</string>
+	<string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="copy">Копировать</string>
+    <string name="choose_pattern">Редактировать узор</string>
+    <string name="choose_pattern_first">Сначала выберите узор!</string>
+    <string name="long_click_pattern_item_to_do_more">Длительное нажатие элемента списка для дополнительных операций</string>
+    <string name="program_buttons_description">Описание функциональной кнопки программы</string>
+    <string name="program_buttons_description_one">Номер программы и порядок воспроизведения</string>
+    <string name="program_buttons_description_two">Кнопка настройки времени воспроизведения программы, после настройки ее необходимо снова отправить на устройство, чтобы она вступила в силу</string>
+    <string name="edit_buttons_description">Описание функциональной кнопки редактирования</string>
+    <string name="edit_buttons_description_edit">Кнопка «Редактировать», нажмите, чтобы снова отредактировать содержимое.</string>
+    <string name="edit_buttons_description_copy">Кнопка «Копировать», нажмите, чтобы скопировать содержимое</string>
+    <string name="edit_buttons_description_delete">Кнопка «Удалить», нажмите, чтобы удалить содержимое</string>
+    <string name="edit_buttons_description_top">Верхняя кнопка, нажмите, чтобы поместить содержимое вверху</string>
+    <string name="edit_buttons_description_bottom">Нижняя кнопка, нажмите, чтобы поместить содержимое этого элемента внизу</string>
+    <string name="edit_buttons_description_sort">Кнопка регулировки порядка, нажмите и удерживайте, чтобы перетащить содержимое вверх и вниз, чтобы настроить порядок содержимого.</string>
+
+	<string name="static_draw">Статический</string>
+    <string name="add_animation">Добавить анимацию</string>
+    <string name="edit_draw">Редактировать граффити</string>
+	<string name="dynamic_draw">Динамический</string>
+	<string-array name="material_title">
+		<item>@string/dynamic_draw</item>
+		<item>@string/static_draw</item>
+	</string-array>
+
+	<string name="click_to_add_graffiti">Граффити нет, сначала добавьте граффити, нажмите кнопку в правом верхнем углу, чтобы добавить и отредактировать граффити</string>
+	<string name="ask_to_save">Вы уверены, что хотите выйти и не продолжать редактирование?</string>
+	<string name="choose_all">Выделить все</string>
+
+	<string name="click_to_add_animation">Нет анимации, сначала добавьте анимацию, нажмите кнопку в правом верхнем углу, чтобы добавить и отредактировать пользовательскую анимацию.</string>
+	<string name="edit_animation">Редактировать анимацию</string>
+	<string name="edit_animation_tips">Каждая анимация состоит из нескольких статических граффити. Вы можете нажать кнопку в правом верхнем углу, чтобы добавить несколько статических граффити для создания анимации, или нажать кнопку в правом верхнем углу, чтобы повторно отредактировать несколько добавленных статических граффити. Сдвиньте индикатор выполнения вверху, чтобы установить скорость анимации, нажмите кнопку в левом верхнем углу, чтобы сохранить анимацию.</string>
+	<string name="animation_speed">Скорость</string>
+	<string name="animation_number_exceed">Анимация не может добавить более %1$d статического граффити!</string>
+	<string name="loading_animation">Загрузка данных....</string>
+    <string name="empty_animation_content_tips">Пока нет анимации, анимация состоит из нескольких статических граффити, нажмите кнопку «+», чтобы добавить статическое граффити!</string>
+    <string name="delete_animation_content_tips">Вы уверены, что хотите удалить добавленную анимацию?</string>
+
+	<string name="music_flash_setting_title">Музыкальный ритм</string>
+	<string name="music_list">Плейлист(%1$d)</string>
+	<string name="close">Закрывать</string>
+	<string name="no_music">Поиск музыки не удался!</string>
+	<string name="refresh_music">Не удалось выполнить поиск музыки. Попробуйте выполнить поиск еще раз!</string>
+
+	<string name="micro_phone">Микрофон Ритм</string>
+	<string name="start_micro_phone">Начало</string>
+	<string name="stop_micro_phone">Остановка</string>
+
+	<string name="click_one_more_time_and_exit">Нажмите еще раз, чтобы выйти!</string>
+	<string name="join_our_telegram">Присоединяйтесь к нашей группе в телеграмм</string>
+	<string name="join_our_qqchat_group">QQ群</string>
+	<string name="join_our_qqchat_group_fail">您还没有安装QQ，请先安装QQ或者安装的QQ版本不支持!</string>
+	<string name="mirror_set">Обратный дисплей</string>
+	<string name="help_feed_back">Помощь и отзывы</string>
+	<string name="can_not_use_email">Не установлен почтовый клиент, не удается отправить почту,наш почтовый контакт: coolled1248@163.com</string>
+	<string name="contact_us">Свяжитесь с нами</string>
+    <string name="contact_us_with_email">Свяжитесь с нами:coolled1248@163.com</string>
+	<string name="about_us">О нас</string>
+	<string name="about_us_detail">Мы технологическая компания, объединяющая исследования и разработки, производство, продажи и обслуживание.
+         В основном занимаясь светодиодными гибкими экранами, мы ориентируемся на область светодиодных гибких экранов, в основном занимаясь серией продуктов, таких как гибкие экраны, сращенные гибкие экраны и гибкие экраны аккумуляторного типа.
+         Компания имеет сильную команду по исследованиям и разработкам, эффективные производственные и сборочные линии, а также получила ряд патентов на изобретения и полезные модели.
+\n\nМы всегда были ориентированы на клиента и стремились предоставлять клиентам высококачественные и экономичные продукты и отличные услуги.
+         Благодаря непрерывным инновациям создайте ценность для клиентов и повысьте конкурентоспособность клиентов!
+         Мы выступаем за взаимовыгодное сотрудничество и надеемся на сотрудничество с вами, чтобы создать лучшее будущее!
+\n\nВ настоящее время мы продаем следующие продукты. Пожалуйста, найдите соответствующие продукты в соответствующих каналах для покупки:</string>
+
+	<string name="language">Язык</string>
+	<string name="change_language_restart">Вы уверены, что хотите сменить язык?</string>
+	<string name="chinese_simplify">简体中文</string>
+	<string name="chinese_tradition">繁體中文</string>
+	<string name="english">English</string>
+	<string name="spanish">Español</string>
+	<string name="portuguese">Português</string>
+	<string name="germany">Deutsch</string>
+	<string name="korea">한국어</string>
+	<string name="japan">日本語</string>
+	<string name="russia">Русский</string>
+	<string name="france">Français</string>
+	<string name="italy">Italiano</string>
+    <string name="vietnam">Tiếng Việt</string>
+    <string name="thailand">แบบไทย</string>
+    <string-array name="language_array">
+        <item>@string/english</item>
+        <item>@string/france</item>
+        <item>@string/spanish</item>
+        <item>@string/portuguese</item>
+        <item>@string/germany</item>
+        <item>@string/russia</item>
+        <item>@string/italy</item>
+        <item>@string/korea</item>
+        <item>@string/japan</item>
+        <item>@string/chinese_simplify</item>
+        <item>@string/chinese_tradition</item>
+        <item>@string/vietnam</item>
+        <item>@string/thailand</item>
+    </string-array>
+
+	<string name="user_guide">Замечать!</string>
+	<string name="user_guide_title">Большое спасибо за покупку нашего продукта! Перед использованием внимательно прочитайте следующие меры предосторожности:</string>
+	<string name="matters_need_to_know">Вопросы, требующие внимания:</string>
+	<string name="user_guide_detail">
+         1. Пожалуйста, подтвердите, соответствует ли блок питания требованиям! Требуемая мощность источника питания USB составляет 5 В / 2 А, и, пожалуйста, не используйте компьютер или электричество.
+Телевизор и USB-порты автомобиля обеспечивают питание устройства.
+\n\n2. Пожалуйста, убедитесь, что блок питания включен нормально, включен ли переключатель на шнуре питания и находятся ли другие разъемы в хорошем контакте.
+\n\n3. Пожалуйста, подтвердите, включено ли разрешение, запрошенное APP, и включен ли Bluetooth мобильного телефона.
+\n\n4. Когда ваш экран дисплея работает нормально и отображает содержимое, вы можете нажать кнопку [Далее] на экране, чтобы
+Потяните вниз страницу со списком устройств в приложении, чтобы обновить поиск, и подключите устройство, чтобы начать исследование.
+\n\n5. Если вам нужна помощь, нажмите кнопку [Связаться с нами] в нижней части экрана, чтобы связаться с нами, мы очень рады
+Помощь доступна и свяжется с вами как можно скорее!
+\n\n\n\nЕще раз благодарим вас за покупку и желаем вам счастливого использования!
+       </string>
+	<string name="next">Следующий этап</string>
+	<string name="how_to_use">Как использовать?</string>
+
+	<string name="kill_app">Выйти из приложения</string>
+	<string name="remind_later">Напомни мне позже</string>
+	<string name="update_now">Немедленно обновить</string>
+	<string name="update_failure">Не удалось обновить</string>
+
+	<string name="tip">Советы</string>
+	<string name="go_to_set">Перейти к настройкам</string>
+	<string name="cancel">Отмена</string>
+	<string name="confirm">Подтверждать</string>
+
+	<string name="ble_not_supported">Ваше устройство не поддерживает Bluetooth Low Energy (Ble)!</string>
+	<string name="location_permission_tips">Согласно последнему протоколу Bluetooth, разработанному разработчиками Google, системам Android 6.0 и более поздних версий необходимо включить разрешение на определение местоположения для поиска устройств Bluetooth. В противном случае ни одно устройство не будет найдено, функция управляющего устройства не будет использована, приложение не сможет использовать и выйти, и местоположение необходимо будет открыть. Разрешение?</string>
+	<string name="location_permission_denied_tips">Если разрешение на определение местоположения не включено, устройство Bluetooth не будет найдено, функция устройства управления будет недоступна, и приложение не сможет использовать и выйти. Вы уверены, что разрешение на определение местоположения не включено?</string>
+	<string name="gpsNotifyMsg">Согласно последнему протоколу Bluetooth разработчиков Google, системное сканирующее устройство выше Android6.0 должно открывать функцию позиционирования. В противном случае поиск устройства невозможен, функция устройства управления не будет использоваться, приложение не сможет использовать и выйти, согласитесь открыть функцию позиционирования?</string>
+	<string name="bluetooth_not_opened">Без включения Bluetooth приложение не сможет работать и выходить. Вы уверены, что не хотите включать Bluetooth?</string>
+	<string name="gps_not_opened">Без открытия функции позиционирования Bluetooth не может найти устройство, приложение не сможет использовать и выйти, точно не включена функция позиционирования?</string>
+	<string name="music_permission_tips">Эта функция требует доступа к музыкальным файлам или микрофонам. В соответствии с системными требованиями Android 6.0 и выше необходимо открыть разрешение хранилища для доступа и воспроизведения музыки. Чтобы получить доступ к микрофону, вам необходимо включить разрешение микрофона, иначе вы не сможете воспроизводить музыку. Вы согласны включить доступ к хранилищу и микрофону?</string>
+	<string name="mic_permission_tips">Эта функция требует доступа к микрофону. В соответствии с системными требованиями Android 6.0 и выше для доступа к микрофону требуется доступ к микрофону. Принято ли открывать разрешение микрофона?</string>
+	<string name="music_permission_no_tips">Без разрешений на хранилище и микрофон музыка не будет воспроизводиться, вы уверены, что хотите открыть разрешения?</string>
+	<string name="mic_permission_no_tips">Если разрешение микрофона не включено, эту функцию нельзя использовать. Вы уверены, что включили разрешение микрофона?</string>
+	<string name="write_storage_permission_hint">У вас нет авторизованного доступа к файловому хранилищу, повторите попытку после открытия авторизации в настройках</string>
+	<string name="open_location_permission_in_the_settings">Пожалуйста, вручную откройте разрешение на местоположение приложения в управлении разрешениями системных настроек.</string>
+	<string name="open_storage_permission_in_the_settings">Пожалуйста, вручную откройте разрешение на хранение APP в управлении разрешениями системных настроек.</string>
+	<string name="open_mic_permission_in_the_settings">Пожалуйста, вручную откройте разрешение микрофона приложения в управлении разрешениями системных настроек.</string>
+	<string name="open_storage_or_mic_permission_in_the_settings">Пожалуйста, вручную откройте разрешения на хранение и микрофон приложения в управлении разрешениями системных настроек.</string>
+	<string name="open_storage_permission_for_update">APP автоматически обнаружит обновления версий, обновит фиксированные анимации и граффити, и все это требует, чтобы вы открыли разрешение на хранение, чтобы загрузить последние данные с сервера и сохранить их локально. Вы согласны открыть разрешение на хранение?</string>
+	<string name="open_storage_permission_for_update_denied">Если разрешение на хранение не включено, приложение не сможет загружать последние данные с сервера и сохранять их локально, поэтому оно не может обнаружить обновление версии и обновить фиксированную анимацию и граффити. Вы уверены, что не открываете разрешение на хранение?</string>
+    <string name="ask_to_open_ble_permissions">Для поиска и подключения к устройствам Bluetooth с низким энергопотреблением требуется разрешение на поиск и подключение к устройствам Bluetooth, в противном случае устройство невозможно будет найти и подключить, а приложение станет непригодным для использования и выйдет, включите разрешение на поиск и подключение?</string>
+    <string name="ask_to_open_ble_permissions_denied">Если вы не откроете разрешения на поиск и подключение устройств, приложение не сможет использоваться и выйти Вы уверены, что не открываете разрешения на поиск и подключение устройств?</string>
+    <string name="please_open_ble_permissions_in_the_settings">Пожалуйста, вручную откройте поиск приложения и подключите разрешения Bluetooth с низким энергопотреблением в управлении разрешениями системных настроек.</string>
+
+	<string name="power_title">Какой источник питания требуется для этого устройства?</string>
+	<string name="power_content">При использовании этого устройства проверьте спецификацию источника питания USB, напряжение не должно превышать 5 В, а ток не должен быть ниже 2 А. Не используйте USB компьютера или телевизора для питания устройства.</string>
+	<string name="maximum_connections">Сколько устройств может поддерживать приложение одновременно?</string>
+	<string name="maximum_connections_content">Приложение поддерживает одновременное подключение нескольких устройств. Система Android поддерживает подключение до 7 устройств одновременно. Максимальное количество подключений, поддерживаемое разными типами мобильных телефонов, отличается. Проблемы могут возникнуть при подключении нескольких устройств одновременно. Не рекомендуется подключать слишком много устройств одновременно.</string>
+	<string name="search_device_title">А если устройство не найдено?</string>
+	<string name="connect_device_title">Что делать, если я не могу подключиться к устройству?</string>
+	<string name="send_data_title">Что делать, если отправка данных не удалась?</string>
+	<string name="upside_down_title">Что делать, если дисплей перевернут?</string>
+	<string name="upside_down_content">Если вы столкнулись с проблемой, что текст или рисунок на светодиодном экране перевернуты (зеркальное отображение), вы можете быстро дважды щелкнуть выключатель питания (не кнопку переключения приложения) или блок управления устройства для настройки, или переключите зеркальный дисплей на странице настроек для настройки.</string>
+	<string name="permission_title">Зачем нужны важные разрешения?</string>
+	<string name="permission_content">\n\n1. Приложение не собирает никакой личной информации о местоположении. Поскольку приложение и устройство используют протокол Bluetooth с низким энергопотреблением, в соответствии с последним протоколом Bluetooth от разработчиков Google, система выше Android 6.0 должна разрешить определение местоположения для поиска Bluetooth с низким энергопотреблением. устройства, в противном случае поиск устройства будет невозможен. Подробную информацию см. по адресу: https://developer.android.com/guide/topics/connectivity/bluetooth-le.
+          \n\n2. Когда вы предоставляете доступ к хранилищу файлов, APP будет автоматически искать музыкальные файлы в вашем телефоне, а затем отображать их в списке музыки. Если список музыки не отображается, сначала проверьте, разрешено ли разрешение на доступ к хранилищу файлов приложения. Если доступ к хранилищу файлов не включен, музыкальные файлы не могут быть загружены и отображены; тогда вам нужно будет вручную загрузить музыку на телефон или импортировать музыкальные файлы на телефон с компьютера. Музыкальная страница автоматически загружается и отображает музыку.
+          \n\n3 Функция автоматического определения обновления версии приложения требует, чтобы вы предоставили разрешение на доступ к хранилищу файлов для загрузки установочного файла приложения.</string>
+	<string name="sound_title">Как использовать функции музыки и микрофона?</string>
+	<string name="sound_content">Функция «Музыка и микрофон» — это функция музыкального ритма. После входа на страницу музыки и микрофона вам необходимо включить хранилище файлов и права доступа к микрофону, чтобы использовать его. После авторизации этих разрешений приложение будет автоматически искать локальные музыкальные файлы на музыкальной странице и загружать их в список музыки. Во время воспроизведения музыки приложение будет обрабатывать данные музыкального ритма и управлять светодиодным дисплеем в соответствии с музыкальным ритмом. Поэтому вам необходимо заранее загрузить музыкальные файлы на свой телефон Android или импортировать музыкальные файлы в свой телефон, чтобы использовать функцию музыки. На странице микрофона приложение будет собирать и обрабатывать звуки внешнего мира и управлять светодиодным дисплеем в соответствии с ритмом внешнего звука.</string>
+	<string name="password_title">Как действует функция защиты паролем?</string>
+	<string name="password_content">Наши устройства бывают разных моделей, некоторые модели защищены паролем, а некоторые нет. После успешного подключения устройства, поддерживающего защиту паролем, APP необходимо проверить пароль на устройстве. Пароль по умолчанию — 00000. После каждого успешного подключения необходимо подтвердить пароль. Если пароль не будет подтвержден в течение одной минуты, устройство автоматически отключится. Если проверка не пройдет в течение одной минуты, устройство будет отключено от приложения. Когда APP подключается к устройству, APP не может отправлять данные, но проверка пароля не удалась\n\n
+Вы также можете вручную установить пароль для подключения к устройству. Пароль состоит из шести цифр. После успешной установки пароля и успешного подключения устройства приложение использует установленный вами пароль для проверки пароля на устройстве. Если вы забыли пароль, восстановить заводские настройки устройства можно только нажав и удерживая кнопку питания устройства. \n\n
+В списке устройств вы можете нажать кнопку «Пароль» в параметрах, чтобы изменить пароль.</string>
+	<string name="input_limited_content">Из-за ограниченного объема памяти устройства содержимое ввода текста ограничено. Максимальное количество вводимых символов, поддерживаемое устройством, связано с количеством столбцов, необходимых для отображения текста. Когда вы вводите текст, если текстовое содержимое, которое вы вводите, превышает максимальное количество символов, поддерживаемое устройством, приложение напомнит вам, что количество введенных символов превышает максимально поддерживаемое количество отображаемых символов.</string>
+	<string name="input_limited_title">Почему количество вводимого текста ограничено?</string>
+	<string name="ask_for_help_content">Если помощь и отзывы, которые мы предоставляем, по-прежнему не могут вам помочь, вы можете отправить мне электронное письмо для получения помощи, наш адрес электронной почты: coolled1248@163.com; Вы также можете щелкнуть запись группы телеграмм на странице настроек приложения, чтобы присоединиться. Наша группа телеграмм общается с пользователями сообщества за помощью.</string>
+	<string name="ask_for_help_title">Что делать, если приведенный выше контент по-прежнему не может решить вашу проблему?</string>
+
+    <string-array name="help_titles">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_title</item>
+        <item>@string/power_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/maximum_connections</item>
+        <item>@string/send_data_title</item>
+        <item>@string/input_limited_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/permission_title</item>
+        <item>@string/sound_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_content</item>
+        <item>@string/power_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/maximum_connections_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/input_limited_content</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/permission_content</item>
+        <item>@string/sound_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="text_update_describe">
+       Этот интерфейс был обновлен, в основном:
+\n1.Добавлена ​​функция предварительного просмотра эффекта.
+\n2. Добавьте полужирный и тонкий шрифты, добавьте поворот текста.
+\n3. Добавьте выбор режима, чтобы решить проблему обрезания текста.
+\n4. Добавьте кнопку «Отправить предварительный просмотр».
+    </string>
+    <string name="text_update_describe_end">
+     Чтобы еще раз просмотреть этот пост, нажмите кнопку подсказки в правом верхнем углу.
+    </string>
+    <string name="brightness">Яркость</string>
+    <string name="auto_play">自动播放</string>
+    <string name="help_center">Центр помощи</string>
+    <string name="app_version_update">Проверить обновления</string>
+    <string name="checking_update">Проверка обновлений версии в фоновом режиме!</string>
+    <string name="newest_version_no_need_to_update">Уже последняя версия!</string>
+    <string name="ask_to_update">Вы уверены, что хотите обновить?</string>
+    <string name="ask_to_force_update">Вы уверены, что хотите принудительно обновить?</string>
+    <string name="hardware_version_update">Обновление оборудования</string>
+    <string name="hardware_version_update_content">Текущее оборудование может быть модернизировано. Хотите обновиться немедленно?</string>
+    <string name="youtube">youtube</string>
+    <string name="twitter">twitter</string>
+    <string name="tiktok">tiktok</string>
+    <string name="douyin">抖音</string>
+    <string name="qq">qq</string>
+    <string name="email">Свяжитесь с нами по электронной почте</string>
+    <string name="business">商务</string>
+    <string name="edit_program">Редактировать программу</string>
+    <string name="add_program">Добавить программу</string>
+    <string name="save_program_name_title">Сохранить программу</string>
+    <string name="save_program_name_hint">Пожалуйста, введите имя программы, которую вы хотите сохранить</string>
+    <string name="save_program_input_empty">Ввод пуст, введите название программы, которую хотите сохранить!</string>
+    <string name="please_add_program_content">Контента пока нет, пожалуйста, сначала отредактируйте контент программы!</string>
+    <string name="input_over_max_number">Может быть введено до 150 символов!</string>
+    <string name="add_text">Добавить текст</string>
+    <string name="edit_text">Редактировать текст</string>
+    <string name="add_content">添加文字</string>
+    <string name="edit_content">添加文字</string>
+    <string name="choose_template">Выбрать шаблон</string>
+    <string name="please_choose_program_first">Пожалуйста, выберите программы перед отправкой!</string>
+    <string name="please_choose_material">Пожалуйста, выберите материал!</string>
+    <string-array name="help_titles_32">
+        <item>@string/device_not_work_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/send_data_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content_32">
+        <item>@string/device_not_work_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="long_click_to_share_desc">Нажмите и удерживайте контент в списке, чтобы «поделиться» контентом</string>
+    <string name="share_function_title">Описание функции общего доступа</string>
+    <string name="click_to_share_desc">Поделиться: с помощью функции «Поделиться» отредактированным контентом можно поделиться с другими пользователями через стороннюю «социальную платформу».
+\n\nИмпорт: пользователь, получивший общий контент, может импортировать его, выбрав «COOILED1248» в функциональном интерфейсе «Открыть с другими приложениями».</string>
+    <string name="import_data_error">Импортированный формат данных неверен.</string>
+    <string name="import_device_error">Импортированный тип данных не соответствует устройству.</string>
+    <string name="check_in_animation_list_page">Пожалуйста, проверьте список анимаций.</string>
+    <string name="check_in_graffiti_list_page">Пожалуйста, проверьте список граффити.</string>
+    <string name="check_in_program_list_page">Пожалуйста, проверьте в списке программ.</string>
+    <string name="pixel">Пиксель:%1$dx%2$d</string>
+    <string name="import_success">Импортировано успешно</string>
+    <string name="import_failure">Не удалось импортировать</string>
+    <string name="drive_content">Вождение Содержание</string>
+    <string name="choose_drive_state">Выберите штат</string>
+    <string name="key_edit">Ключевое редактирование</string>
+    <string name="drive_forward">Езжайте прямо</string>
+    <string name="drive_left">Поверните налево</string>
+    <string name="drive_right">Поверните направо</string>
+    <string name="drive_emergency">Чрезвычайная ситуация</string>
+    <string name="drive_park">Тормоз</string>
+    <string name="drive_distance">Километр</string>
+    <string name="drive_speed">Скорость</string>
+    <string name="drive_time">Время</string>
+    <string-array name="drive_state">
+        <item>@string/drive_forward</item>
+        <item>@string/drive_left</item>
+        <item>@string/drive_right</item>
+        <item>@string/drive_park</item>
+        <item>@string/drive_emergency</item>
+    </string-array>
+    <string name="enable_password">Хотите активировать функцию пароля?</string>
+    <string name="need_gps_open">Чтобы получить данные о производительности, вам необходимо включить разрешение GPS. Пожалуйста, включите разрешение на определение местоположения по GPS вручную?</string>
+    <string name="gps_not_open_cannot_get_motion_data">Без включения разрешения на определение местоположения по GPS невозможно получить данные о производительности.</string>
+    <string name="need_location_permission">Чтобы получить данные о движении, необходимо получить информацию о местоположении устройства. Согласны ли вы получить информацию о местоположении устройства?</string>
+    <string name="need_location_permission_denied">Чтобы получить данные о движении, вам необходимо получить информацию о местоположении устройства. В противном случае данные о движении не могут быть получены. Вы уверены, что не согласны получать информацию о местоположении устройства?</string>
+    <string name="need_location_permission_denied_tips">Если вы не согласны получать информацию о местоположении устройства, вы не сможете получать данные о движении!</string>
+    <string name="need_image_permission">Чтобы импортировать изображения, вам необходимо включить разрешение на хранение или разрешение на чтение системной библиотеки изображений. Вы согласны включить его?</string>
+    <string name="need_image_permission_denied">Изображения невозможно импортировать без разрешения на хранение или доступа к системной библиотеке изображений. Вы уверены, что не включаете разрешение на хранение или доступ к библиотеке образов системы?</string>
+    <string name="need_image_permission_denied_tips">Изображения невозможно импортировать без предоставления разрешения на хранение или разрешения на чтение системной библиотеки изображений!</string>
+    <string name="share">Делиться</string>
+    <string name="to_top">Наверх</string>
+
+    <string name="image">Картинка</string>
+    <!--    <string name="confirm">确定</string>-->
+    <string name="preview">Превью</string>
+    <string name="select">Выбирать</string>
+    <string name="all_picture">Все картинки</string>
+    <string name="confirm_maxcount">Подтверждать(%1$d/%2$d)</string>
+    <string name="confirm_count">Подтверждать(%1$d)</string>
+    <string name="preview_count">Превью(%1$d)</string>
+    <string name="scaleDownShowBehavior">com.winfo.photoselector.widget.ScaleDownShowBehavior</string>
+    <string name="need_camera_permission">Для фотографирования необходимо включить разрешение камеры. Вы согласны включить его?</string>
+    <string name="need_camera_permission_denied">Вы не можете делать фотографии, не включив разрешение камеры. Вы уверены, что не хотите включать разрешение камеры?</string>
+    <string name="need_camera_permission_denied_tips">Фотографировать без включения разрешения камеры нельзя!</string>
+    <string name="upgrade_success">Обновление оборудования прошло успешно!</string>
+    <string name="upgrade_failed">Обновление оборудования не удалось!</string>
+    <string name="reload">перезагрузить</string>
+    <string name="no_data_for_now">Пока нет контента</string>
+    <string name="get_data_failed">Не удалось получить данные!</string>
+    <string name="item_not_load_finished">Выбранный материал не был успешно загружен!</string>
+    <string name="no_network_please_check">Сеть недоступна, проверьте настройки сети.</string>
+    <string name="font_size">Размер шрифта</string>
+    <string name="font_spacing">Расстояние</string>
+    <string name="frame_number">Рамка</string>
+    <string name="add_new">Добавлять</string>
+    <string name="move_to_last_frame">Перейти к предыдущему кадру</string>
+    <string name="move_to_next_frame">Переход к следующему кадру</string>
+    <string name="text_size_auto_fit">Адаптивный</string>
+    <string name="distance">Расстояние</string>
+    <string name="speed_unit">Единица скорости</string>
+    <string name="kms">km/h</string>
+    <string name="km">km</string>
+    <string name="mph">MPH</string>
+    <string name="mi">mi</string>
+    <string-array name="speed_unit_arry">
+        <item>@string/kms</item>
+        <item>@string/mph</item>
+    </string-array>
+    <string name="import_image_tips">Эта функция позволяет импортировать изображения из альбома мобильного телефона.
+Однако из-за низкого разрешения светодиодного дисплея сложные изображения не могут отображаться четко.
+Пожалуйста, увеличьте изображение при использовании, чтобы отобразить детали. Для ЛОГОТИПА, рекламных слов, это имеет лучший эффект.</string>
+    <string name="coolledx_long_click_to_edit_imge_tips">Длительно нажмите на контент в списке, чтобы «отредактировать» его.
+После окончания редактирования сохраните его.
+Можно просмотреть в списке граффити или анимации.</string>
+    <string name="not_remind_again">Больше не напоминать</string>
+    <string name="color_palette">Цветовая палитра</string>
+    <string name="common_color">Распространенные цвета</string>
+    <string name="copy_area_success">Скопировано успешно</string>
+    <string name="please_select_area">Пожалуйста, выберите область</string>
+    <string name="please_copy_area">Пожалуйста, скопируйте область</string>
+    <string name="rgb">RGB</string>
+    <string name="hsl">HSL</string>
+    <string-array name="color_palette_bar">
+        <item>@string/hsl</item>
+        <item>@string/rgb</item>
+    </string-array>
+    <string name="discover">Обнаружить</string>
+    <string name="timer_switch">Таймер</string>
+    <string name="alarm_clock">Будильник</string>
+    <string name="reminder">напоминание</string>
+    <string name="countdown">Обратный отсчет</string>
+    <string name="stopwatch">Секундомер</string>
+    <string name="scoreboard">Табло</string>
+    <string name="clock">Время</string>
+    <string name="please_choose_clock_style">Пожалуйста, выберите стиль часов!</string>
+    <string name="lighting">灯光</string>
+    <string name="score_board_tips">
+        1.Проведите пальцем вверх и вниз, чтобы настроить счет.\n
+        2.Нажмите, чтобы увеличить балл\n
+        3.Долгое нажатие на счет для редактирования</string>
+    <string name="score_board_tips1">
+        Долгое нажатие на счет для редактирования</string>
+    <string name="sync_status">Синхронизация...</string>
+    <string name="restore_score_board">Восстановить табло?</string>
+    <string name="clear">Ясно</string>
+    <string name="edit_score">Изменить партитуру</string>
+    <string name="edit_score_input_hint">Введите значение от 0 до 999999数值</string>
+    <string name="edit_score_total_input_hint">Введите значение от 0 до 9.-9数值</string>
+    <string name="timer_switch_open">Стартап</string>
+    <string name="timer_switch_close">Выключение</string>
+    <string name="timer_switch_repeat">Повторить</string>
+    <string name="timer_switch_task">Задача</string>
+    <string name="timer_switch_edit">Редактировать время</string>
+    <string name="timer_switch_delete">Удалить время</string>
+    <string name="timer_switch_mon">Mon</string>
+    <string name="timer_switch_tue">Tue</string>
+    <string name="timer_switch_wed">Wed</string>
+    <string name="timer_switch_thu">Thur</string>
+    <string name="timer_switch_fri">Fri</string>
+    <string name="timer_switch_sat">Sat</string>
+    <string name="timer_switch_sun">Sun</string>
+    <string name="timer_switch_never">Никогда</string>
+    <string name="timer_switch_four_items_at_most">Поддерживает до четырех таймеров!</string>
+    <string name="rotate_display">Переворот экрана</string>
+    <string name="rotate_display_no">Нет флип</string>
+    <string name="rotate_display_xy">XY-Флип</string>
+    <string name="rotate_display_x">X-Флип</string>
+    <string name="rotate_display_y">Y-Флип</string>
+    <string name="hide_or_show_device_id">Показать идентификатор включения питания</string>
+    <string name="remote">Дистанционное управление</string>
+    <string name="remote_is_support_info">Если в комплект модели не входит пульт дистанционного управления, отключите эту функцию.</string>
+    <string name="hour">h</string>
+    <string name="minute">m</string>
+    <string name="seconds">s</string>
+    <string name="reset">Сброс</string>
+    <string-array name="ux_lights_title">
+        <item>@string/color</item>
+        <item>@string/mode</item>
+    </string-array>
+    <string name="ask_to_delete_color">Хотите удалить цвет?</string>
+    <string name="moving_internal">Движущийся интервал</string>
+    <string name="max_device_connect_at_the_same_time">Поддерживает подключение до 3-х устройств одновременно!</string>
+    <string name="device_choose">Выбор устройства</string>
+    <string name="auto_sync">Автосинхронизация</string>
+    <string name="choose_device_before_send">Пожалуйста, выберите устройство перед отправкой!</string>
+    <string name="choose_device_send_tip">Если вам необходимо вручную настроить несколько устройств для синхронного отображения, вы можете нажать кнопку переключателя или выключить и перезапустить несколько устройств одновременно.</string>
+    <string name="mirror_text">Зеркало</string>
+    <string name="phone_album">Фотоальбом</string>
+    <string name="devil_eyes">Глаза Дьявола</string>
+    <string name="add_devil_eyes">Добавить Глаза Дьявола</string>
+    <string name="edit_devil_eyes">Править Глаза Дьявола</string>
+    <string name="swap_screen_order">Изменить порядок экранов</string>
+    <string name="swap_screen_order_tips">Если содержимое, отображаемое на экране, неверно, проверьте [Поменять порядок экранов]</string>
+    <string name="devil_eyes_content">Содержание «Глаза дьявола»</string>
+    <string name="connect_two_device_at_most">Подключите не более двух устройств!</string>
+    <string name="please_edit_devil_eyes">Пожалуйста отредактируйте Глаза Дьявола!</string>
+    <string name="added_the_program_list">Сохранено в списке программ!</string>
+    <string name="only_enlish_supported">Можно вводить только английские буквы и символы.</string>
+    <string name="dynamic_text">Динамический текст</string>
+    <string name="dynamic_text_mode">Динамические эффекты</string>
+    <string-array name="dynamic_text_mode_list">
+        <item>Динамические эффекты</item>
+        <item>@string/rotate</item>
+        <item>Прилететь</item>
+        <item>Флип</item>
+        <item>Закрытие</item>
+        <item>зажгись</item>
+        <item>Линии</item>
+        <item>Подпрыгивая</item>
+<!--        <item>Пишущая машинка</item>-->
+        <item>Веерообразный</item>
+    </string-array>
+    <string name="bg_image">Фоновое изображение</string>
+    <string name="no_bg_image">Без фона</string>
+    <string name="have_bg_image">Фон</string>
+    <string name="please_input_new_show_speed">Введите число от 1 до 100</string>
+    <string name="please_input_new_stay_time">Введите число от 0 до 60</string>
+    <string name="max_dynamic_text_input_exceeded">Превышен максимальный лимит ввода текста!</string>
+</resources>

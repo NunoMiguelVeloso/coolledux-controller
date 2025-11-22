@@ -1,0 +1,735 @@
+<resources>
+    <string name="app_name">CoolLED1248</string>
+    <string name="app_is_running">CoolLED1248 วิ่งอยู่</string>
+    <string name="light">แสงสว่าง</string>
+    <string name="message">ข้อความ</string>
+    <string name="text">ข้อความ</string>
+    <string name="material">วัสดุ</string>
+    <string name="icon">ลวดลาย</string>
+    <string name="draw">กราฟฟิตี</string>
+    <string name="animation">แอนิเมชั่น</string>
+    <string name="music">ดนตรี</string>
+    <string name="rhythm">จังหวะ</string>
+    <string name="device_mic">อุปกรณ์</string>
+    <string name="local_mic">ไมโครโฟน</string>
+    <string-array name="rhythm_mode_one_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+        <item>@string/device_mic</item>
+    </string-array>
+    <string-array name="rhythm_mode_two_title">
+        <item>@string/music</item>
+        <item>@string/local_mic</item>
+    </string-array>
+    <string name="set">การตั้งค่า</string>
+    <string name="drive">การขับขี่</string>
+    <string name="program">โปรแกรม</string>
+    <string name="send">ส่ง</string>
+    <string name="developing_and_wait">ขณะนี้ไม่มีเอฟเฟกต์การแสดงตัวอย่างในโหมดนี้ เอฟเฟกต์การแสดงผลจริงของอุปกรณ์จะมีผลเหนือกว่า!</string>
+    <string name="ask_donot_save_and_ext">คุณยังไม่ได้บันทึก คุณต้องการบันทึกและออกหรือไม่</string>
+    <string name="no_content_tip">ยังไม่มีเนื้อหา กรุณาคลิกปุ่ม "+" ที่มุมขวาบนเพื่อเพิ่มโปรแกรม</string>
+    <string name="template">แม่แบบ</string>
+    <string name="click_to_edit">คลิกเพื่อแก้ไข</string>
+    <string name="text_area">文字编辑区域</string>
+    <string name="text_area_one">文字编辑区域1</string>
+    <string name="text_area_two">文字编辑区域2</string>
+    <string name="color">สี</string>
+    <string name="show_speed">ความเร็วในการแสดง: </string>
+    <string name="stay_time">เวลาที่อยู่อาศัย: </string>
+    <string name="show_speed_title">ความเร็วในการแสดง</string>
+    <string name="stay_time_title">เวลาที่อยู่อาศัย</string>
+    <string name="mode">โหมด</string>
+    <string name="program_max_count_tip">เลือกได้ถึงเก้าโปรแกรมที่จะส่งในแต่ละครั้ง!</string>
+
+    <string-array name="pattern_title">
+        <item>@string/material</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+        <item>@string/animation</item>
+    </string-array>
+    <string-array name="mode_title_string_for536">
+        <item>@string/text</item>
+        <item>@string/icon</item>
+        <item>@string/draw</item>
+    </string-array>
+    <string-array name="mode_title_string_for16192">
+        <item>@string/text</item>
+    </string-array>
+
+    <string name="please_input">กรุณากรอกข้อความ</string>
+    <string name="device_tip">แตะค้างไว้เพื่อเปลี่ยนชื่ออุปกรณ์</string>
+    <string name="rename_title">เปลี่ยนชื่ออุปกรณ์ของคุณ</string>
+    <string name="input_device_name_hint">โปรดป้อนชื่ออุปกรณ์ใหม่</string>
+    <string name="input_device_name_empty">ข้อมูลเข้าว่างเปล่า!</string>
+
+    <string name="password">รหัสผ่าน</string>
+    <string name="password_input">กำหนดรหัสผ่าน</string>
+    <string name="password_input_hint">กรุณากรอกรหัสผ่าน 6 หลัก</string>
+    <string name="password_empty">รหัสผ่านที่ป้อนว่างเปล่า!</string>
+    <string name="password_setting">ตั้งรหัสผ่าน</string>
+    <string name="password_change">เปลี่ยนรหัสผ่าน</string>
+    <string name="password_wrong">รหัสผ่านผิด</string>
+    <string name="password_check_failure">การตรวจสอบรหัสผ่านการเชื่อมต่อล้มเหลวและอุปกรณ์ถูกตัดการเชื่อมต่อ</string>
+    <string name="password_check_success">การยืนยันรหัสผ่านสำเร็จแล้ว</string>
+    <string name="password_set_failure">ตั้งรหัสผ่านไม่สำเร็จ</string>
+    <string name="password_set_success">ตั้งรหัสผ่านสำเร็จ</string>
+    <string name="before_the_last_verify_success_you_can_not_connect_the_next_device">คุณไม่สามารถเชื่อมต่อกับอุปกรณ์ถัดไปได้จนกว่าอุปกรณ์ก่อนหน้าจะเชื่อมต่อและยืนยันรหัสผ่านสำเร็จ</string>
+
+    <string name="device_list">รายการอุปกรณ์</string>
+    <string name="device_connected_but_closed">เชื่อมต่ออุปกรณ์แล้ว แต่ปิดอยู่ ไม่สามารถส่งข้อมูลได้ โปรดเปิดอุปกรณ์และส่งข้อมูล</string>
+    <string name="un_connect">ไม่ได้เชื่อมต่อ</string>
+    <string name="connect_count">เชื่อมต่อแล้ว(%1$d)</string>
+    <string name="search_device">ค้นหาอุปกรณ์</string>
+    <string name="connect">เชื่อมต่ออุปกรณ์</string>
+    <string name="choose_device">เลือกอุปกรณ์ของคุณ</string>
+    <string name="active_disconnect">การเชื่อมต่ออุปกรณ์ปัจจุบันถูกตัดการเชื่อมต่อสำเร็จ</string>
+    <string name="not_active_disconnect">อุปกรณ์ถูกตัดการเชื่อมต่อ</string>
+    <string name="device_not_connected">ไม่ได้เชื่อมต่ออุปกรณ์ โปรดเชื่อมต่ออุปกรณ์และส่งข้อมูล</string>
+    <string name="send_success">ส่งสำเร็จแล้ว</string>
+    <string name="sending">กำลังส่ง.....</string>
+    <string name="send_failure">ล้มเหลวในการส่ง</string>
+    <string name="progress_program">โปรแกรม%1$d</string>
+    <string name="start_send">เริ่มส่ง</string>
+    <string name="search_device_failed">
+		\n\n ไม่พบอุปกรณ์ โปรดดูวิธีแก้ปัญหาต่อไปนี้:
+         \n\n1. โปรดตรวจสอบข้อกำหนดแหล่งจ่ายไฟ USB แรงดันไฟฟ้าไม่ควรเกิน 5V กระแสไฟไม่ควรต่ำกว่า 2A และคุณไม่สามารถใช้ USB ของคอมพิวเตอร์หรือทีวีเพื่อจ่ายไฟให้กับอุปกรณ์ได้
+         \n\n2. โปรดตรวจสอบว่าอุปกรณ์เปิดอยู่และเปิดเครื่องตามปกติหรือไม่
+         \n\n3. โปรดลองค้นหาอุปกรณ์ในระยะใกล้กว่านี้
+         \n\n4. โปรดตรวจสอบว่าบลูทูธเปิดอยู่หรือไม่ การอนุญาตตำแหน่งเปิดอยู่หรือไม่ ให้ดึงลงเพื่อรีเฟรชอีกครั้งในหน้ารายการอุปกรณ์หรือคลิกปุ่ม "ค้นหาอุปกรณ์" เพื่อค้นหาอุปกรณ์อีกครั้ง
+         \n\n5. เปิดอุปกรณ์อีกครั้ง ออกจากแอป จากนั้นเปิดแอปอีกครั้งเพื่อเข้าสู่หน้ารายการอุปกรณ์และค้นหาอุปกรณ์อีกครั้ง
+         \n\n6. หากคุณยังคงประสบปัญหา คุณสามารถคลิกปุ่ม "ความช่วยเหลือและคำติชม" บนหน้าการตั้งค่าเพื่อเข้าสู่หน้า "ความช่วยเหลือและคำติชม" คลิกปุ่ม "ติดต่อเรา" ที่ด้านล่างเพื่อส่งอีเมลไปยังทีมนักพัฒนาซอฟต์แวร์เพื่อขอความช่วยเหลือ ความช่วยเหลือจากมืออาชีพ
+	</string>
+    <string name="connect_device_failed">
+		\n\n ไม่สามารถเชื่อมต่อกับอุปกรณ์ได้ โปรดดูวิธีแก้ปัญหาต่อไปนี้:
+          \n\n1. โปรดตรวจสอบความแรงของสัญญาณของอุปกรณ์แล้วลองเชื่อมต่ออุปกรณ์อีกครั้งในระยะห่างที่ใกล้ยิ่งขึ้น
+\n\n2. เปิดอุปกรณ์อีกครั้ง ออกจากแอป จากนั้นเปิดแอปอีกครั้งเพื่อเข้าสู่หน้ารายการอุปกรณ์ ค้นหาอุปกรณ์อีกครั้ง และเชื่อมต่ออุปกรณ์อีกครั้ง
+          \n\n3. หากคุณยังคงประสบปัญหา คุณสามารถคลิกปุ่ม "ความช่วยเหลือและคำติชม" ในหน้าการตั้งค่าเพื่อเข้าสู่หน้า "ความช่วยเหลือและคำติชม" คลิกปุ่ม "ติดต่อเรา" ที่ด้านล่างเพื่อส่งอีเมลไปยังทีมนักพัฒนาซอฟต์แวร์อย่างมืออาชีพ ความช่วยเหลือช่วยเหลือ
+	</string>
+    <string name="send_data_three_times_and_failed">
+		\n\n ไม่สามารถส่งข้อมูล โปรดดูวิธีแก้ปัญหาต่อไปนี้:
+         \n\n1. โปรดตรวจสอบข้อกำหนดแหล่งจ่ายไฟ USB แรงดันไฟฟ้าไม่ควรเกิน 5V กระแสไฟไม่ควรต่ำกว่า 2A และคุณไม่สามารถใช้ USB ของคอมพิวเตอร์หรือทีวีเพื่อจ่ายไฟให้กับอุปกรณ์ได้
+         \n\n2. โปรดตรวจสอบว่าอุปกรณ์เชื่อมต่อสำเร็จหรือไม่ หากไม่ กรุณาเชื่อมต่ออุปกรณ์ใหม่
+         \n\n3. โปรดลองส่งข้อมูลในระยะใกล้กว่านี้
+         \n\n4. เปิดอุปกรณ์อีกครั้ง ออกจากแอป จากนั้นเปิดแอปอีกครั้งเพื่อเข้าสู่หน้ารายการอุปกรณ์ เชื่อมต่ออุปกรณ์ใหม่และส่งข้อมูลอีกครั้ง
+         \n\n5. หากยังพบปัญหาสามารถติดต่อผู้ขายเพื่อขอคืนสินค้าได้
+         \n\n6. คุณยังสามารถคลิกปุ่ม "ความช่วยเหลือและคำติชม" ในหน้าการตั้งค่าเพื่อเข้าสู่หน้า "ความช่วยเหลือและคำติชม" และคลิกปุ่ม "ติดต่อเรา" ที่ด้านล่างเพื่อส่งอีเมลไปยังทีมนักพัฒนาซอฟต์แวร์เพื่อขอความช่วยเหลือจากมืออาชีพ
+	</string>
+    <string name="color_set">กำหนดสี</string>
+    <string name="custom_color">สี DIY</string>
+    <string name="colorful_color">สีสว่าง</string>
+    <string name="colorful_speed">ความเร็ว</string>
+    <string name="mode_choose">เลือกโหมด</string>
+    <string-array name="mode_32_string">
+        <item>คงที่</item>
+        <item>เลื่อนไปทางซ้ายอย่างต่อเนื่อง</item>
+        <item>เลื่อนไปทางขวาอย่างต่อเนื่อง</item>
+        <item>ขึ้น</item>
+        <item>ลง</item>
+        <item>การสะสม</item>
+        <item>ภาพเลื่อน</item>
+        <item>กระพริบ</item>
+        <item>เลื่อนไปทางซ้าย</item>
+        <item>เลื่อนไปทางขวา</item>
+        <item>แทนที่ด้านซ้าย</item>
+        <item>แทนที่ไปทางขวา</item>、
+        <item>แนวนอนสลับกัน</item>
+    </string-array>
+    <string-array name="mode_string">
+        <item>คงที่</item>
+        <item>ซ้าย</item>
+        <item>ไปทางขวา</item>
+        <item>ขึ้น</item>
+        <item>ลง</item>
+        <item>เกล็ดหิมะ</item>
+        <item>รูปภาพ</item>
+        <item>Tia laze</item>
+    </string-array>
+    <string-array name="colorful_32_string">
+        <item>水平滚动</item>
+        <item>水平静态</item>
+        <item>竖直滚动</item>
+        <item>竖直相对滚动</item>
+        <item>跳变</item>
+        <item>水平覆盖</item>
+        <item>水平斜线滚动</item>
+        <item>风车旋转</item>
+    </string-array>
+    <string name="frame">กรอบ</string>
+    <string name="no_frame">ไม่มีกรอบ</string>
+    <string name="frame_type">เอฟเฟกต์</string>
+    <string name="frame_speed">ความเร็ว</string>
+    <string name="frame_choose">เลือกกรอบ</string>
+    <string-array name="frame_32_string">
+        <item>การหมุนตามเข็มนาฬิกา</item>
+        <item>การหมุนทวนเข็มนาฬิกา</item>
+        <item>กระพริบ</item>
+        <item>คงที่</item>
+    </string-array>
+    <string-array name="frame_32_type_string">
+        <item>มีสีสัน1</item>
+        <item>มีสีสัน2</item>
+        <item>มีสีสัน3</item>
+        <item>ไตรคัลเลอร์1</item>
+        <item>ไตรคัลเลอร์2</item>
+        <item>ไตรคัลเลอร์3</item>
+        <item>สีแดง1</item>
+        <item>สีแดง2</item>
+        <item>สีแดง3</item>
+        <item>โฟร์คัลเลอร์1</item>
+        <item>โฟร์คัลเลอร์2</item>
+        <item>โฟร์คัลเลอร์3</item>
+        <item>โฟร์คัลเลอร์4</item>
+        <item>สีเขียว1</item>
+        <item>สีเขียว2</item>
+        <item>สีเขียว3</item>
+        <item>สีเหลือง1</item>
+        <item>สีเหลือง2</item>
+        <item>สีเหลือง3</item>
+    </string-array>
+    <string-array name="auto_color_type_string">
+        <item>七彩向左滚动</item>
+        <item>七彩向右滚动</item>
+        <item>七彩静态</item>
+        <item>七彩向上滚动</item>
+        <item>七彩向下滚动</item>
+        <item>七彩向中间滚动</item>
+        <item>七彩向两边滚动</item>
+        <item>七彩跳变</item>
+        <item>七彩水平向左覆盖</item>
+        <item>七彩水平向右覆盖</item>
+        <item>七彩斜线向左滚动</item>
+        <item>七彩斜线向右滚动</item>
+        <item>七彩向左旋转</item>
+        <item>七彩向右旋转</item>
+    </string-array>
+    <string-array name="coolledu_frame_string">
+        <item>ตามเข็มนาฬิกา</item>
+        <item>ทวนเข็มนาฬิกา</item>
+        <item>แวบวับ</item>
+        <item>คงที่</item>
+    </string-array>
+    <string-array name="coolledu_frame_type_string">
+        <item>มีสีสัน1</item>
+        <item>มีสีสัน2</item>
+        <item>มีสีสัน3</item>
+        <item>มีสีสัน4</item>
+        <item>ไตรคัลเลอร์1</item>
+        <item>ไตรคัลเลอร์2</item>
+        <item>ไตรคัลเลอร์3</item>
+        <item>สีแดง1</item>
+        <item>สีแดง2</item>
+        <item>สีแดง3</item>
+        <item>โฟร์คัลเลอร์1</item>
+        <item>โฟร์คัลเลอร์2</item>
+        <item>โฟร์คัลเลอร์3</item>
+        <item>โฟร์คัลเลอร์4</item>
+        <item>สีเขียว1</item>
+        <item>สีเขียว2</item>
+        <item>สีเขียว3</item>
+        <item>สีเหลือง1</item>
+        <item>สีเหลือง2</item>
+        <item>สีเหลือง3</item>
+    </string-array>
+    <string name="to_left">向左</string>
+    <string name="to_right">向右</string>
+    <string name="to_up">向上</string>
+    <string name="to_down">向下</string>
+    <string name="to_center">向中间</string>
+    <string name="to_left_right">向两边</string>
+    <string-array name="colorful_32_left_right">
+        <item>@string/to_left</item>
+        <item>@string/to_right</item>
+    </string-array>
+    <string-array name="colorful_32_up_down">
+        <item>@string/to_up</item>
+        <item>@string/to_down</item>
+    </string-array>
+    <string-array name="colorful_32_center_left_right">
+        <item>@string/to_center</item>
+        <item>@string/to_left_right</item>
+    </string-array>
+    <string name="choose_mode">เลือกโหมด</string>
+    <string name="click_to_add_text">ไม่มีข้อความ กรุณาเพิ่มข้อความก่อน คลิกปุ่มที่มุมขวาบนเพื่อเพิ่มและแก้ไขข้อความ</string>
+    <string name="input_text_dialog_title">เพิ่มข้อความ</string>
+    <string name="edit_text_dialog_title">แก้ไขข้อความ</string>
+    <string name="please_select_text_first">โปรดเลือกข้อความที่คุณต้องการตั้งค่าสีก่อน จากนั้นคลิกตัวเลือกสี</string>
+    <string name="add_emoji_color_text_tips">กรุณากรอกข้อความหรืออิโมจิ สี แบบอักษร และทิศทางของข้อความสามารถแก้ไขได้
+          หลังจากเลือกข้อความแล้ว คลิกตัวเลือกสีเพื่อกำหนดสี คุณยังสามารถเลือกได้ว่าแบบอักษรจะเป็นตัวหนา ทิศทางการหมุนข้อความ และคุณยังสามารถดูเอฟเฟกต์แสดงตัวอย่างได้อีกด้วย</string>
+    <string name="add_emoji_text_tips">กรุณากรอกข้อความหรืออิโมจิที่นี่ก่อน</string>
+    <string name="add_text_tips">กรุณากรอกข้อความที่นี่ก่อน</string>
+    <string name="bold">ตัวหนา</string>
+    <string name="rotate">หมุน</string>
+    <string-array name="rotate_angle">
+        <item>0°</item>
+        <item>90°</item>
+        <item>180°</item>
+        <item>270°</item>
+    </string-array>
+
+    <string name="text_input_max_number_tips">ขออภัย ข้อความที่คุณป้อนเกินจำนวนข้อความที่แสดงสูงสุดที่อนุญาตและไม่สามารถแสดงได้</string>
+
+    <string name="color_edit">Edit color</string>
+    <string name="color_confirm">Save color</string>
+    <string name="choose_select_all">Select all</string>
+    <string name="choose_unselect_all">Unselect all</string>
+
+    <string name="add_draw">เพิ่มกราฟฟิตี</string>
+    <string name="add_animation">เพิ่มแอนิเมชัน</string>
+    <string name="edit_draw">แก้ไขดูเดิล</string>
+    <string name="delete_draw">คุณแน่ใจหรือไม่ว่าต้องการล้างกราฟฟิตี?</string>
+    <string name="save_draw">ประหยัด</string>
+    <string name="edit">การแก้ไข</string>
+    <string name="delete">ลบ</string>
+    <string name="copy">สำเนา</string>
+    <string name="choose_pattern">แก้ไขแบบ</string>
+    <string name="choose_pattern_first">กรุณาเลือกแบบก่อน!</string>
+    <string name="long_click_pattern_item_to_do_more">รายการกดแบบยาวเพื่อการดำเนินการเพิ่มเติม</string>
+    <string name="program_buttons_description">คำอธิบายปุ่มฟังก์ชั่นโปรแกรม</string>
+    <string name="program_buttons_description_one">หมายเลขรายการและลำดับการเล่น</string>
+    <string name="program_buttons_description_two">ปุ่มปรับเวลาเล่นโปรแกรม หลังจากปรับแล้ว จะต้องส่งไปยังอุปกรณ์อีกครั้งจึงจะมีผล</string>
+    <string name="edit_buttons_description">แก้ไขคำอธิบายปุ่มฟังก์ชัน</string>
+    <string name="edit_buttons_description_edit">ปุ่มแก้ไข คลิกเพื่อแก้ไขเนื้อหาอีกครั้ง</string>
+    <string name="edit_buttons_description_copy">ปุ่มคัดลอก คลิกเพื่อคัดลอกเนื้อหา</string>
+    <string name="edit_buttons_description_delete">ปุ่ม Delete คลิกเพื่อลบเนื้อหา</string>
+    <string name="edit_buttons_description_top">ปุ่มด้านบนให้คลิกเพื่อใส่เนื้อหาไว้ด้านบน</string>
+    <string name="edit_buttons_description_bottom">ปุ่มด้านล่าง คลิกเพื่อใส่เนื้อหาของรายการนี้ที่ด้านล่าง</string>
+    <string name="edit_buttons_description_sort">ปุ่มปรับลำดับ กดค้างไว้เพื่อลากเนื้อหาขึ้นและลงเพื่อปรับลำดับเนื้อหา</string>
+
+    <string name="static_draw">คงที่</string>
+    <string name="dynamic_draw">พลวัต</string>
+    <string-array name="material_title">
+        <item>@string/dynamic_draw</item>
+        <item>@string/static_draw</item>
+    </string-array>
+
+    <string name="click_to_add_graffiti">ไม่มีกราฟฟิตี้ โปรดเพิ่มกราฟฟิตี้ก่อน คลิกปุ่มที่มุมขวาบนเพื่อเพิ่มและแก้ไขกราฟฟิตี</string>
+    <string name="ask_to_save">คุณแน่ใจหรือไม่ว่าต้องการออกและไม่แก้ไขต่อ</string>
+    <string name="choose_all">เลือกทั้งหมด</string>
+
+    <string name="click_to_add_animation">ไม่มีภาพเคลื่อนไหว โปรดเพิ่มภาพเคลื่อนไหวก่อน คลิกปุ่มที่มุมขวาบนเพื่อเพิ่มและแก้ไขภาพเคลื่อนไหวที่กำหนดเอง</string>
+    <string name="edit_animation">แก้ไขแอนิเมชัน</string>
+    <string name="edit_animation_tips">แอนิเมชั่นแต่ละรายการประกอบด้วยกราฟฟิตี้แบบคงที่หลายรายการ คุณสามารถคลิกปุ่มที่มุมขวาบนเพื่อเพิ่มกราฟฟิตี้แบบคงที่หลายรายการเพื่อสร้างภาพเคลื่อนไหว หรือคลิกปุ่มที่มุมขวาบนเพื่อแก้ไขกราฟฟิตีแบบคงที่หลายรายการที่เพิ่มไว้อีกครั้ง เลื่อนแถบความคืบหน้าที่ด้านบนเพื่อตั้งค่าความเร็วของภาพเคลื่อนไหว คลิกปุ่มที่มุมซ้ายบนเพื่อบันทึกภาพเคลื่อนไหว</string>
+    <string name="animation_speed">ความเร็ว</string>
+    <string name="animation_number_exceed">แอนิเมชั่นไม่สามารถเพิ่มกราฟฟิตี้แบบคงที่เกิน %1$d!</string>
+    <string name="loading_animation">กำลังโหลดข้อมูล....</string>
+    <string name="empty_animation_content_tips">ยังไม่มีแอนิเมชั่น แอนิเมชั่นประกอบด้วยกราฟฟิตี้แบบคงที่หลายรายการ โปรดคลิกปุ่ม "+" เพื่อเพิ่มกราฟฟิตีแบบคงที่!</string>
+    <string name="delete_animation_content_tips">คุณแน่ใจหรือว่าจะลบภาพเคลื่อนไหวที่คุณเพิ่มไว้?</string>
+
+    <string name="music_flash_setting_title">จังหวะดนตรี</string>
+    <string name="music_list">เพลย์ลิสต์(%1$d)</string>
+    <string name="close">ปิด I</string>
+    <string name="no_music">ค้นหาเพลงล้มเหลว!</string>
+    <string name="refresh_music">ไม่สามารถค้นหาเพลงได้ ลองค้นหาเพลงอีกครั้ง!</string>
+
+    <string name="micro_phone">ไมโครโฟนจังหวะ</string>
+    <string name="start_micro_phone">เริ่ม</string>
+    <string name="stop_micro_phone">หยุด</string>
+
+    <string name="click_one_more_time_and_exit">กดอีกครั้งเพื่อออก!</string>
+    <string name="join_our_telegram">เข้าร่วมกลุ่มโทรเลขของเรา</string>
+    <string name="join_our_qqchat_group">QQ群</string>
+    <string name="join_our_qqchat_group_fail">您还没有安装QQ，请先安装QQ或者安装的QQ版本不支持!</string>
+    <string name="mirror_set">จอแสดงผลแบบกลับด้าน</string>
+    <string name="help_feed_back">ช่วยเหลือและคำติชม</string>
+    <string name="can_not_use_email">ไม่ได้ติดตั้งโปรแกรมรับส่งเมล ไม่สามารถส่งอีเมลได้ รายชื่ออีเมลของเราคือ coolled1248@163.com</string>
+    <string name="contact_us">ติดต่อเรา</string>
+    <string name="contact_us_with_email">ติดต่อเรา:coolled1248@163.com</string>
+    <string name="about_us">เกี่ยวกับเรา</string>
+    <string name="about_us_detail">We are a technology company integrating R&amp;D, production, sales and service.
+         Mainly engaged in LED flexible screens, we focus on the field of LED flexible screens, mainly engaged in a series of products such as flexible screen sets, spliced flexible screens and battery-type flexible screens.
+         It has a strong R&amp;D team and efficient production and assembly lines, and has obtained a number of invention and utility model patents.
+\n\nWe have always been "customer-centric" and committed to providing customers with high-quality, cost-effective products and excellent services.
+         Through continuous innovation, create value for customers and enhance customer competitiveness!
+         We advocate win-win cooperation and look forward to walking with you to create a better future!
+\n\nThe following are the products we are currently selling, please search for the corresponding products in the corresponding channels to purchase:</string>
+
+    <string name="language">ภาษา</string>
+    <string name="change_language_restart">คุณแน่ใจหรือว่าจะเปลี่ยนภาษา?</string>
+    <string name="chinese_simplify">简体中文</string>
+    <string name="chinese_tradition">繁體中文</string>
+    <string name="english">English</string>
+    <string name="spanish">Español</string>
+    <string name="portuguese">Português</string>
+    <string name="germany">Deutsch</string>
+    <string name="korea">한국어</string>
+    <string name="japan">日本語</string>
+    <string name="russia">Русский</string>
+    <string name="france">Français</string>
+    <string name="italy">Italiano</string>
+    <string name="vietnam">Tiếng Việt</string>
+    <string name="thailand">แบบไทย</string>
+    <string-array name="language_array">
+        <item>@string/english</item>
+        <item>@string/france</item>
+        <item>@string/spanish</item>
+        <item>@string/portuguese</item>
+        <item>@string/germany</item>
+        <item>@string/russia</item>
+        <item>@string/italy</item>
+        <item>@string/korea</item>
+        <item>@string/japan</item>
+        <item>@string/chinese_simplify</item>
+        <item>@string/chinese_tradition</item>
+        <item>@string/vietnam</item>
+        <item>@string/thailand</item>
+    </string-array>
+
+    <string name="user_guide">สังเกต!</string>
+    <string name="user_guide_title">ขอบคุณมากสำหรับการซื้อผลิตภัณฑ์ของเรา! ก่อนใช้งานโปรดอ่านข้อควรระวังต่อไปนี้อย่างละเอียด:</string>
+    <string name="matters_need_to_know">เรื่องที่ต้องให้ความสนใจ:</string>
+    <string name="user_guide_detail">
+        1. โปรดยืนยันว่าแหล่งจ่ายไฟตรงตามข้อกำหนดหรือไม่! ความต้องการพลังงานของแหล่งจ่ายไฟ USB คือ 5V/2A และโปรดอย่าใช้คอมพิวเตอร์หรือไฟฟ้า
+ทีวีและพอร์ต USB ของรถยนต์จ่ายไฟให้กับอุปกรณ์
+\n\n2. โปรดตรวจสอบว่าแหล่งจ่ายไฟเปิดอยู่ตามปกติหรือไม่ สวิตช์บนสายไฟเปิดอยู่หรือไม่ และขั้วต่ออื่น ๆ สัมผัสกันดีหรือไม่
+\n\n3. โปรดยืนยันว่ามีการอนุญาตที่แอพร้องขอเปิดอยู่หรือไม่ และบลูทูธของโทรศัพท์มือถือเปิดอยู่หรือไม่
+\n\n4. เมื่อหน้าจอแสดงผลของคุณทำงานตามปกติและแสดงเนื้อหา คุณสามารถคลิกปุ่ม [ถัดไป] บนหน้าจอเพื่อ
+ดึงลงมาที่หน้ารายการอุปกรณ์ของแอปเพื่อรีเฟรชการค้นหา และเชื่อมต่ออุปกรณ์เพื่อเริ่มการเดินทางสำรวจของคุณ
+\n\n5. หากคุณต้องการความช่วยเหลือ โปรดคลิกปุ่ม [ติดต่อเรา] ที่ด้านล่างของหน้าจอเพื่อติดต่อเรา เรายินดีเป็นอย่างยิ่ง
+มีความช่วยเหลือแล้วและจะติดต่อกลับโดยเร็วที่สุด!
+\n\n\n\nขอขอบคุณอีกครั้งสำหรับการซื้อของคุณและขอให้คุณมีความสุขในการใช้งาน!
+       </string>
+    <string name="next">ขั้นตอนต่อไป</string>
+    <string name="how_to_use">วิธีใช้?</string>
+
+    <string name="kill_app">ออกจากแอป</string>
+    <string name="remind_later">เตือนในภายหลัง</string>
+    <string name="update_now">อัปเดตทันที</string>
+    <string name="update_failure">การอัพเดทล้มเหลว</string>
+
+    <string name="tip">ทิป</string>
+    <string name="go_to_set">ไปที่การตั้งค่า</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="confirm">ยืนยัน</string>
+
+    <string name="ble_not_supported">อุปกรณ์ของคุณไม่รองรับ Bluetooth Low Energy (Ble)!</string>
+    <string name="location_permission_tips">ตามโปรโตคอลบลูทูธล่าสุดของนักพัฒนา Google ระบบ Android6.0 ขึ้นไปจำเป็นต้องเปิดใช้งานการอนุญาตตำแหน่งเพื่อค้นหาอุปกรณ์บลูทูธ มิฉะนั้นจะไม่สามารถค้นหาอุปกรณ์ได้ ฟังก์ชันของอุปกรณ์ควบคุมจะไม่ถูกใช้ แอปพลิเคชันจะไม่สามารถใช้และออกได้ และจำเป็นต้องเปิดตำแหน่ง การอนุญาต?</string>
+    <string name="location_permission_denied_tips">หากไม่ได้เปิดใช้งานการอนุญาตตำแหน่ง อุปกรณ์ Bluetooth จะไม่ถูกค้นหา ฟังก์ชั่นของอุปกรณ์ควบคุมจะไม่พร้อมใช้งาน และแอปพลิเคชันจะไม่สามารถใช้และออกได้ คุณแน่ใจหรือไม่ว่าไม่ได้เปิดใช้งานการอนุญาตตำแหน่ง</string>
+    <string name="gpsNotifyMsg">ตามโปรโตคอลบลูทูธล่าสุดของนักพัฒนา Google อุปกรณ์สแกนระบบที่อยู่เหนือ Android6.0 จำเป็นต้องเปิดฟังก์ชันการวางตำแหน่ง มิฉะนั้นจะไม่สามารถค้นหาอุปกรณ์ได้, ฟังก์ชั่นของอุปกรณ์ควบคุมจะไม่ถูกใช้, แอปพลิเคชันจะไม่สามารถใช้และออกได้, ตกลงที่จะเปิดฟังก์ชั่นการวางตำแหน่ง?</string>
+    <string name="bluetooth_not_opened">หากไม่เปิดบลูทูธ แอปจะไม่สามารถใช้และออกได้ คุณแน่ใจหรือไม่ว่าไม่ต้องการเปิดบลูทูธ</string>
+    <string name="gps_not_opened">หากไม่เปิดฟังก์ชันระบุตำแหน่ง บลูทูธจะไม่สามารถค้นหาอุปกรณ์ได้ แอปพลิเคชันจะไม่สามารถใช้และออกได้ แน่ใจหรือไม่ว่าฟังก์ชันระบุตำแหน่งไม่ได้เปิดอยู่</string>
+    <string name="music_permission_tips">ฟังก์ชันนี้จำเป็นต้องเข้าถึงไฟล์เพลงหรือไมโครโฟน ตามข้อกำหนดของระบบ Android 6.0 ขึ้นไป จำเป็นต้องเปิดการอนุญาตพื้นที่เก็บข้อมูลเพื่อเข้าถึงและเล่นเพลง ในการเข้าถึงไมโครโฟน คุณต้องเปิดใช้งานการอนุญาตไมโครโฟน ไม่เช่นนั้นคุณจะไม่สามารถเล่นเพลงได้ คุณตกลงที่จะเปิดการอนุญาตพื้นที่เก็บข้อมูลและไมโครโฟนหรือไม่</string>
+    <string name="mic_permission_tips">ฟังก์ชันนี้จำเป็นต้องเข้าถึงไมโครโฟน ตามข้อกำหนดของระบบ Android 6.0 ขึ้นไป การเข้าถึงไมโครโฟนจำเป็นต้องเข้าถึงไมโครโฟน ตกลงที่จะเปิดการอนุญาตไมโครโฟนหรือไม่?</string>
+    <string name="music_permission_no_tips">หากไม่มีสิทธิ์ในการจัดเก็บข้อมูลและไมโครโฟน เพลงจะไม่เล่น คุณแน่ใจหรือไม่ว่าจะเปิดการอนุญาตดังกล่าว</string>
+    <string name="mic_permission_no_tips">หากไม่ได้เปิดใช้งานการอนุญาตไมโครโฟน ฟังก์ชั่นนี้จะไม่สามารถใช้ฟังก์ชันนี้ได้ คุณแน่ใจหรือไม่ว่าได้เปิดใช้งานการอนุญาตไมโครโฟน</string>
+    <string name="write_storage_permission_hint">คุณไม่มีสิทธิ์เข้าถึงพื้นที่จัดเก็บไฟล์ โปรดลองอีกครั้งหลังจากเปิดการอนุญาตในการตั้งค่า</string>
+    <string name="open_location_permission_in_the_settings">โปรดเปิดการอนุญาตตำแหน่งของแอปด้วยตนเองในการจัดการสิทธิ์ของการตั้งค่าระบบ</string>
+    <string name="open_storage_permission_in_the_settings">โปรดเปิดสิทธิ์การจัดเก็บข้อมูลของแอปด้วยตนเองในการจัดการสิทธิ์ของการตั้งค่าระบบ</string>
+    <string name="open_mic_permission_in_the_settings">โปรดเปิดการอนุญาตไมโครโฟนของแอปด้วยตนเองในการจัดการสิทธิ์ของการตั้งค่าระบบ</string>
+    <string name="open_storage_or_mic_permission_in_the_settings">โปรดเปิดการอนุญาตที่เก็บข้อมูลและไมโครโฟนของแอปด้วยตนเองในการจัดการสิทธิ์ของการตั้งค่าระบบ</string>
+    <string name="open_storage_permission_for_update">แอพจะตรวจจับการอัปเดตเวอร์ชัน อัปเดตภาพเคลื่อนไหวและกราฟฟิตี้ที่ตายตัวโดยอัตโนมัติ ซึ่งทั้งหมดนี้คุณต้องเปิดสิทธิ์ในการจัดเก็บข้อมูลเพื่อดาวน์โหลดข้อมูลล่าสุดจากเซิร์ฟเวอร์และบันทึกไว้ในเครื่อง คุณตกลงที่จะเปิดการอนุญาตการจัดเก็บหรือไม่?</string>
+    <string name="open_storage_permission_for_update_denied">หากไม่ได้เปิดการอนุญาตพื้นที่เก็บข้อมูล แอปจะไม่สามารถดาวน์โหลดข้อมูลล่าสุดจากเซิร์ฟเวอร์และบันทึกไว้ในเครื่องได้ ดังนั้นจึงไม่สามารถตรวจพบการอัปเดตเวอร์ชันและอัปเดตภาพเคลื่อนไหวและกราฟฟิตีที่คงที่ คุณแน่ใจหรือว่าจะไม่เปิดการอนุญาตพื้นที่เก็บข้อมูล</string>
+    <string name="ask_to_open_ble_permissions">การค้นหาและเชื่อมต่อกับอุปกรณ์บลูทูธพลังงานต่ำต้องได้รับสิทธิ์ในการค้นหาและเชื่อมต่อกับอุปกรณ์บลูทูธ ไม่เช่นนั้นจะไม่สามารถค้นหาและเชื่อมต่ออุปกรณ์ได้ และแอปจะไม่สามารถใช้งานได้และออก เปิดสิทธิ์ในการค้นหาและเชื่อมต่อหรือไม่</string>
+    <string name="ask_to_open_ble_permissions_denied">หากคุณไม่เปิดการอนุญาตเพื่อค้นหาและเชื่อมต่ออุปกรณ์ แอปจะไม่สามารถใช้และออกได้ คุณแน่ใจหรือว่าไม่ได้เปิดการอนุญาตเพื่อค้นหาและเชื่อมต่ออุปกรณ์</string>
+    <string name="please_open_ble_permissions_in_the_settings">โปรดเปิดการค้นหาของ APP ด้วยตนเองและเชื่อมต่อการอนุญาตอุปกรณ์ Bluetooth พลังงานต่ำในการจัดการสิทธิ์ของการตั้งค่าระบบ</string>
+
+    <string name="power_title">What kind of power supply does this device require?</string>
+    <string name="power_content">When using this device, please check the USB power supply specification, the voltage should not exceed 5V, and the current should not be lower than 2A. Do not use the USB of a computer or TV to power the device.</string>
+    <string name="maximum_connections">How many devices can the APP support at the same time?</string>
+    <string name="maximum_connections_content">The APP supports connecting multiple devices at the same time. The android system supports connecting up to 7 devices at the same time. The maximum number of connections supported by different types of mobile phones is different. Problems can arise when connecting multiple devices at the same time. It is not recommended to connect too many devices at the same time.</string>
+    <string name="search_device_title">What if the device is not found?</string>
+    <string name="connect_device_title">What if I can\'t connect to the device?</string>
+    <string name="send_data_title">What should I do if sending data fails?</string>
+    <string name="upside_down_title">What if the display is upside down?</string>
+    <string name="upside_down_content">If you encounter the problem that the text or pattern display on the LED screen is reversed (mirror display), you can quickly double-click the power switch (not the switch button of the app) or the control box of the device to adjust, or switch the mirror display on the settings page to adjust.</string>
+    <string name="permission_title">Why are sensitive permissions required?</string>
+    <string name="permission_content">\n\n1. The APP does not collect any personal location information. Since the APP and the device use the Bluetooth low energy protocol, according to the latest Bluetooth protocol of Google developers, the system above Android 6.0 needs to enable the location permission to search for Bluetooth low energy. device, otherwise the device cannot be searched. For details, please refer to: https://developer.android.com/guide/topics/connectivity/bluetooth-le
+          \n\n2. When you grant file storage access, the APP will automatically search for music files in your phone, and then display them in the music list. If the music list is not displayed, please first check whether the APP\'s file storage access permission is authorized. If file storage access is not enabled, music files cannot be loaded and displayed; then you will need to manually download music to your phone or import music files to your phone from a computer. The music page automatically loads and displays the music.
+          \n\n3 The APP automatic version update detection function requires you to authorize the file storage access permission to download the APP installation file</string>
+    <string name="sound_title">How to use the music and microphone functions?</string>
+    <string name="sound_content">The Music and Mic function is a music rhythm function. After entering the music and microphone page, you need to enable file storage and microphone permissions to use it. After these permissions are authorized, the APP will automatically search for local music files on the music page and load them into the music list. During the music playback process, the APP will process the data of the music rhythm and control the LED display to rhythm with the music rhythm. Therefore, , you need to download music files in your Android phone in advance or import music files into your phone to use the music function. On the microphone page, the APP will collect and process the sound of the outside world, and control the LED display to rhythm with the rhythm of the outside sound.</string>
+    <string name="password_title">How does the password protection function work?</string>
+    <string name="password_content">Our devices come in different models, some models are password protected and some are not. After a device that supports password protection is successfully connected, the APP needs to verify the password with the device. The default password is 00000. After each connection is successful, you need to verify the password. If the password is not verified after one minute, the device will automatically disconnect. If the verification fails within one minute, the device will be disconnected from the APP. When the APP connects to the device, the APP cannot send data but the password verification is unsuccessful\n\n
+You can also manually set a password to connect to the device. The password consists of six digits. After the password is set successfully and the device is successfully connected, the APP uses the password you set to verify the password with the device. If you forget the password, you can only restore the device to factory settings by pressing and holding the power button of the device. \n\n
+In the device list, you can click the Password button in the options to change the password.</string>
+    <string name="input_limited_content">Due to the limited storage space of the device, the text input content is limited. The maximum number of input characters supported by the device is related to the number of columns required to display the text. When you are entering text, if the text content you enter exceeds the maximum number of characters supported by the device, the APP will remind you The number of characters entered exceeds the maximum supported display count.</string>
+    <string name="input_limited_title">Why is the number of text input limited?</string>
+    <string name="ask_for_help_content">When the help and feedback we provide still can\'t help you, you can send me an email for help, our email is: coolled1248@163.com; you can also click on the telegram group entry on the APP\'s settings page to join Our telegram group communicates with users of the community for help.</string>
+    <string name="ask_for_help_title">What should I do if the above content still can\'t solve your problem?</string>
+    <string name="device_not_work_title">What if the equipment does not work?</string>
+    <string name="device_not_work_content">Please check whether the USB interface has power and is a 5V/2A interface, whether the switch of the power cord is turned off, or whether the contact is good. You can try to power on again. Under normal circumstances, as long as the power is turned on, the screen will light up and work normally.</string>
+
+    <string-array name="help_titles">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_title</item>
+        <item>@string/power_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/maximum_connections</item>
+        <item>@string/send_data_title</item>
+        <item>@string/input_limited_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/permission_title</item>
+        <item>@string/sound_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content">
+        <item>@string/how_to_use</item>
+        <item>@string/device_not_work_content</item>
+        <item>@string/power_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/maximum_connections_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/input_limited_content</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/permission_content</item>
+        <item>@string/sound_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="text_update_describe">
+      This interface has been updated, mainly:
+\n1. Added effect preview function.
+\n2. Add bold and thin options, add text rotation
+\n3. Add mode selection to solve the problem of text being cut off.
+\n4. Add a Send Preview button.
+    </string>
+    <string name="text_update_describe_end">
+     To review this post again, click the tip button in the upper right corner.
+    </string>
+    <string name="brightness">ความสว่าง</string>
+    <string name="auto_play">自动播放</string>
+    <string name="help_center">ศูนย์ช่วยเหลือ</string>
+    <string name="app_version_update">ตรวจสอบสำหรับการอัพเดต</string>
+    <string name="checking_update">กำลังตรวจสอบการอัปเดตเวอร์ชันในเบื้องหลัง!</string>
+    <string name="newest_version_no_need_to_update">Already the latest version!</string>
+    <string name="ask_to_update">คุณแน่ใจหรือไม่ว่าต้องการอัปเดต</string>
+    <string name="ask_to_force_update">คุณแน่ใจหรือว่าจะบังคับให้อัปเดต?</string>
+    <string name="hardware_version_update">Hardware upgrade</string>
+    <string name="hardware_version_update_content">ฮาร์ดแวร์ปัจจุบันสามารถอัพเกรดได้ คุณต้องการอัพเกรดทันทีหรือไม่?</string>
+    <string name="youtube">youtube</string>
+    <string name="twitter">twitter</string>
+    <string name="tiktok">tiktok</string>
+    <string name="douyin">抖音</string>
+    <string name="qq">qq</string>
+    <string name="email">อีเมล์ถึงเรา</string>
+    <string name="business">商务</string>
+    <string name="edit_program">แก้ไขโปรแกรม</string>
+    <string name="add_program">เพิ่มโปรแกรม</string>
+    <string name="save_program_name_title">บันทึกโปรแกรม</string>
+    <string name="save_program_name_hint">กรุณากรอกชื่อโปรแกรมที่คุณต้องการบันทึก</string>
+    <string name="save_program_input_empty">ข้อมูลในช่องว่างเปล่า กรุณากรอกชื่อโปรแกรมที่คุณต้องการบันทึก!</string>
+    <string name="please_add_program_content">ยังไม่มีเนื้อหากรุณาแก้ไขเนื้อหาโปรแกรมก่อน!</string>
+    <string name="input_over_max_number">สามารถป้อนอักขระได้สูงสุด 150 ตัว!</string>
+    <string name="add_text">Aเพิ่มข้อความ</string>
+    <string name="edit_text">แก้ไขข้อความ</string>
+    <string name="add_content">เพิ่มข้อความ</string>
+    <string name="edit_content">เพิ่มข้อความ</string>
+    <string name="choose_template">เลือกเทมเพลต</string>
+    <string name="please_choose_program_first">กรุณาเลือกโปรแกรมก่อนส่ง!</string>
+    <string name="please_choose_material">กรุณาเลือกวัสดุ!</string>
+    <string-array name="help_titles_32">
+        <item>@string/device_not_work_title</item>
+        <item>@string/search_device_title</item>
+        <item>@string/connect_device_title</item>
+        <item>@string/password_title</item>
+        <item>@string/send_data_title</item>
+        <item>@string/upside_down_title</item>
+        <item>@string/ask_for_help_title</item>
+    </string-array>
+
+    <string-array name="help_content_32">
+        <item>@string/device_not_work_content</item>
+        <item>@string/search_device_failed</item>
+        <item>@string/connect_device_failed</item>
+        <item>@string/password_content</item>
+        <item>@string/send_data_three_times_and_failed</item>
+        <item>@string/upside_down_content</item>
+        <item>@string/ask_for_help_content</item>
+    </string-array>
+    <string name="long_click_to_share_desc">ลองกดเนื้อหาในรายการเพื่อ "แบ่งปัน" เนื้อหา</string>
+    <string name="share_function_title">แบ่งปันคำอธิบายฟังก์ชั่น</string>
+    <string name="click_to_share_desc">แบ่งปัน: ผ่าน \"ฟังก์ชั่นแบ่งปัน\" เนื้อหาที่แก้ไขสามารถแบ่งปันกับผู้ใช้รายอื่นผ่าน \"แพลตฟอร์มโซเชียล\" ของบุคคลที่สาม
+\n\nนำเข้า: ผู้ใช้ที่ได้รับเนื้อหาที่แชร์สามารถนำเข้าได้โดยเลือก \"COOILED1248\" ในอินเทอร์เฟซฟังก์ชัน \"เปิดด้วยแอปพลิเคชันอื่น\"</string>
+    <string name="import_data_error">รูปแบบข้อมูลที่นำเข้าไม่ถูกต้อง</string>
+    <string name="import_device_error">ประเภทข้อมูลที่นำเข้าไม่ตรงกับอุปกรณ์</string>
+    <string name="check_in_animation_list_page">กรุณาตรวจสอบในรายการภาพเคลื่อนไหว</string>
+    <string name="check_in_graffiti_list_page">โปรดตรวจสอบในรายการกราฟฟิตี</string>
+    <string name="check_in_program_list_page">กรุณาตรวจสอบในรายการโปรแกรม</string>
+    <string name="pixel">Pixel:%1$dx%2$d</string>
+    <string name="import_success">นำเข้าเรียบร้อยแล้ว</string>
+    <string name="import_failure">การนำเข้าล้มเหลว</string>
+    <string name="drive_content">เนื้อหาการขับขี่</string>
+    <string name="choose_drive_state">เลือกรัฐ</string>
+    <string name="key_edit">การแก้ไขคีย์</string>
+    <string name="drive_forward">ตรงไปเลย</string>
+    <string name="drive_left">เลี้ยวซ้าย</string>
+    <string name="drive_right">เลี้ยวขวา</string>
+    <string name="drive_emergency">ภาวะฉุกเฉิน</string>
+    <string name="drive_park">เบรค</string>
+    <string name="drive_distance">กิโลเมตร</string>
+    <string name="drive_speed">ความเร็ว</string>
+    <string name="drive_time">เวลา</string>
+    <string-array name="drive_state">
+        <item>@string/drive_forward</item>
+        <item>@string/drive_left</item>
+        <item>@string/drive_right</item>
+        <item>@string/drive_park</item>
+        <item>@string/drive_emergency</item>
+    </string-array>
+    <string name="enable_password">คุณต้องการเปิดใช้งานฟังก์ชันรหัสผ่านหรือไม่?</string>
+    <string name="need_gps_open">เพื่อที่จะรับข้อมูลประสิทธิภาพ คุณจะต้องเปิดการอนุญาต GPS กรุณาเปิดการอนุญาตตำแหน่ง GPS ด้วยตนเอง?</string>
+    <string name="gps_not_open_cannot_get_motion_data">หากไม่เปิดการอนุญาตระบุตำแหน่ง GPS จะไม่สามารถรับข้อมูลประสิทธิภาพได้</string>
+    <string name="need_location_permission">ในการรับข้อมูลการเคลื่อนไหว จำเป็นต้องได้รับข้อมูลตำแหน่งของอุปกรณ์ คุณตกลงที่จะรับข้อมูลตำแหน่งของอุปกรณ์หรือไม่?</string>
+    <string name="need_location_permission_denied">ในการรับข้อมูลการเคลื่อนไหว คุณจะต้องได้รับข้อมูลตำแหน่งของอุปกรณ์ มิฉะนั้นจะไม่สามารถรับข้อมูลการเคลื่อนไหวได้ คุณแน่ใจหรือไม่ว่าคุณไม่ตกลงที่จะรับข้อมูลตำแหน่งของอุปกรณ์</string>
+    <string name="need_location_permission_denied_tips">หากคุณไม่ตกลงที่จะรับข้อมูลตำแหน่งของอุปกรณ์ คุณจะไม่สามารถรับข้อมูลการเคลื่อนไหวได้!</string>
+    <string name="need_image_permission">หากต้องการนำเข้ารูปภาพ คุณต้องเปิดใช้งานสิทธิ์ในการจัดเก็บหรือสิทธิ์ในการอ่านไลบรารีรูปภาพของระบบ คุณตกลงที่จะเปิดใช้งานหรือไม่?</string>
+    <string name="need_image_permission_denied">ไม่สามารถนำเข้ารูปภาพโดยไม่เปิดใช้งานสิทธิ์การจัดเก็บหรือเข้าถึงไลบรารีรูปภาพของระบบ คุณแน่ใจหรือไม่ว่าคุณไม่ได้เปิดใช้งานสิทธิ์ในการจัดเก็บข้อมูลหรือการเข้าถึงไลบรารีรูปภาพระบบ</string>
+    <string name="need_image_permission_denied_tips">ไม่สามารถนำเข้ารูปภาพโดยไม่เปิดใช้งานสิทธิ์การจัดเก็บหรือสิทธิ์ในการอ่านไลบรารีรูปภาพของระบบ!</string>
+    <string name="share">แบ่งปัน</string>
+    <string name="to_top">ไปด้านบน</string>
+
+    <string name="image">รูปภาพ</string>
+    <!--    <string name="confirm">确定</string>-->
+    <string name="preview">ดูตัวอย่าง</string>
+    <string name="select">เลือก</string>
+    <string name="all_picture">รูปภาพทั้งหมด</string>
+    <string name="confirm_maxcount">ยืนยัน(%1$d/%2$d)</string>
+    <string name="confirm_count">ยืนยัน(%1$d)</string>
+    <string name="preview_count">ดูตัวอย่าง(%1$d)</string>
+    <string name="scaleDownShowBehavior">com.winfo.photoselector.widget.ScaleDownShowBehavior</string>
+    <string name="need_camera_permission">การถ่ายภาพต้องเปิดการอนุญาตจากกล้อง คุณตกลงที่จะเปิดใช้งานหรือไม่?</string>
+    <string name="need_camera_permission_denied">คุณไม่สามารถถ่ายภาพโดยไม่เปิดการอนุญาตกล้อง คุณแน่ใจหรือว่าไม่ต้องการเปิดการอนุญาตกล้อง</string>
+    <string name="need_camera_permission_denied_tips">คุณไม่สามารถถ่ายภาพโดยไม่เปิดการอนุญาตกล้อง!</string>
+    <string name="upgrade_success">อัปเกรดฮาร์ดแวร์สำเร็จแล้ว!</string>
+    <string name="upgrade_failed">การอัพเกรดฮาร์ดแวร์ล้มเหลว!</string>
+    <string name="reload">โหลดซ้ำ</string>
+    <string name="no_data_for_now">ยังไม่มีเนื้อหา</string>
+    <string name="get_data_failed">ไม่สามารถรับข้อมูลได้!</string>
+    <string name="item_not_load_finished">โหลดวัสดุที่เลือกไม่สำเร็จ!</string>
+    <string name="no_network_please_check">เครือข่ายไม่พร้อมใช้งาน โปรดตรวจสอบการตั้งค่าเครือข่าย</string>
+    <string name="font_size">ขนาดตัวอักษร</string>
+    <string name="font_spacing">การเว้นวรรค</string>
+    <string name="frame_number">เฟรม</string>
+    <string name="add_new">บวก</string>
+    <string name="move_to_last_frame">ย้ายไปยังเฟรมก่อนหน้า</string>
+    <string name="move_to_next_frame">เลื่อนไปที่เฟรมถัดไป</string>
+    <string name="text_size_auto_fit">ปรับตัว</string>
+    <string name="distance">ระยะทาง</string>
+    <string name="speed_unit">หน่วยความเร็ว</string>
+    <string name="kms">km/h</string>
+    <string name="km">km</string>
+    <string name="mph">MPH</string>
+    <string name="mi">mi</string>
+    <string-array name="speed_unit_arry">
+        <item>@string/kms</item>
+        <item>@string/mph</item>
+    </string-array>
+    <string name="import_image_tips">ฟังก์ชั่นนี้สามารถนำเข้ารูปภาพจากอัลบั้มโทรศัพท์มือถือได้
+อย่างไรก็ตาม เนื่องจากจอแสดงผล LED มีความละเอียดต่ำ ภาพที่ซับซ้อนจึงไม่สามารถแสดงได้ชัดเจน
+กรุณาขยายภาพเมื่อใช้เพื่อแสดงรายละเอียด สำหรับ LOGO คำโฆษณา มันมีผลดีกว่า</string>
+    <string name="coolledx_long_click_to_edit_imge_tips">กดเนื้อหาในรายการค้างไว้เพื่อ "แก้ไข" เนื้อหา
+แก้ไขเสร็จแล้วให้บันทึก
+สามารถดูได้ในรายการกราฟฟิตีหรือภาพเคลื่อนไหว</string>
+    <string name="not_remind_again">ไม่ต้องแจ้งอีก</string>
+    <string name="color_palette">จานสี</string>
+    <string name="common_color">สีทั่วไป</string>
+    <string name="copy_area_success">คัดลอกเรียบร้อยแล้ว</string>
+    <string name="please_select_area">กรุณาเลือกพื้นที่</string>
+    <string name="please_copy_area">กรุณาคัดลอกพื้นที่</string>
+    <string name="rgb">RGB</string>
+    <string name="hsl">HSL</string>
+    <string-array name="color_palette_bar">
+        <item>@string/hsl</item>
+        <item>@string/rgb</item>
+    </string-array>
+    <string name="discover">ค้นพบ</string>
+    <string name="timer_switch">ตัวจับเวลา</string>
+    <string name="alarm_clock">นาฬิกาปลุก</string>
+    <string name="reminder">การเตือนความจำ</string>
+    <string name="countdown">นับถอยหลัง</string>
+    <string name="stopwatch">นาฬิกาจับเวลา</string>
+    <string name="scoreboard">กระดานคะแนน</string>
+    <string name="clock">นาฬิกา</string>
+    <string name="please_choose_clock_style">กรุณาเลือกรูปแบบนาฬิกา!</string>
+    <string name="lighting">灯光</string>
+    <string name="score_board_tips">
+        1.เลื่อนขึ้นและลงเพื่อปรับคะแนน\n
+        2.คลิกเพื่อเพิ่มคะแนน\n
+        3.กดคะแนนค้างไว้เพื่อแก้ไข</string>
+    <string name="score_board_tips1">
+        กดคะแนนค้างไว้เพื่อแก้ไข</string>
+    <string name="sync_status">กำลังซิงโครไนซ์...</string>
+    <string name="restore_score_board">กู้คืนกระดานคะแนน?</string>
+    <string name="clear">ชัดเจน</string>
+    <string name="edit_score">แก้ไขคะแนน</string>
+    <string name="edit_score_input_hint">กรุณาใส่ค่าระหว่าง 0 ถึง 999</string>
+    <string name="edit_score_total_input_hint">กรุณาใส่ค่าระหว่าง 0 ถึง 9</string>
+    <string name="timer_switch_open">สตาร์ทอัพ</string>
+    <string name="timer_switch_close">ปิดระบบ</string>
+    <string name="timer_switch_repeat">ทำซ้ำ</string>
+    <string name="timer_switch_task">ภารกิจ</string>
+    <string name="timer_switch_edit">แก้ไขการกำหนดเวลา</string>
+    <string name="timer_switch_delete">ลบ</string>
+    <string name="timer_switch_mon">Mon</string>
+    <string name="timer_switch_tue">Tue</string>
+    <string name="timer_switch_wed">Wed</string>
+    <string name="timer_switch_thu">Thur</string>
+    <string name="timer_switch_fri">Fri</string>
+    <string name="timer_switch_sat">Sat</string>
+    <string name="timer_switch_sun">Sun</string>
+    <string name="timer_switch_never">ไม่เคย</string>
+    <string name="timer_switch_four_items_at_most">รองรับสวิตช์ตั้งเวลาสูงสุด 4 ตัว!</string>
+    <string name="rotate_display">พลิกหน้าจอ</string>
+    <string name="rotate_display_no">ไม่มีพลิก</string>
+    <string name="rotate_display_xy">XY-พลิก</string>
+    <string name="rotate_display_x">X-พลิก</string>
+    <string name="rotate_display_y">Y-พลิก</string>
+    <string name="hide_or_show_device_id">แสดง ID เปิดเครื่อง</string>
+    <string name="remote">รีโมทคอนโทรล</string>
+    <string name="remote_is_support_info">หากรุ่นไม่มีรีโมทคอนโทรล โปรดปิดฟังก์ชั่นนี้</string>
+    <string name="hour">h</string>
+    <string name="minute">m</string>
+    <string name="seconds">s</string>
+    <string name="reset">รีเซ็ต</string>
+    <string-array name="ux_lights_title">
+        <item>@string/color</item>
+        <item>@string/mode</item>
+    </string-array>
+    <string name="ask_to_delete_color">ต้องการลบสีออกไหม?</string>
+    <string name="moving_internal">ช่วงเคลื่อนที่</string>
+    <string name="max_device_connect_at_the_same_time">รองรับการเชื่อมต่อสูงสุด 3 อุปกรณ์ในเวลาเดียวกัน!</string>
+    <string name="device_choose">การเลือกอุปกรณ์</string>
+    <string name="auto_sync">ซิงค์อัตโนมัติ</string>
+    <string name="choose_device_before_send">กรุณาเลือกอุปกรณ์ก่อนส่ง!</string>
+    <string name="choose_device_send_tip">หากคุณจำเป็นต้องตั้งค่าอุปกรณ์หลายเครื่องให้แสดงผลพร้อมกันด้วยตนเอง คุณสามารถคลิกปุ่มสวิตช์ หรือปิดเครื่องและรีสตาร์ทอุปกรณ์หลายเครื่องพร้อมกันได้</string>
+    <string name="mirror_text">กระจกเงา</string>
+    <string name="phone_album">อัลบั้มรูป</string>
+    <string name="devil_eyes">ดวงตาปีศาจ</string>
+    <string name="add_devil_eyes">เพิ่มดวงตาปีศาจ</string>
+    <string name="edit_devil_eyes">แก้ไขดวงตาปีศาจ</string>
+    <string name="swap_screen_order">สลับลำดับหน้าจอ</string>
+    <string name="swap_screen_order_tips">หากเนื้อหาที่แสดงบนหน้าจอไม่ถูกต้อง โปรดตรวจสอบ [สลับลำดับหน้าจอ]</string>
+    <string name="devil_eyes_content">เนื้อหาดวงตาปีศาจ</string>
+    <string name="connect_two_device_at_most">เชื่อมต่อสองอุปกรณ์ได้สูงสุด!</string>
+    <string name="please_edit_devil_eyes">กรุณาแก้ไข ดวงตาปีศาจ!</string>
+    <string name="added_the_program_list">บันทึกลงในรายการโปรแกรมแล้ว!</string>
+    <string name="only_enlish_supported">สามารถป้อนได้เฉพาะอักขระและสัญลักษณ์ภาษาอังกฤษเท่านั้น</string>
+    <string name="dynamic_text">ข้อความไดนามิก</string>
+    <string name="dynamic_text_mode">เอฟเฟกต์ไดนามิก</string>
+    <string-array name="dynamic_text_mode_list">
+        <item>ซูม</item>
+        <item>@string/rotate</item>
+        <item>บินเข้ามา</item>
+        <item>พลิก</item>
+        <item>การปิด</item>
+        <item>สว่างขึ้น</item>
+        <item>ลายเส้น</item>
+        <item>การเด้ง</item>
+<!--        <item>เครื่องพิมพ์ดีด</item>-->
+        <item>รูปพัด</item>
+    </string-array>
+    <string name="bg_image">ภาพพื้นหลัง</string>
+    <string name="no_bg_image">ไม่มีพื้นหลัง</string>
+    <string name="have_bg_image">พื้นหลัง</string>
+    <string name="please_input_new_show_speed">กรุณาใส่ตัวเลขระหว่าง 1-100</string>
+    <string name="please_input_new_stay_time">กรุณาใส่ตัวเลขระหว่าง 0-60</string>
+    <string name="max_dynamic_text_input_exceeded">เกินขีดจำกัดการป้อนข้อความสูงสุดแล้ว!</string>
+</resources>
